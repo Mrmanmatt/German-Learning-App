@@ -6,31 +6,32 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] Confirm product direction and conversation-first goal.
 - [x] Establish CEFR A1–B1 syllabus direction.
 - [x] Document learning methodology and vocabulary/review model.
-- [x] Create initial GitHub Pages landing page.
-- [ ] Review and refine the syllabus module outcomes.
-- [ ] Formalise and validate the complete structured content schema.
+- [x] Formalise v1 structured content schema.
+- [ ] Refine syllabus module outcomes.
 
-## Phase 1 — First usable learning loop (POC 0.2.0)
-- [x] Build mobile-first app shell and initial home screen.
-- [x] Add a small A1 starter vocabulary set (First Contact).
-- [x] Implement multiple-choice recognition.
-- [x] Implement self-assessed recall (knew it / nearly / didn't know).
-- [x] Add basic lesson completion and local progress persistence.
-- [ ] Test usability and content on a real phone.
-- [ ] Fix issues found during hands-on testing.
-- [ ] Add picture prompts once the core interaction is validated.
+## Phase 1 — First learning loop (POC 0.2.0)
+- [x] Mobile-first app shell.
+- [x] First Contact starter lesson.
+- [x] Multiple-choice recognition and self-assessed recall.
+- [x] Local progress persistence.
+- [x] Initial phone test by user; feedback incorporated.
 
-## Phase 2 — Grammar and sentence construction
-- [ ] Add grammar concept records and explanations.
-- [ ] Implement selectable sentence tiles.
-- [ ] Track grammar errors and recurring weaknesses.
-- [ ] Add practical mini-dialogues with selectable responses.
+## Phase 2 — Structured A1 learning (POC 0.3.0)
+- [x] Separate shared vocabulary records from lesson records.
+- [x] Add About Me lesson.
+- [x] Implement selectable word-tile sentence construction.
+- [x] Track recognition, recall confidence, hints and sentence attempts separately.
+- [x] Add manual JSON progress export/import.
+- [x] Add per-version testing records under `testing/`.
+- [ ] Complete user testing of v0.3.0 on phone.
+- [ ] Review all German content and exercise answers.
 
-## Phase 3 — Spaced repetition
-- [ ] Implement review history and scheduling.
-- [ ] Track recognition and productive recall separately.
+## Phase 3 — Improve retention and exercise variety
+- [ ] Implement proper spaced-repetition scheduling.
 - [ ] Add central mistake notebook and targeted review.
-- [ ] Add progress export/import.
+- [ ] Add picture-based vocabulary practice.
+- [ ] Add more A1 lessons and grammar concept records.
+- [ ] Add safer backup merge/restore validation and backup reminders.
 
 ## Phase 4 — Listening and conversation
 - [ ] Add spoken word and phrase audio.
@@ -38,16 +39,15 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [ ] Add practical scenario dialogues.
 - [ ] Make speaking prompts and self-assessment explicit.
 
-## Phase 5 — Adaptive learning and refinement
+## Phase 5 — Resilience and adaptive learning
+- [ ] Implement automatic remote daily backups and recovery (see GitHub Issue #5).
 - [ ] Identify recurring vocabulary and grammar weaknesses.
 - [ ] Recommend targeted practice based on evidence.
-- [ ] Refine pacing and module completion criteria.
 - [ ] Evaluate PWA installation and offline support.
 
 ## Delivery principles
-
 - Keep the repository as the source of truth.
 - Update README feature status when functionality changes.
-- Use GitHub Issues for design questions, bugs and implementation tasks.
+- Maintain a `testing/vX.Y.Z.md` checklist for every release.
 - Do not describe planned functionality as implemented.
 - Validate each milestone on a phone.
