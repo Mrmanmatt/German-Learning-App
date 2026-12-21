@@ -8,15 +8,17 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] Document learning methodology and vocabulary/review model.
 - [x] Create initial GitHub Pages landing page.
 - [ ] Review and refine the syllabus module outcomes.
-- [ ] Create initial structured content schema.
+- [ ] Formalise and validate the complete structured content schema.
 
-## Phase 1 — First usable learning loop
-- [ ] Build mobile-first app shell and navigation.
-- [ ] Add a small, reviewed A1 starter vocabulary set.
-- [ ] Implement picture prompts and multiple-choice recognition.
-- [ ] Implement self-assessed recall and hint flow.
-- [ ] Add basic lesson completion and local progress persistence.
-- [ ] Test usability on a real phone.
+## Phase 1 — First usable learning loop (POC 0.2.0)
+- [x] Build mobile-first app shell and initial home screen.
+- [x] Add a small A1 starter vocabulary set (First Contact).
+- [x] Implement multiple-choice recognition.
+- [x] Implement self-assessed recall (knew it / nearly / didn't know).
+- [x] Add basic lesson completion and local progress persistence.
+- [ ] Test usability and content on a real phone.
+- [ ] Fix issues found during hands-on testing.
+- [ ] Add picture prompts once the core interaction is validated.
 
 ## Phase 2 — Grammar and sentence construction
 - [ ] Add grammar concept records and explanations.
