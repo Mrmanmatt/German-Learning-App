@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "lessons": [
+    {
+      "id": "a1-first-contact",
+      "title": "First contact",
+      "level": "A1",
+      "description": "The essentials for greeting someone, being polite and introducing yourself.",
+      "estimatedMinutes": 5,
+      "vocabularyIds": [
+        "hallo",
+        "guten-morgen",
+        "guten-tag",
+        "guten-abend",
+        "tschuss",
+        "auf-wiedersehen",
+        "bitte",
+        "danke",
+        "ich-heisse",
+        "wie-heisst-du"
+      ],
+      "grammar": "German greetings change with the time of day and level of formality. Use du informally and Sie politely.",
+      "sentences": [
+        {
+          "id": "greeting-1",
+          "english": "Hello!",
+          "tokens": [
+            "Hallo!"
+          ]
+        },
+        {
+          "id": "greeting-2",
+          "english": "My name is Anna.",
+          "tokens": [
+            "Ich",
+            "heiße",
+            "Anna."
+          ]
+        },
+        {
+          "id": "greeting-3",
+          "english": "What is your name? (informal)",
+          "tokens": [
+            "Wie",
+            "heißt",
+            "du?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-about-me",
+      "title": "About me",
+      "level": "A1",
+      "description": "Say who you are, where you come from and where you live.",
+      "estimatedMinutes": 7,
+      "vocabularyIds": [
+        "ich",
+        "du",
+        "wohnen",
+        "kommen",
+        "aus",
+        "england",
+        "wie",
+        "alt",
+        "jahre",
+        "sein"
+      ],
+      "grammar": "Use ich bin (I am) to give basic information. To say where you come from, use ich komme aus + place. To say where you live, use ich wohne in + place. German main-clause verbs usually take the second position.",
+      "sentences": [
+        {
+          "id": "about-1",
+          "english": "I am Matt.",
+          "tokens": [
+            "Ich",
+            "bin",
+            "Matt."
+          ]
+        },
+        {
+          "id": "about-2",
+          "english": "I come from England.",
+          "tokens": [
+            "Ich",
+            "komme",
+            "aus",
+            "England."
+          ]
+        },
+        {
+          "id": "about-3",
+          "english": "I live in Leeds.",
+          "tokens": [
+            "Ich",
+            "wohne",
+            "in",
+            "Leeds."
+          ]
+        },
+        {
+          "id": "about-4",
+          "english": "How old are you?",
+          "tokens": [
+            "Wie",
+            "alt",
+            "bist",
+            "du?"
+          ]
+        }
+      ]
+    }
+  ]
+}
