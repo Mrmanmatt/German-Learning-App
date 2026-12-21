@@ -1,45 +1,41 @@
 # Application architecture
 
-## Initial technical direction
+## Technical direction
 
-A lightweight static web application suitable for GitHub Pages. Prioritise a reliable mobile browser experience and an installable PWA where practical. Avoid introducing a backend, accounts or build tooling before they are justified.
+A lightweight static web application hosted on GitHub Pages. It is a single-user personal learning tool; accounts, registration and multi-tenant architecture are out of scope unless that requirement changes.
 
 ## Architectural boundaries
 
-1. **Content:** syllabus, lessons, vocabulary, grammar notes and dialogues stored as structured data.
-2. **Exercise engine:** reusable exercise types that render content and report outcomes.
-3. **Learning logic:** confidence, review scheduling, progress and weakness detection.
-4. **Persistence:** local browser storage initially, behind a small service interface so a future sync option is possible.
-5. **Presentation:** mobile-first screens and accessible reusable components.
+1. **Content:** structured vocabulary and lesson records in JSON.
+2. **Exercise presentation:** reusable learning, recognition, recall and sentence-building flows.
+3. **Learning logic:** progress counters, confidence and future review scheduling.
+4. **Persistence:** browser local storage, with explicit JSON export/import and a future remote backup option.
+5. **Presentation:** mobile-first screens and accessible touch controls.
 
-## Proposed content organisation
+## Content organisation
 
-As content grows, use data files grouped by purpose:
-- vocabulary;
-- grammar concepts;
-- lessons and module metadata;
-- conversations and listening scripts;
-- exercise definitions.
+- `data/vocabulary.json`: canonical vocabulary records, each with a stable ID.
+- `data/lessons.json`: lesson metadata, vocabulary ID references, grammar explanation and sentence activities.
+- `docs/CONTENT-SCHEMA.md`: schema definitions and validation rules.
 
-Do not duplicate a vocabulary item simply because it appears in multiple lessons.
+Do not duplicate vocabulary records across lessons. Reuse a vocabulary ID in as many lessons and exercise modes as needed.
 
 ## Learner data
 
-Keep learner progress separate from course content. Store review history, confidence by skill direction, completed outcomes and preferences locally. Include a clear export/backup path before significant amounts of progress accumulate.
+Progress is stored separately from course content. Recognition correct/incorrect counts, recall ratings, hint usage, sentence attempts and completed lessons are tracked independently. Content IDs must remain stable so that content updates do not orphan progress.
+
+## Backup and recovery
+
+The current app offers manual JSON export/import. Import merges incoming counters and completed lessons with local progress rather than simply replacing the local data. This is an interim safeguard, not an automatic remote backup. Daily remote backups remain tracked in GitHub Issue #5; a GitHub Actions schedule cannot directly access phone-local storage.
 
 ## Mobile-first requirements
 
 - Design for narrow phone screens first.
 - Large touch targets and readable text.
 - Minimal typing; favour taps and selectable word tiles.
-- Audio controls reachable without awkward scrolling.
 - Short activities and clear progress feedback.
 - Responsive enhancement for tablets and desktop.
 
-## Privacy and reliability
+## Privacy
 
-The first version should work without an account and keep progress on the device. Explain that clearing browser data may remove locally stored progress. Consider export/import before adding more complex persistence.
-
-## Future PWA
-
-A manifest, suitable app icons and a service worker can be added when the core app shell is stable. Offline behaviour should be tested rather than assumed.
+The app is intended for one learner and currently requires no account. Progress stays in the browser unless the user exports a backup. Clearing browser data may remove locally stored progress.
