@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "hallo",
+      "german": "Hallo",
+      "english": "Hello",
+      "pronunciation": "HAH-loh",
+      "example": "Hallo! Wie geht's?",
+      "exampleEnglish": "Hello! How are you?",
+      "note": "A friendly, everyday greeting.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "guten-morgen",
+      "german": "Guten Morgen",
+      "english": "Good morning",
+      "pronunciation": "GOO-ten MOR-gen",
+      "example": "Guten Morgen, Anna!",
+      "exampleEnglish": "Good morning, Anna!",
+      "note": "Used in the morning.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "guten-tag",
+      "german": "Guten Tag",
+      "english": "Good day / Hello",
+      "pronunciation": "GOO-ten TAHK",
+      "example": "Guten Tag. Wie heißen Sie?",
+      "exampleEnglish": "Hello. What is your name?",
+      "note": "A polite, fairly formal greeting.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "guten-abend",
+      "german": "Guten Abend",
+      "english": "Good evening",
+      "pronunciation": "GOO-ten AH-bent",
+      "example": "Guten Abend zusammen!",
+      "exampleEnglish": "Good evening, everyone!",
+      "note": "Used in the evening.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "tschuss",
+      "german": "Tschüss",
+      "english": "Bye",
+      "pronunciation": "CHOOSS",
+      "example": "Tschüss, bis morgen!",
+      "exampleEnglish": "Bye, see you tomorrow!",
+      "note": "A common, informal goodbye.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "auf-wiedersehen",
+      "german": "Auf Wiedersehen",
+      "english": "Goodbye",
+      "pronunciation": "owf VEE-der-zay-en",
+      "example": "Auf Wiedersehen und vielen Dank.",
+      "exampleEnglish": "Goodbye and thank you very much.",
+      "note": "A more formal goodbye.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "bitte",
+      "german": "Bitte",
+      "english": "Please / You're welcome",
+      "pronunciation": "BIT-uh",
+      "example": "Ein Wasser, bitte.",
+      "exampleEnglish": "A water, please.",
+      "note": "Its meaning depends on context.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "danke",
+      "german": "Danke",
+      "english": "Thank you",
+      "pronunciation": "DAHN-kuh",
+      "example": "Danke schön!",
+      "exampleEnglish": "Thank you very much!",
+      "note": "Danke schön is a warmer version.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "ich-heisse",
+      "german": "Ich heiße …",
+      "english": "My name is …",
+      "pronunciation": "ikh HIGH-suh",
+      "example": "Hallo, ich heiße Anna.",
+      "exampleEnglish": "Hello, my name is Anna.",
+      "note": "Literally “I am called …”. ß sounds like ss.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "wie-heisst-du",
+      "german": "Wie heißt du?",
+      "english": "What's your name? (informal)",
+      "pronunciation": "vee HIGST doo",
+      "example": "Hallo! Wie heißt du?",
+      "exampleEnglish": "Hello! What's your name?",
+      "note": "Use du informally. Polite: Wie heißen Sie?",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "ich",
+      "german": "ich",
+      "english": "I",
+      "pronunciation": "ikh",
+      "example": "Ich wohne in Leeds.",
+      "exampleEnglish": "I live in Leeds.",
+      "note": "The German word for I.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "du",
+      "german": "du",
+      "english": "you (informal, singular)",
+      "pronunciation": "doo",
+      "example": "Wie heißt du?",
+      "exampleEnglish": "What is your name?",
+      "note": "Informal singular you.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "wohnen",
+      "german": "wohnen",
+      "english": "to live / reside",
+      "pronunciation": "VOH-nen",
+      "example": "Ich wohne in Leeds.",
+      "exampleEnglish": "I live in Leeds.",
+      "note": "A regular verb: ich wohne, du wohnst.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "kommen",
+      "german": "kommen",
+      "english": "to come / be from",
+      "pronunciation": "KOM-men",
+      "example": "Ich komme aus England.",
+      "exampleEnglish": "I come from England.",
+      "note": "Use aus for where someone is from.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "aus",
+      "german": "aus",
+      "english": "from / out of",
+      "pronunciation": "ows",
+      "example": "Ich komme aus England.",
+      "exampleEnglish": "I come from England.",
+      "note": "Often used with countries and places of origin.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "england",
+      "german": "England",
+      "english": "England",
+      "pronunciation": "ENG-lant",
+      "example": "Ich komme aus England.",
+      "exampleEnglish": "I come from England.",
+      "note": "Country names are usually used without an article here.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "wie",
+      "german": "wie",
+      "english": "how / what (in questions)",
+      "pronunciation": "vee",
+      "example": "Wie geht es dir?",
+      "exampleEnglish": "How are you?",
+      "note": "A common question word.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "alt",
+      "german": "alt",
+      "english": "old",
+      "pronunciation": "ahlt",
+      "example": "Ich bin 38 Jahre alt.",
+      "exampleEnglish": "I am 38 years old.",
+      "note": "Age is expressed with sein + Jahre alt.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "jahre",
+      "german": "Jahre",
+      "english": "years",
+      "pronunciation": "YAH-ruh",
+      "example": "Ich bin 38 Jahre alt.",
+      "exampleEnglish": "I am 38 years old.",
+      "note": "Plural of Jahr.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    },
+    {
+      "id": "sein",
+      "german": "sein",
+      "english": "to be",
+      "pronunciation": "zine",
+      "example": "Ich bin Matt.",
+      "exampleEnglish": "I am Matt.",
+      "note": "Important irregular verb: ich bin, du bist, er/sie ist.",
+      "level": "A1",
+      "topics": [
+        "first-contact",
+        "about-me"
+      ]
+    }
+  ]
+}
