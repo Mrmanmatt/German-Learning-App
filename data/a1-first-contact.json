@@ -1,0 +1,99 @@
+{
+  "id": "a1-first-contact",
+  "title": "First contact",
+  "level": "A1",
+  "description": "The essentials for greeting someone, being polite and introducing yourself.",
+  "grammar": "German uses different greetings depending on the time of day. In informal situations, you can use du; in more formal situations, Sie is the polite form of “you”.",
+  "items": [
+    {
+      "id": "hallo",
+      "german": "Hallo",
+      "english": "Hello",
+      "pronunciation": "HAH-loh",
+      "example": "Hallo! Wie geht's?",
+      "exampleEnglish": "Hello! How are you?",
+      "note": "A friendly, everyday greeting. Works in most informal situations."
+    },
+    {
+      "id": "guten-morgen",
+      "german": "Guten Morgen",
+      "english": "Good morning",
+      "pronunciation": "GOO-ten MOR-gen",
+      "example": "Guten Morgen, Anna!",
+      "exampleEnglish": "Good morning, Anna!",
+      "note": "Used in the morning."
+    },
+    {
+      "id": "guten-tag",
+      "german": "Guten Tag",
+      "english": "Good day / Hello",
+      "pronunciation": "GOO-ten TAHK",
+      "example": "Guten Tag. Wie heißen Sie?",
+      "exampleEnglish": "Hello. What is your name?",
+      "note": "A polite, fairly formal greeting, especially useful when meeting someone."
+    },
+    {
+      "id": "guten-abend",
+      "german": "Guten Abend",
+      "english": "Good evening",
+      "pronunciation": "GOO-ten AH-bent",
+      "example": "Guten Abend zusammen!",
+      "exampleEnglish": "Good evening, everyone!",
+      "note": "Used in the evening."
+    },
+    {
+      "id": "tschuss",
+      "german": "Tschüss",
+      "english": "Bye",
+      "pronunciation": "CHOOSS",
+      "example": "Tschüss, bis morgen!",
+      "exampleEnglish": "Bye, see you tomorrow!",
+      "note": "A common, informal way to say goodbye."
+    },
+    {
+      "id": "auf-wiedersehen",
+      "german": "Auf Wiedersehen",
+      "english": "Goodbye",
+      "pronunciation": "owf VEE-der-zay-en",
+      "example": "Auf Wiedersehen und vielen Dank.",
+      "exampleEnglish": "Goodbye and thank you very much.",
+      "note": "A more formal way to say goodbye."
+    },
+    {
+      "id": "bitte",
+      "german": "Bitte",
+      "english": "Please / You're welcome",
+      "pronunciation": "BIT-uh",
+      "example": "Ein Wasser, bitte.",
+      "exampleEnglish": "A water, please.",
+      "note": "A very useful word. Its meaning depends on the context."
+    },
+    {
+      "id": "danke",
+      "german": "Danke",
+      "english": "Thank you",
+      "pronunciation": "DAHN-kuh",
+      "example": "Danke schön!",
+      "exampleEnglish": "Thank you very much!",
+      "note": "Use Danke to say thank you. Danke schön is a warmer, fuller version."
+    },
+    {
+      "id": "ich-heisse",
+      "german": "Ich heiße …",
+      "english": "My name is …",
+      "pronunciation": "ikh HIGH-suh",
+      "example": "Hallo, ich heiße Anna.",
+      "exampleEnglish": "Hello, my name is Anna.",
+      "note": "Literally “I am called …”. The ß is pronounced like “ss”."
+    },
+    {
+      "id": "wie-heisst-du",
+      "german": "Wie heißt du?",
+      "english": "What's your name? (informal)",
+      "pronunciation": "vee HIGST doo",
+      "example": "Hallo! Wie heißt du?",
+      "exampleEnglish": "Hello! What's your name?",
+      "note": "Use du when speaking informally to one person. The polite version is: Wie heißen Sie?"
+    }
+  ]
+}
