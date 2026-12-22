@@ -11,5 +11,7 @@ For every release, user-facing fix or temporary testing aid:
 
 Use the latest version's test record as the checklist for the next validation session.
 
+Completed lessons should offer direct entry to each individual activity (vocabulary, recognition, recall and sentence building), not just a full-lesson restart.
+
 
 The Learn should prioritise the next incomplete lesson. Review should provide access to completed lessons, Progress should summarise recorded learning activity, and infrequent maintenance tools such as backup and restore should live under More.
