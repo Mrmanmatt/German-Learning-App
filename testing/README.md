@@ -10,3 +10,6 @@ For every release, user-facing fix or temporary testing aid:
 5. Do not mark a test passed unless it has actually been performed.
 
 Use the latest version's test record as the checklist for the next validation session.
+
+
+The home screen should prioritise lessons and learning progress. Keep infrequent maintenance tools such as backup and restore inside a clearly labelled, collapsed secondary panel rather than the hero area.
