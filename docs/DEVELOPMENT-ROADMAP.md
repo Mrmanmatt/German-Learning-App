@@ -30,6 +30,8 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [ ] Complete user testing of v0.3.0 on phone.
 - [ ] Review all German content and exercise answers.
 
+- [x] 0.5.0: Add Learn / Review / Progress / More navigation, focus the Learn page on the next incomplete lesson, separate completed lessons for review, and move backup tools under More.
+
 ## Phase 3 — Improve retention and exercise variety
 - [ ] Implement proper spaced-repetition scheduling.
 - [ ] Add central mistake notebook and targeted review.
