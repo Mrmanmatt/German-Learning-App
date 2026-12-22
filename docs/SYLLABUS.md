@@ -12,6 +12,8 @@ A2 is the first major milestone. B1 is the longer-term conversational target. Th
 
 ## Course design
 
+The detailed draft lesson-by-lesson plan is maintained in [COURSE-BLUEPRINT.md](COURSE-BLUEPRINT.md). That document expands the 18 modules into a proposed sequence of approximately 72 core lessons, defines the skill progression and sets lesson-authoring and quality standards. It should be reviewed before large-scale app content authoring.
+
 The course is organised by communicative situations. Grammar and vocabulary progress alongside those situations and are revisited in new contexts. Modules are not isolated vocabulary lists.
 
 | Module | Level guide | Communicative outcome |
