@@ -18,7 +18,7 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 
 ## Phase 2 — Structured A1 learning (POC 0.3.x–0.4.x)
 
-- [x] 0.4.0: Replace the temporary testing shortcut with expandable lessons and independent practice entry points for vocabulary, recognition, recall and sentence building.\n- [x] 0.4.2: Move progress export/import into a collapsed Data & Backup panel so the home screen prioritises learning.
+- [x] 0.4.0: Replace the temporary testing shortcut with expandable lessons and independent practice entry points for vocabulary, recognition, recall and sentence building.\n- [x] 0.4.3: Move progress export/import into a collapsed Data & Backup panel so the home screen prioritises learning.
 
 - [x] 0.3.1: Fix shuffled sentence tile mapping; make hint-assisted recall ratings honest; show sentence feedback in a centred overlay.
 - [x] Separate shared vocabulary records from lesson records.
