@@ -180,6 +180,289 @@
           ]
         }
       ]
+    },
+    {
+      "id": "a1-people-and-family",
+      "title": "People and family",
+      "level": "A1",
+      "description": "Talk about your family, ask who people are and describe them simply.",
+      "estimatedMinutes": 9,
+      "vocabularyIds": [
+        "familie",
+        "mutter",
+        "vater",
+        "eltern",
+        "bruder",
+        "schwester",
+        "kind",
+        "sohn",
+        "tochter",
+        "mann",
+        "frau",
+        "mein",
+        "meine",
+        "gross",
+        "klein",
+        "nett",
+        "haben",
+        "wer"
+      ],
+      "grammar": "Use mein with masculine and neuter nouns (mein Vater, mein Kind) and meine with feminine and plural nouns (meine Mutter, meine Eltern). Adjectives after sein do not change their endings: Mein Vater ist groß; meine Schwester ist nett. Haben means to have: ich habe, du hast. When haben takes a masculine object, notice the form einen (Ich habe einen Bruder); with a feminine object, use eine (Ich habe eine Schwester).",
+      "sentences": [
+        {
+          "id": "family-1",
+          "english": "Who is that?",
+          "tokens": [
+            "Wer",
+            "ist",
+            "das?"
+          ]
+        },
+        {
+          "id": "family-2",
+          "english": "This is my mother.",
+          "tokens": [
+            "Das",
+            "ist",
+            "meine",
+            "Mutter."
+          ]
+        },
+        {
+          "id": "family-3",
+          "english": "This is my brother.",
+          "tokens": [
+            "Das",
+            "ist",
+            "mein",
+            "Bruder."
+          ]
+        },
+        {
+          "id": "family-4",
+          "english": "My sister is nice.",
+          "tokens": [
+            "Meine",
+            "Schwester",
+            "ist",
+            "nett."
+          ]
+        },
+        {
+          "id": "family-5",
+          "english": "My father is tall.",
+          "tokens": [
+            "Mein",
+            "Vater",
+            "ist",
+            "groß."
+          ]
+        },
+        {
+          "id": "family-6",
+          "english": "I have a brother.",
+          "tokens": [
+            "Ich",
+            "habe",
+            "einen",
+            "Bruder."
+          ]
+        },
+        {
+          "id": "family-7",
+          "english": "I have a sister.",
+          "tokens": [
+            "Ich",
+            "habe",
+            "eine",
+            "Schwester."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-numbers-and-days",
+      "title": "Numbers and days",
+      "level": "A1",
+      "description": "Use numbers from one to twelve and talk about today, tomorrow and the days of the week.",
+      "estimatedMinutes": 9,
+      "vocabularyIds": [
+        "eins",
+        "zwei",
+        "drei",
+        "vier",
+        "fuenf",
+        "sechs",
+        "sieben",
+        "acht",
+        "neun",
+        "zehn",
+        "elf",
+        "zwoelf",
+        "montag",
+        "dienstag",
+        "mittwoch",
+        "donnerstag",
+        "freitag",
+        "samstag",
+        "sonntag",
+        "heute",
+        "morgen"
+      ],
+      "grammar": "German number words from one to twelve are worth learning as complete forms. Days of the week are nouns, so they begin with a capital letter: Montag, Dienstag and so on. Use heute (today) and morgen (tomorrow) without a preposition: Heute ist Montag. Morgen ist Dienstag. When saying on a particular day, use am: am Montag.",
+      "sentences": [
+        {
+          "id": "numbers-1",
+          "english": "I am eight years old.",
+          "tokens": [
+            "Ich",
+            "bin",
+            "acht",
+            "Jahre",
+            "alt."
+          ]
+        },
+        {
+          "id": "numbers-2",
+          "english": "I am twelve years old.",
+          "tokens": [
+            "Ich",
+            "bin",
+            "zwölf",
+            "Jahre",
+            "alt."
+          ]
+        },
+        {
+          "id": "days-1",
+          "english": "Today is Monday.",
+          "tokens": [
+            "Heute",
+            "ist",
+            "Montag."
+          ]
+        },
+        {
+          "id": "days-2",
+          "english": "Tomorrow is Tuesday.",
+          "tokens": [
+            "Morgen",
+            "ist",
+            "Dienstag."
+          ]
+        },
+        {
+          "id": "days-3",
+          "english": "Today is Friday.",
+          "tokens": [
+            "Heute",
+            "ist",
+            "Freitag."
+          ]
+        },
+        {
+          "id": "days-4",
+          "english": "On Monday, I learn German.",
+          "tokens": [
+            "Am",
+            "Montag",
+            "lerne",
+            "ich",
+            "Deutsch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-telling-the-time",
+      "title": "Telling the time",
+      "level": "A1",
+      "description": "Ask what time it is, understand simple clock times and say when something happens.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "uhr",
+        "um",
+        "wann",
+        "wie-spaet",
+        "halb",
+        "viertel",
+        "vor",
+        "nach",
+        "eins",
+        "zwei",
+        "drei",
+        "vier",
+        "sieben",
+        "acht",
+        "neun",
+        "zehn"
+      ],
+      "grammar": "Ask Wie spät ist es? to find out the time. For an exact hour, use number + Uhr: Es ist acht Uhr. Use um + time to say when something happens: Ich lerne um acht Uhr. German also uses nach (past) and vor (to): Viertel nach drei is 3:15 and Viertel vor vier is 3:45. Be careful with halb: halb acht means 7:30 — halfway to eight.",
+      "sentences": [
+        {
+          "id": "time-1",
+          "english": "What time is it?",
+          "tokens": [
+            "Wie",
+            "spät",
+            "ist",
+            "es?"
+          ]
+        },
+        {
+          "id": "time-2",
+          "english": "It is eight o'clock.",
+          "tokens": [
+            "Es",
+            "ist",
+            "acht",
+            "Uhr."
+          ]
+        },
+        {
+          "id": "time-3",
+          "english": "It is half past seven.",
+          "tokens": [
+            "Es",
+            "ist",
+            "halb",
+            "acht."
+          ]
+        },
+        {
+          "id": "time-4",
+          "english": "It is quarter past three.",
+          "tokens": [
+            "Es",
+            "ist",
+            "Viertel",
+            "nach",
+            "drei."
+          ]
+        },
+        {
+          "id": "time-5",
+          "english": "It is quarter to four.",
+          "tokens": [
+            "Es",
+            "ist",
+            "Viertel",
+            "vor",
+            "vier."
+          ]
+        },
+        {
+          "id": "time-6",
+          "english": "I study at eight o'clock.",
+          "tokens": [
+            "Ich",
+            "lerne",
+            "um",
+            "acht",
+            "Uhr."
+          ]
+        }
+      ]
     }
   ]
 }
