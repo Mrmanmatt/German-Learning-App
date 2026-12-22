@@ -10,7 +10,7 @@ for(const [id,s] of Object.entries(progress.items)){progress.items[id]={...s,rec
 progress.schemaVersion=3;
 const DAY=86400000;
 const dueAt=days=>new Date(Date.now()+days*DAY).toISOString();
-function ensureReview(id){const s=state(id);if(!s.review){s.review={firstSeen:s.lastSeen||null,nextDueAt:s.lastSeen?new Date().toISOString():null,intervalDays:0,successes:0,misses:0,lastOutcome:s.lastSeen?'legacy':'new'}}return s.review}
+function ensureReview(id){const s=progress.items[id]||(progress.items[id]={recognitionCorrect:0,recognitionWrong:0,recallKnown:0,recallNearly:0,recallUnknown:0,hints:0});if(!s.review){s.review={firstSeen:s.lastSeen||null,nextDueAt:s.lastSeen?new Date().toISOString():null,intervalDays:0,successes:0,misses:0,lastOutcome:s.lastSeen?'legacy':'new'}}return s.review}
 function encounter(id){const r=ensureReview(id);if(!r.firstSeen){r.firstSeen=new Date().toISOString();r.nextDueAt=dueAt(1);r.intervalDays=0;r.lastOutcome='new';save()}}
 function scheduleRecall(id,outcome){const r=ensureReview(id);let days;if(outcome==='recallKnown'){days=r.intervalDays>=30?60:r.intervalDays>=14?30:r.intervalDays>=7?14:r.intervalDays>=4?7:4;r.successes=(r.successes||0)+1}else if(outcome==='recallNearly'){days=2;r.successes=0}else{days=1;r.successes=0;r.misses=(r.misses||0)+1}r.intervalDays=days;r.lastOutcome=outcome;r.lastReviewedAt=new Date().toISOString();r.nextDueAt=dueAt(days)}
 function dueWords(){const now=Date.now();return vocabulary.filter(v=>{const r=progress.items[v.id]?.review;return r?.firstSeen&&r.nextDueAt&&new Date(r.nextDueAt).getTime()<=now}).sort((a,b)=>{const ar=progress.items[a.id].review,br=progress.items[b.id].review;return (br.misses||0)-(ar.misses||0)||new Date(ar.nextDueAt)-new Date(br.nextDueAt)})}
