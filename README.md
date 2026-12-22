@@ -2,9 +2,9 @@
 
 A mobile-first German-learning app designed around practical conversation, CEFR-aligned progression and durable recall.
 
-> **Current version: 0.7.0 — Spaced-repetition review POC**
+> **Current version: 0.7.1 — Spaced-repetition initialisation fix**
 >
-> The app now has three A1 lessons, shared vocabulary records, multiple-choice recognition, hint-assisted recall, selectable sentence construction and manual progress backup/restore (in a secondary Data & Backup panel), expandable lessons with independent section practice, a clickable file-version panel, four-section bottom navigation (Learn, Review, Progress and More), a next-incomplete-lesson focus, and a scheduled review queue that brings encountered vocabulary back for self-assessed recall. The review queue includes every due word and can be stopped at any point; unattempted words remain due. Recall outcomes schedule the next review while recognition remains separate. It remains an early prototype.
+> The app now has three A1 lessons, shared vocabulary records, multiple-choice recognition, hint-assisted recall, selectable sentence construction and manual progress backup/restore (in a secondary Data & Backup panel), expandable lessons with independent section practice, a clickable file-version panel, four-section bottom navigation (Learn, Review, Progress and More), a next-incomplete-lesson focus, and a scheduled review queue that brings encountered vocabulary back for self-assessed recall. Version 0.7.1 fixes an initialisation-order error affecting existing progress migration. The review queue includes every due word and can be stopped at any point; unattempted words remain due. Recall outcomes schedule the next review while recognition remains separate. It remains an early prototype.
 
 ## Learning goal
 
