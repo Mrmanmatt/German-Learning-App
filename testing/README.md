@@ -2,8 +2,8 @@
 
 This folder is the release-by-release testing log for the German Learning App.
 
-For every release or user-facing fix:
-1. Increment the version shown in the app header and README before publishing. Create a file named `vX.Y.Z.md` for the new version.
+For every release, user-facing fix or temporary testing aid:
+1. Increment the version shown in the app header and README before publishing. Clearly label temporary testing controls and record their planned removal. Create a file named `vX.Y.Z.md` for the new version.
 2. Record the build scope and test checklist before release.
 3. Test on a real phone as well as desktop where relevant.
 4. Record results, defects, browser/device details and follow-up GitHub Issues.
