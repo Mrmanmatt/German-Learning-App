@@ -2,7 +2,7 @@
 
 A mobile-first German-learning app designed around practical conversation, CEFR-aligned progression and durable recall.
 
-> **Current version: 0.4.2 — Structured A1 learning POC**
+> **Current version: 0.4.3 — Structured A1 learning POC**
 >
 > The app now has two A1 lessons, shared vocabulary records, multiple-choice recognition, hint-assisted recall, selectable sentence construction and manual progress backup/restore (in a secondary Data & Backup panel), expandable lessons with independent section practice and a clickable file-version panel. It remains an early prototype.
 
@@ -68,7 +68,7 @@ docs/
   DEVELOPMENT-ROADMAP.md
 testing/
   README.md
-  v0.4.2.md
+  v0.4.3.md
   v0.4.0.md
   v0.3.0.md
 ```
