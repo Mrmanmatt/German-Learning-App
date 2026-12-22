@@ -8,7 +8,7 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] Document learning methodology and vocabulary/review model.
 - [x] Formalise v1 structured content schema.
 - [x] Draft detailed A1–B1 lesson-by-lesson course blueprint (`docs/COURSE-BLUEPRINT.md`).
-- [ ] Review and agree the detailed lesson sequence and module outcomes.
+- [x] Review and lock the detailed lesson sequence and module outcomes.
 
 ## Phase 1 — First learning loop (POC 0.2.0)
 - [x] Mobile-first app shell.
@@ -40,8 +40,10 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [ ] Validate and tune spaced-repetition intervals through real use.
 - [ ] Add central mistake notebook and targeted review.
 - [ ] Add picture-based vocabulary practice.
-- [x] 0.8.0: Add People and Family, Numbers and Days, and Telling the Time lessons, with shared vocabulary and sentence-building practice.
-- [ ] Add further A1 lessons and grammar concept records.
+- [x] 0.9.0: Add People and Family, Numbers and Days, and Telling the Time lessons, with shared vocabulary and sentence-building practice.
+- [x] 0.9.0: Populate all eight A1 modules with 32 lessons and expanded shared vocabulary/sentence content.
+- [ ] Review A1 lesson quality and exercise balance through learner testing.
+- [ ] Add dedicated grammar concept records and audio/listening activities.
 - [ ] Add safer backup merge/restore validation and backup reminders.
 
 ## Phase 4 — Listening and conversation
