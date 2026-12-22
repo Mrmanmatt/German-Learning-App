@@ -31,14 +31,15 @@ Build practical conversational German from beginner level towards **CEFR B1**, w
 | A1 Where I'm From lesson | Implemented |
 | A1 People and Family lesson | Implemented |
 | A1 Numbers and Days lesson | Implemented |
-| A1 Telling the Time lesson | Implemented | |
+| A1 Telling the Time lesson | Implemented |
 | Shared vocabulary data referenced by lessons | Implemented |
 | Phrase explanations, pronunciation guides and examples | Implemented |
 | Multiple-choice recognition | Implemented |
 | Hint-assisted self-assessed recall | Implemented |
 | Selectable word-tile sentence construction | Implemented |
 | Local progress tracking for recognition, recall, hints and sentence attempts | Implemented |
-| Manual JSON progress export/import | Implemented |\n| Expandable lesson cards with full-lesson or individual-section practice | Implemented |
+| Manual JSON progress export/import | Implemented |
+| Expandable lesson cards with full-lesson or individual-section practice | Implemented |
 | Automatic daily remote backups | Planned |
 | First spaced-repetition review queue with recall-based scheduling | Implemented (initial version) |
 | Upcoming review counts and per-word scheduled dates | Implemented (v0.7.2) |
