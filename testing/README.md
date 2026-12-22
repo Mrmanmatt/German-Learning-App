@@ -15,3 +15,6 @@ Completed lessons should offer direct entry to each individual activity (vocabul
 
 
 The Learn should prioritise the next incomplete lesson. Review should provide access to completed lessons, Progress should summarise recorded learning activity, and infrequent maintenance tools such as backup and restore should live under More.
+
+
+The More page's Data & backup panel should retain the same inset spacing and visible border as the other standard content panels.
