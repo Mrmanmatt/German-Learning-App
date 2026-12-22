@@ -68,6 +68,8 @@ docs/
   DEVELOPMENT-ROADMAP.md
 testing/
   README.md
+  v0.4.1.md
+  v0.4.0.md
   v0.3.0.md
 ```
 
