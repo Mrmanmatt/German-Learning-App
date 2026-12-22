@@ -12,4 +12,4 @@ For every release, user-facing fix or temporary testing aid:
 Use the latest version's test record as the checklist for the next validation session.
 
 
-The home screen should prioritise lessons and learning progress. Keep infrequent maintenance tools such as backup and restore inside a clearly labelled, collapsed secondary panel rather than the hero area.
+The Learn should prioritise the next incomplete lesson. Review should provide access to completed lessons, Progress should summarise recorded learning activity, and infrequent maintenance tools such as backup and restore should live under More.
