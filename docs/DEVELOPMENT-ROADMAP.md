@@ -7,7 +7,8 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] Establish CEFR A1–B1 syllabus direction.
 - [x] Document learning methodology and vocabulary/review model.
 - [x] Formalise v1 structured content schema.
-- [ ] Refine syllabus module outcomes.
+- [x] Draft detailed A1–B1 lesson-by-lesson course blueprint (`docs/COURSE-BLUEPRINT.md`).
+- [ ] Review and agree the detailed lesson sequence and module outcomes.
 
 ## Phase 1 — First learning loop (POC 0.2.0)
 - [x] Mobile-first app shell.
