@@ -307,7 +307,8 @@
         "samstag",
         "sonntag",
         "heute",
-        "morgen"
+        "morgen",
+        "am"
       ],
       "grammar": "German number words from one to twelve are worth learning as complete forms. Days of the week are nouns, so they begin with a capital letter: Montag, Dienstag and so on. Use heute (today) and morgen (tomorrow) without a preposition: Heute ist Montag. Morgen ist Dienstag. When saying on a particular day, use am: am Montag.",
       "sentences": [
