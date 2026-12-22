@@ -35,6 +35,7 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 
 ## Phase 3 — Improve retention and exercise variety
 - [x] 0.7.0: Add first spaced-repetition queue for all encountered vocabulary, with recall-based intervals and interruptible sessions.
+- [x] 0.7.2: Show upcoming review counts and each word's next scheduled date/time on Review and Progress.
 - [ ] Validate and tune spaced-repetition intervals through real use.
 - [ ] Add central mistake notebook and targeted review.
 - [ ] Add picture-based vocabulary practice.
