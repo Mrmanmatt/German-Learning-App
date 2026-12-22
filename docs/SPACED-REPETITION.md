@@ -52,3 +52,22 @@ Use this history to create short targeted practice.
 - A missed day does not create a penalty or reset progress.
 
 Exact interval values and algorithm behaviour are an implementation decision to validate during the spaced-repetition milestone.
+
+
+## First implementation (v0.7.0)
+
+The first implementation uses one primary productive-recall schedule per vocabulary item. A word enters the system on first encounter in vocabulary learning, recognition or recall. New words are initially due after one day. If the learner recalls a word before its initial due date as part of a lesson or standalone recall activity, that result sets its next due date.
+
+Initial intervals:
+
+| Outcome | Next interval |
+|---|---:|
+| Did not know | 1 day |
+| Nearly / needed a hint | 2 days |
+| Knew it without a hint | 4 days initially, then 7, 14, 30 and 60 days after continued successful recall |
+
+A missed or hint-assisted answer does not earn the longer successful-recall progression. Recognition attempts update recognition statistics only and do not extend the recall interval. The Review page offers every currently due word in one session. The learner can exit at any time; words not attempted remain due. A missed day does not reset the schedule or create a penalty.
+
+Existing progress records that have a lastSeen timestamp but no review schedule are migrated as already encountered and made due immediately, so previously practised vocabulary is not lost from the review system. Review state is included in JSON backups.
+
+This is intentionally a transparent first pass. The interval values, ordering and learner experience should be adjusted based on real use rather than treated as a scientifically precise prediction.
