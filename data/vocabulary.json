@@ -384,6 +384,705 @@
       "topics": [
         "where-im-from"
       ]
+    },
+    {
+      "id": "familie",
+      "german": "die Familie",
+      "english": "family",
+      "pronunciation": "fah-MEE-lee-uh",
+      "example": "Das ist meine Familie.",
+      "exampleEnglish": "This is my family.",
+      "note": "Feminine noun: die Familie. Plural: die Familien.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Familien",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "mutter",
+      "german": "die Mutter",
+      "english": "mother",
+      "pronunciation": "MOO-ter",
+      "example": "Meine Mutter ist nett.",
+      "exampleEnglish": "My mother is nice.",
+      "note": "Feminine noun: die Mutter. Plural: die Mütter.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Mütter",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "vater",
+      "german": "der Vater",
+      "english": "father",
+      "pronunciation": "FAH-ter",
+      "example": "Mein Vater ist groß.",
+      "exampleEnglish": "My father is tall.",
+      "note": "Masculine noun: der Vater. Plural: die Väter.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Väter",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "eltern",
+      "german": "die Eltern",
+      "english": "parents",
+      "pronunciation": "EL-tern",
+      "example": "Meine Eltern wohnen in England.",
+      "exampleEnglish": "My parents live in England.",
+      "note": "Plural-only in normal use: die Eltern.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "plural",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "bruder",
+      "german": "der Bruder",
+      "english": "brother",
+      "pronunciation": "BROO-der",
+      "example": "Ich habe einen Bruder.",
+      "exampleEnglish": "I have a brother.",
+      "note": "Masculine noun: der Bruder. Plural: die Brüder.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Brüder",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "schwester",
+      "german": "die Schwester",
+      "english": "sister",
+      "pronunciation": "SHVES-ter",
+      "example": "Ich habe eine Schwester.",
+      "exampleEnglish": "I have a sister.",
+      "note": "Feminine noun: die Schwester. Plural: die Schwestern.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Schwestern",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "kind",
+      "german": "das Kind",
+      "english": "child",
+      "pronunciation": "kint",
+      "example": "Das Kind ist klein.",
+      "exampleEnglish": "The child is small.",
+      "note": "Neuter noun: das Kind. Plural: die Kinder.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "plural": "Kinder",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "sohn",
+      "german": "der Sohn",
+      "english": "son",
+      "pronunciation": "zohn",
+      "example": "Mein Sohn ist nett.",
+      "exampleEnglish": "My son is nice.",
+      "note": "Masculine noun: der Sohn. Plural: die Söhne.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Söhne",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "tochter",
+      "german": "die Tochter",
+      "english": "daughter",
+      "pronunciation": "TOKH-ter",
+      "example": "Meine Tochter ist groß.",
+      "exampleEnglish": "My daughter is tall.",
+      "note": "Feminine noun: die Tochter. Plural: die Töchter.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Töchter",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "mann",
+      "german": "der Mann",
+      "english": "man / husband",
+      "pronunciation": "man",
+      "example": "Der Mann ist groß.",
+      "exampleEnglish": "The man is tall.",
+      "note": "Masculine noun: der Mann. Plural: die Männer.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Männer",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "frau",
+      "german": "die Frau",
+      "english": "woman / wife",
+      "pronunciation": "frow",
+      "example": "Die Frau ist nett.",
+      "exampleEnglish": "The woman is nice.",
+      "note": "Feminine noun: die Frau. Plural: die Frauen.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Frauen",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "mein",
+      "german": "mein",
+      "english": "my (with masculine or neuter nouns)",
+      "pronunciation": "mine",
+      "example": "Mein Vater ist nett.",
+      "exampleEnglish": "My father is nice.",
+      "note": "Use mein with masculine and neuter nouns in the subject form: mein Vater, mein Kind.",
+      "level": "A1",
+      "partOfSpeech": "possessive",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "meine",
+      "german": "meine",
+      "english": "my (with feminine or plural nouns)",
+      "pronunciation": "MY-nuh",
+      "example": "Meine Mutter ist nett.",
+      "exampleEnglish": "My mother is nice.",
+      "note": "Use meine with feminine and plural nouns in the subject form: meine Mutter, meine Eltern.",
+      "level": "A1",
+      "partOfSpeech": "possessive",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "gross",
+      "german": "groß",
+      "english": "big / tall",
+      "pronunciation": "grohss",
+      "example": "Mein Bruder ist groß.",
+      "exampleEnglish": "My brother is tall.",
+      "note": "The ß is pronounced like ss. Groß can mean big or tall, depending on context.",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "klein",
+      "german": "klein",
+      "english": "small / short",
+      "pronunciation": "kline",
+      "example": "Das Kind ist klein.",
+      "exampleEnglish": "The child is small.",
+      "note": "Klein can mean small or short, depending on context.",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "nett",
+      "german": "nett",
+      "english": "nice / kind",
+      "pronunciation": "net",
+      "example": "Meine Schwester ist nett.",
+      "exampleEnglish": "My sister is nice.",
+      "note": "A useful everyday adjective for describing people.",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "haben",
+      "german": "haben",
+      "english": "to have",
+      "pronunciation": "HAH-ben",
+      "example": "Ich habe einen Bruder.",
+      "exampleEnglish": "I have a brother.",
+      "note": "Present tense: ich habe, du hast, er/sie hat. With a person or thing as the object, the form can change (einen Bruder / eine Schwester).",
+      "level": "A1",
+      "partOfSpeech": "verb",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "wer",
+      "german": "wer",
+      "english": "who",
+      "pronunciation": "vair",
+      "example": "Wer ist das?",
+      "exampleEnglish": "Who is that?",
+      "note": "Use wer to ask who someone is.",
+      "level": "A1",
+      "partOfSpeech": "question word",
+      "topics": [
+        "people-family"
+      ]
+    },
+    {
+      "id": "eins",
+      "german": "eins",
+      "english": "one",
+      "pronunciation": "ines",
+      "example": "Ich bin eins Jahre alt.",
+      "exampleEnglish": "I am one years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "zwei",
+      "german": "zwei",
+      "english": "two",
+      "pronunciation": "tsvy",
+      "example": "Ich bin zwei Jahre alt.",
+      "exampleEnglish": "I am two years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "drei",
+      "german": "drei",
+      "english": "three",
+      "pronunciation": "dry",
+      "example": "Ich bin drei Jahre alt.",
+      "exampleEnglish": "I am three years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "vier",
+      "german": "vier",
+      "english": "four",
+      "pronunciation": "feer",
+      "example": "Ich bin vier Jahre alt.",
+      "exampleEnglish": "I am four years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "fuenf",
+      "german": "fünf",
+      "english": "five",
+      "pronunciation": "fuenf",
+      "example": "Ich bin fünf Jahre alt.",
+      "exampleEnglish": "I am five years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "sechs",
+      "german": "sechs",
+      "english": "six",
+      "pronunciation": "zeks",
+      "example": "Ich bin sechs Jahre alt.",
+      "exampleEnglish": "I am six years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "sieben",
+      "german": "sieben",
+      "english": "seven",
+      "pronunciation": "ZEE-ben",
+      "example": "Ich bin sieben Jahre alt.",
+      "exampleEnglish": "I am seven years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "acht",
+      "german": "acht",
+      "english": "eight",
+      "pronunciation": "akht",
+      "example": "Ich bin acht Jahre alt.",
+      "exampleEnglish": "I am eight years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "neun",
+      "german": "neun",
+      "english": "nine",
+      "pronunciation": "noyn",
+      "example": "Ich bin neun Jahre alt.",
+      "exampleEnglish": "I am nine years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "zehn",
+      "german": "zehn",
+      "english": "ten",
+      "pronunciation": "tsayn",
+      "example": "Ich bin zehn Jahre alt.",
+      "exampleEnglish": "I am ten years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "elf",
+      "german": "elf",
+      "english": "eleven",
+      "pronunciation": "elf",
+      "example": "Ich bin elf Jahre alt.",
+      "exampleEnglish": "I am eleven years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "zwoelf",
+      "german": "zwölf",
+      "english": "twelve",
+      "pronunciation": "tsvurl",
+      "example": "Ich bin zwölf Jahre alt.",
+      "exampleEnglish": "I am twelve years old.",
+      "note": "A number word. Remember to learn the sound as well as the written form.",
+      "level": "A1",
+      "partOfSpeech": "number",
+      "topics": [
+        "numbers-days"
+      ]
+    },
+    {
+      "id": "montag",
+      "german": "Montag",
+      "english": "Monday",
+      "pronunciation": "MOHN-tahk",
+      "example": "Heute ist Montag.",
+      "exampleEnglish": "Today is Monday.",
+      "note": "Days of the week are masculine nouns and are capitalised: der Montag. Use am before a day when saying on Monday: am Montag.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "topics": [
+        "numbers-days",
+        "time"
+      ]
+    },
+    {
+      "id": "dienstag",
+      "german": "Dienstag",
+      "english": "Tuesday",
+      "pronunciation": "DEENS-tahk",
+      "example": "Heute ist Dienstag.",
+      "exampleEnglish": "Today is Tuesday.",
+      "note": "Days of the week are masculine nouns and are capitalised: der Montag. Use am before a day when saying on Monday: am Montag.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "topics": [
+        "numbers-days",
+        "time"
+      ]
+    },
+    {
+      "id": "mittwoch",
+      "german": "Mittwoch",
+      "english": "Wednesday",
+      "pronunciation": "MIT-vokh",
+      "example": "Heute ist Mittwoch.",
+      "exampleEnglish": "Today is Wednesday.",
+      "note": "Days of the week are masculine nouns and are capitalised: der Montag. Use am before a day when saying on Monday: am Montag.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "topics": [
+        "numbers-days",
+        "time"
+      ]
+    },
+    {
+      "id": "donnerstag",
+      "german": "Donnerstag",
+      "english": "Thursday",
+      "pronunciation": "DON-ers-tahk",
+      "example": "Heute ist Donnerstag.",
+      "exampleEnglish": "Today is Thursday.",
+      "note": "Days of the week are masculine nouns and are capitalised: der Montag. Use am before a day when saying on Monday: am Montag.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "topics": [
+        "numbers-days",
+        "time"
+      ]
+    },
+    {
+      "id": "freitag",
+      "german": "Freitag",
+      "english": "Friday",
+      "pronunciation": "FRY-tahk",
+      "example": "Heute ist Freitag.",
+      "exampleEnglish": "Today is Friday.",
+      "note": "Days of the week are masculine nouns and are capitalised: der Montag. Use am before a day when saying on Monday: am Montag.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "topics": [
+        "numbers-days",
+        "time"
+      ]
+    },
+    {
+      "id": "samstag",
+      "german": "Samstag",
+      "english": "Saturday",
+      "pronunciation": "ZAHMS-tahk",
+      "example": "Heute ist Samstag.",
+      "exampleEnglish": "Today is Saturday.",
+      "note": "Days of the week are masculine nouns and are capitalised: der Montag. Use am before a day when saying on Monday: am Montag.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "topics": [
+        "numbers-days",
+        "time"
+      ]
+    },
+    {
+      "id": "sonntag",
+      "german": "Sonntag",
+      "english": "Sunday",
+      "pronunciation": "ZON-tahk",
+      "example": "Heute ist Sonntag.",
+      "exampleEnglish": "Today is Sunday.",
+      "note": "Days of the week are masculine nouns and are capitalised: der Montag. Use am before a day when saying on Monday: am Montag.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "topics": [
+        "numbers-days",
+        "time"
+      ]
+    },
+    {
+      "id": "heute",
+      "german": "heute",
+      "english": "today",
+      "pronunciation": "HOY-tuh",
+      "example": "Heute ist Montag.",
+      "exampleEnglish": "Today is Monday.",
+      "note": "Use heute without a preposition.",
+      "level": "A1",
+      "partOfSpeech": "adverb",
+      "topics": [
+        "numbers-days",
+        "time"
+      ]
+    },
+    {
+      "id": "morgen",
+      "german": "morgen",
+      "english": "tomorrow",
+      "pronunciation": "MOR-gen",
+      "example": "Morgen ist Dienstag.",
+      "exampleEnglish": "Tomorrow is Tuesday.",
+      "note": "Lowercase morgen means tomorrow. Der Morgen with a capital M means the morning.",
+      "level": "A1",
+      "partOfSpeech": "adverb",
+      "topics": [
+        "numbers-days",
+        "time"
+      ]
+    },
+    {
+      "id": "uhr",
+      "german": "die Uhr",
+      "english": "clock / o'clock",
+      "pronunciation": "oor",
+      "example": "Es ist acht Uhr.",
+      "exampleEnglish": "It is eight o'clock.",
+      "note": "Use Uhr after a number to give an exact hour: acht Uhr. Feminine noun: die Uhr; plural: die Uhren.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Uhren",
+      "topics": [
+        "time"
+      ]
+    },
+    {
+      "id": "um",
+      "german": "um",
+      "english": "at (a time)",
+      "pronunciation": "oom",
+      "example": "Ich lerne um acht Uhr.",
+      "exampleEnglish": "I study at eight o'clock.",
+      "note": "Use um before a clock time when saying when something happens: um acht Uhr.",
+      "level": "A1",
+      "partOfSpeech": "preposition",
+      "topics": [
+        "time"
+      ]
+    },
+    {
+      "id": "wann",
+      "german": "wann",
+      "english": "when",
+      "pronunciation": "vahn",
+      "example": "Wann kommst du?",
+      "exampleEnglish": "When are you coming?",
+      "note": "Use wann to ask about the time or occasion something happens.",
+      "level": "A1",
+      "partOfSpeech": "question word",
+      "topics": [
+        "time"
+      ]
+    },
+    {
+      "id": "wie-spaet",
+      "german": "Wie spät?",
+      "english": "What time?",
+      "pronunciation": "vee shpayt",
+      "example": "Wie spät ist es?",
+      "exampleEnglish": "What time is it?",
+      "note": "The full question is Wie spät ist es? (What time is it?).",
+      "level": "A1",
+      "partOfSpeech": "question phrase",
+      "topics": [
+        "time"
+      ]
+    },
+    {
+      "id": "halb",
+      "german": "halb",
+      "english": "half / half past (German time expression)",
+      "pronunciation": "halp",
+      "example": "Es ist halb acht.",
+      "exampleEnglish": "It is half past seven (7:30).",
+      "note": "Important: halb acht means 7:30 in German — halfway to eight, not 8:30.",
+      "level": "A1",
+      "partOfSpeech": "adverb",
+      "topics": [
+        "time"
+      ]
+    },
+    {
+      "id": "viertel",
+      "german": "das Viertel",
+      "english": "quarter",
+      "pronunciation": "FEER-tel",
+      "example": "Es ist Viertel nach drei.",
+      "exampleEnglish": "It is quarter past three.",
+      "note": "Used with nach (past) and vor (to) for quarter-hour times. Neuter noun: das Viertel.",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "plural": "Viertel",
+      "topics": [
+        "time"
+      ]
+    },
+    {
+      "id": "vor",
+      "german": "vor",
+      "english": "to / before (a time)",
+      "pronunciation": "for",
+      "example": "Es ist Viertel vor vier.",
+      "exampleEnglish": "It is quarter to four.",
+      "note": "For clock times, vor means the number of minutes before the next hour.",
+      "level": "A1",
+      "partOfSpeech": "preposition",
+      "topics": [
+        "time"
+      ]
+    },
+    {
+      "id": "nach",
+      "german": "nach",
+      "english": "past / after (a time)",
+      "pronunciation": "nahkh",
+      "example": "Es ist Viertel nach drei.",
+      "exampleEnglish": "It is quarter past three.",
+      "note": "For clock times, nach means the number of minutes after the hour.",
+      "level": "A1",
+      "partOfSpeech": "preposition",
+      "topics": [
+        "time"
+      ]
     }
   ]
 }
