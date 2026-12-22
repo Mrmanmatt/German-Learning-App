@@ -18,3 +18,6 @@ The Learn should prioritise the next incomplete lesson. Review should provide ac
 
 
 The More page's Data & backup panel should retain the same inset spacing and visible border as the other standard content panels.
+
+
+The scheduled Review queue should offer every due word, allow the learner to end a session at any point, and leave unattempted words due for the next session. Recall outcomes schedule reviews; recognition must not be counted as productive recall.
