@@ -31,4 +31,4 @@ Version 0.7.2 exposes the upcoming review schedule. Review and Progress show cou
 Version 0.8.0 adds three A1 lessons and new shared vocabulary. Check all lesson sections independently, verify German number/day/time expressions and confirm the expanded vocabulary count and review schedule.
 
 
-Version 0.9.0 expands the app to the complete first-pass A1 course: 32 lessons across eight modules. Check lesson ordering, all independent activity entry points, vocabulary references, German examples, sentence answers and preservation of existing progress. Audio and dialogue activities are not included in this release.
+Version 0.9.0 expands the app to the complete first-pass A1 course: 33 lessons across eight modules. Check lesson ordering, all independent activity entry points, vocabulary references, German examples, sentence answers and preservation of existing progress. Audio and dialogue activities are not included in this release.
