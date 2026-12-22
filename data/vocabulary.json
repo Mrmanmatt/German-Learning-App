@@ -280,6 +280,110 @@
         "first-contact",
         "about-me"
       ]
+    },
+    {
+      "id": "deutschland",
+      "german": "Deutschland",
+      "english": "Germany",
+      "pronunciation": "DOYCH-lant",
+      "example": "Ich komme aus Deutschland.",
+      "exampleEnglish": "I come from Germany.",
+      "note": "Country name; used without an article in this sentence.",
+      "level": "A1",
+      "topics": [
+        "where-im-from"
+      ]
+    },
+    {
+      "id": "frankreich",
+      "german": "Frankreich",
+      "english": "France",
+      "pronunciation": "FRANK-rykh",
+      "example": "Ich komme aus Frankreich.",
+      "exampleEnglish": "I come from France.",
+      "note": "Country name; used without an article in this sentence.",
+      "level": "A1",
+      "topics": [
+        "where-im-from"
+      ]
+    },
+    {
+      "id": "spanien",
+      "german": "Spanien",
+      "english": "Spain",
+      "pronunciation": "SHPAY-nee-en",
+      "example": "Ich komme aus Spanien.",
+      "exampleEnglish": "I come from Spain.",
+      "note": "Country name; used without an article in this sentence.",
+      "level": "A1",
+      "topics": [
+        "where-im-from"
+      ]
+    },
+    {
+      "id": "italien",
+      "german": "Italien",
+      "english": "Italy",
+      "pronunciation": "ee-TAH-lee-en",
+      "example": "Ich komme aus Italien.",
+      "exampleEnglish": "I come from Italy.",
+      "note": "Country name; used without an article in this sentence.",
+      "level": "A1",
+      "topics": [
+        "where-im-from"
+      ]
+    },
+    {
+      "id": "deutsch",
+      "german": "Deutsch",
+      "english": "German (the language)",
+      "pronunciation": "DOYCH",
+      "example": "Ich lerne Deutsch.",
+      "exampleEnglish": "I am learning German.",
+      "note": "Language names are capitalised in German.",
+      "level": "A1",
+      "topics": [
+        "where-im-from"
+      ]
+    },
+    {
+      "id": "englisch",
+      "german": "Englisch",
+      "english": "English (the language)",
+      "pronunciation": "ENG-lish",
+      "example": "Ich spreche Englisch.",
+      "exampleEnglish": "I speak English.",
+      "note": "Language names are capitalised in German.",
+      "level": "A1",
+      "topics": [
+        "where-im-from"
+      ]
+    },
+    {
+      "id": "sprechen",
+      "german": "sprechen",
+      "english": "to speak",
+      "pronunciation": "SHPREKH-en",
+      "example": "Ich spreche Englisch. Du sprichst Deutsch.",
+      "exampleEnglish": "I speak English. You speak German.",
+      "note": "The verb changes with the subject: ich spreche, du sprichst.",
+      "level": "A1",
+      "topics": [
+        "where-im-from"
+      ]
+    },
+    {
+      "id": "lernen",
+      "german": "lernen",
+      "english": "to learn",
+      "pronunciation": "LEHR-nen",
+      "example": "Ich lerne Deutsch.",
+      "exampleEnglish": "I am learning German.",
+      "note": "A regular verb: ich lerne, du lernst.",
+      "level": "A1",
+      "topics": [
+        "where-im-from"
+      ]
     }
   ]
 }
