@@ -2,9 +2,9 @@
 
 A mobile-first German-learning app designed around practical conversation, CEFR-aligned progression and durable recall.
 
-> **Current version: 0.4.3 — Structured A1 learning POC**
+> **Current version: 0.5.0 — Structured A1 learning POC**
 >
-> The app now has two A1 lessons, shared vocabulary records, multiple-choice recognition, hint-assisted recall, selectable sentence construction and manual progress backup/restore (in a secondary Data & Backup panel), expandable lessons with independent section practice and a clickable file-version panel. It remains an early prototype.
+> The app now has two A1 lessons, shared vocabulary records, multiple-choice recognition, hint-assisted recall, selectable sentence construction and manual progress backup/restore (in a secondary Data & Backup panel), expandable lessons with independent section practice a clickable file-version panel, four-section bottom navigation (Learn, Review, Progress and More), a next-incomplete-lesson focus, and a dedicated completed-lesson review area. It remains an early prototype.
 
 ## Learning goal
 
@@ -46,7 +46,7 @@ Build practical conversational German from beginner level towards **CEFR B1**, w
 
 **https://mrmanmatt.github.io/German-Learning-App/**
 
-The app is a static site with no build step. Progress is stored in the browser on the device being used. Export a backup regularly using the home-screen backup control. Importing a backup merges it with local progress; keep exported files somewhere safe.
+The app is a static site with no build step. Progress is stored in the browser on the device being used. Export a backup regularly from More → Data & backup. Importing a backup merges it with local progress; keep exported files somewhere safe.
 
 ## Repository structure
 
@@ -68,7 +68,7 @@ docs/
   DEVELOPMENT-ROADMAP.md
 testing/
   README.md
-  v0.4.3.md
+  v0.5.0.md
   v0.4.0.md
   v0.3.0.md
 ```
