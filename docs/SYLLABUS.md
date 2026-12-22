@@ -35,7 +35,7 @@ The course is organised by communicative situations. Grammar and vocabulary prog
 | 17. Plans, possibilities and advice | B1 | Discuss intentions, possibilities and give simple advice |
 | 18. Independent everyday conversation | B1 | Combine familiar topics in less predictable conversations |
 
-Level labels are guides; individual outcomes may span levels. Detailed lesson sequencing and acceptance criteria will be refined as content is authored.
+Level labels are guides; individual outcomes may span levels. Detailed lesson sequencing and acceptance criteria will be refined as content is authored. The current A1 sequence now includes People and Family, Numbers and Days, and Telling the Time as practical lessons within modules 3 and 4.
 
 ## Parallel grammar progression
 
