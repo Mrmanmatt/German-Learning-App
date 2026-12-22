@@ -71,3 +71,7 @@ A missed or hint-assisted answer does not earn the longer successful-recall prog
 Existing progress records that have a lastSeen timestamp but no review schedule are migrated as already encountered and made due immediately, so previously practised vocabulary is not lost from the review system. Review state is included in JSON backups.
 
 This is intentionally a transparent first pass. The interval values, ordering and learner experience should be adjusted based on real use rather than treated as a scientifically precise prediction.
+
+## Schedule visibility (v0.7.2)
+
+The Review and Progress pages show how many words are scheduled later today, tomorrow, in 2–7 days and beyond. An expandable date-by-date list displays each upcoming vocabulary item, its English meaning, the local calendar date and its scheduled local time. These are the timestamps stored in each item's `review.nextDueAt`; the display does not alter scheduling. Items already due remain in the active Review queue.
