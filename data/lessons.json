@@ -108,6 +108,78 @@
           ]
         }
       ]
+    },
+    {
+      "id": "a1-where-im-from",
+      "title": "Where I'm from",
+      "level": "A1",
+      "description": "Talk about where you come from and which languages you speak or are learning.",
+      "estimatedMinutes": 7,
+      "vocabularyIds": [
+        "ich",
+        "du",
+        "kommen",
+        "aus",
+        "england",
+        "deutschland",
+        "frankreich",
+        "spanien",
+        "italien",
+        "deutsch",
+        "englisch",
+        "sprechen",
+        "lernen"
+      ],
+      "grammar": "To say where you are from, use ich komme aus + country. To talk about languages, use ich spreche + language or ich lerne + language. The verb changes with the subject: ich spreche, du sprichst. In a normal German statement, the conjugated verb usually takes the second position. Country and language names are capitalised because they are nouns.",
+      "sentences": [
+        {
+          "id": "origin-1",
+          "english": "I come from Germany.",
+          "tokens": [
+            "Ich",
+            "komme",
+            "aus",
+            "Deutschland."
+          ]
+        },
+        {
+          "id": "origin-2",
+          "english": "I come from France.",
+          "tokens": [
+            "Ich",
+            "komme",
+            "aus",
+            "Frankreich."
+          ]
+        },
+        {
+          "id": "origin-3",
+          "english": "I speak English.",
+          "tokens": [
+            "Ich",
+            "spreche",
+            "Englisch."
+          ]
+        },
+        {
+          "id": "origin-4",
+          "english": "I am learning German.",
+          "tokens": [
+            "Ich",
+            "lerne",
+            "Deutsch."
+          ]
+        },
+        {
+          "id": "origin-5",
+          "english": "Do you speak English?",
+          "tokens": [
+            "Sprichst",
+            "du",
+            "Englisch?"
+          ]
+        }
+      ]
     }
   ]
 }
