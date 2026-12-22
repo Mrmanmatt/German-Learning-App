@@ -4,7 +4,7 @@ A mobile-first German-learning app designed around practical conversation, CEFR-
 
 > **Current version: 0.9.0 — A1 course expansion**
 >
-> The app now has 32 A1 lessons across all eight A1 modules, with shared vocabulary records, multiple-choice recognition, hint-assisted recall, selectable sentence construction and manual progress backup/restore (in a secondary Data & Backup panel), expandable lessons with independent section practice, a clickable file-version panel, four-section bottom navigation (Learn, Review, Progress and More), a next-incomplete-lesson focus, and a scheduled review queue that brings encountered vocabulary back for self-assessed recall. Version 0.7.2 made the schedule visible: Review and Progress show upcoming counts, and an expandable date-by-date list shows each word and its next scheduled review time. The review queue includes every due word and can be stopped at any point; unattempted words remain due. Recall outcomes schedule the next review while recognition remains separate. The 0.9.0 content release completes the first full A1 content pass: 32 lessons across eight modules, with 201 shared vocabulary records and expanded sentence practice. Audio and dialogue activities remain planned. It remains an early prototype.
+> The app now has 33 A1 lessons across all eight A1 modules, with shared vocabulary records, multiple-choice recognition, hint-assisted recall, selectable sentence construction and manual progress backup/restore (in a secondary Data & Backup panel), expandable lessons with independent section practice, a clickable file-version panel, four-section bottom navigation (Learn, Review, Progress and More), a next-incomplete-lesson focus, and a scheduled review queue that brings encountered vocabulary back for self-assessed recall. Version 0.7.2 made the schedule visible: Review and Progress show upcoming counts, and an expandable date-by-date list shows each word and its next scheduled review time. The review queue includes every due word and can be stopped at any point; unattempted words remain due. Recall outcomes schedule the next review while recognition remains separate. The 0.9.0 content release completes the first full A1 content pass: 33 lessons across eight modules, with 201 shared vocabulary records and expanded sentence practice. Audio and dialogue activities remain planned. It remains an early prototype.
 
 ## Learning goal
 
@@ -32,7 +32,7 @@ Build practical conversational German from beginner level towards **CEFR B1**, w
 | A1 People and Family lesson | Implemented |
 | A1 Numbers and Days lesson | Implemented |
 | A1 Telling the Time lesson | Implemented |
-| Complete A1 course across eight modules (32 lessons) | Implemented (content pass) |
+| Complete A1 course across eight modules (33 lessons) | Implemented (content pass) |
 | Shared vocabulary data referenced by lessons | Implemented |
 | Phrase explanations, pronunciation guides and examples | Implemented |
 | Multiple-choice recognition | Implemented |
