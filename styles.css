@@ -11,3 +11,7 @@
 
 /* Keep backup tools available without competing with the learning content */
 .backup-panel{padding:0;overflow:hidden}.backup-panel summary{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:17px 20px;cursor:pointer;list-style:none}.backup-panel summary::-webkit-details-marker{display:none}.backup-panel summary strong,.backup-panel summary small{display:block}.backup-panel summary small{margin-top:3px;color:var(--muted);font-size:.8rem}.backup-content{padding:0 20px 20px;border-top:1px solid var(--line)}.backup-content .primary,.backup-content .secondary{width:100%;margin-top:10px}
+
+
+/* Add breathing room between the lesson divider and its first action */
+.lesson-actions{padding-top:12px}
