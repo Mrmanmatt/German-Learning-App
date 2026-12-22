@@ -46,3 +46,12 @@
 .review-card .lesson-actions{padding:0 0 16px;border:0}
 .review-card .lesson-actions .eyebrow{display:none}
 @media(min-width:600px){.bottom-nav{left:50%;right:auto;transform:translateX(-50%);width:min(100%,720px);border-left:1px solid var(--line);border-right:1px solid var(--line);border-radius:16px 16px 0 0}.shell{padding-bottom:120px}}
+
+
+/* Completed lesson activity picker (v0.6.0) */
+.completed-review{border-top:1px solid var(--line);padding:0}
+.completed-review summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 4px;cursor:pointer;list-style:none}
+.completed-review summary::-webkit-details-marker{display:none}
+.completed-review summary strong,.completed-review summary small{display:block}
+.completed-review summary small{color:var(--muted);font-size:.78rem;margin-top:3px}
+.completed-review-actions{display:flex;flex-wrap:wrap;gap:8px;padding:0 4px 14px}
