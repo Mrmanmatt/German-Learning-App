@@ -464,6 +464,1330 @@
           ]
         }
       ]
+    },
+    {
+      "id": "a1-first-conversation",
+      "title": "A first conversation",
+      "level": "A1",
+      "description": "Bring greetings, names and simple personal questions together in a natural first exchange.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "wie-gehts",
+        "gut",
+        "und-dir",
+        "auch"
+      ],
+      "grammar": "Use a question word to ask for information. In a statement, the conjugated verb normally occupies the second position. Use du with someone you know and Sie in polite situations.",
+      "sentences": [
+        {
+          "id": "a1-first-conversation-1",
+          "english": "How are you?",
+          "tokens": [
+            "Wie",
+            "geht's?"
+          ]
+        },
+        {
+          "id": "a1-first-conversation-2",
+          "english": "I'm well, thanks.",
+          "tokens": [
+            "Mir",
+            "geht's",
+            "gut",
+            "danke."
+          ]
+        },
+        {
+          "id": "a1-first-conversation-3",
+          "english": "And you? (informal)",
+          "tokens": [
+            "Und",
+            "dir?"
+          ]
+        },
+        {
+          "id": "a1-first-conversation-4",
+          "english": "Me too!",
+          "tokens": [
+            "Ich",
+            "auch!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-where-i-live",
+      "title": "Where I live",
+      "level": "A1",
+      "description": "Say where you live and understand simple questions about someone's home town.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "die-stadt",
+        "das-dorf",
+        "wo",
+        "in"
+      ],
+      "grammar": "Use wohnen for residence. In a simple location phrase, learn wohnen in + place as a useful chunk. The verb changes with the subject: ich wohne, du wohnst.",
+      "sentences": [
+        {
+          "id": "a1-where-i-live-1",
+          "english": "Where do you live?",
+          "tokens": [
+            "Wo",
+            "wohnst",
+            "du?"
+          ]
+        },
+        {
+          "id": "a1-where-i-live-2",
+          "english": "I live in a city.",
+          "tokens": [
+            "Ich",
+            "wohne",
+            "in",
+            "einer",
+            "Stadt."
+          ]
+        },
+        {
+          "id": "a1-where-i-live-3",
+          "english": "I live in a village.",
+          "tokens": [
+            "Ich",
+            "wohne",
+            "in",
+            "einem",
+            "Dorf."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-languages-i-speak",
+      "title": "Languages I speak",
+      "level": "A1",
+      "description": "Say which languages you speak and which language you are learning.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "ein-bisschen",
+        "sehr-gut",
+        "nur",
+        "die-sprache"
+      ],
+      "grammar": "Use sprechen for languages you speak and lernen for languages you are learning. Learn the useful forms ich spreche and du sprichst; the vowel changes in the du form.",
+      "sentences": [
+        {
+          "id": "a1-languages-i-speak-1",
+          "english": "I speak a little German.",
+          "tokens": [
+            "Ich",
+            "spreche",
+            "ein",
+            "bisschen",
+            "Deutsch."
+          ]
+        },
+        {
+          "id": "a1-languages-i-speak-2",
+          "english": "I only speak English.",
+          "tokens": [
+            "Ich",
+            "spreche",
+            "nur",
+            "Englisch."
+          ]
+        },
+        {
+          "id": "a1-languages-i-speak-3",
+          "english": "Do you speak German?",
+          "tokens": [
+            "Sprichst",
+            "du",
+            "Deutsch?"
+          ]
+        },
+        {
+          "id": "a1-languages-i-speak-4",
+          "english": "I am learning German.",
+          "tokens": [
+            "Ich",
+            "lerne",
+            "Deutsch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-personal-details",
+      "title": "Personal details",
+      "level": "A1",
+      "description": "Understand and give simple details such as age and phone number.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "die-nummer",
+        "die-telefonnummer",
+        "zwanzig",
+        "dreissig"
+      ],
+      "grammar": "Use sein to give your age: Ich bin dreißig Jahre alt. German numbers are compound words after twenty: einundzwanzig means one-and-twenty. Phone numbers are usually spoken digit by digit.",
+      "sentences": [
+        {
+          "id": "a1-personal-details-1",
+          "english": "How old are you?",
+          "tokens": [
+            "Wie",
+            "alt",
+            "bist",
+            "du?"
+          ]
+        },
+        {
+          "id": "a1-personal-details-2",
+          "english": "I am thirty years old.",
+          "tokens": [
+            "Ich",
+            "bin",
+            "dreißig",
+            "Jahre",
+            "alt."
+          ]
+        },
+        {
+          "id": "a1-personal-details-3",
+          "english": "What is your phone number?",
+          "tokens": [
+            "Wie",
+            "ist",
+            "deine",
+            "Telefonnummer?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-tell-me-about-yourself",
+      "title": "Tell me about yourself",
+      "level": "A1",
+      "description": "Combine name, origin, residence, age and languages in a short introduction.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "ich-bin",
+        "ich-wohne",
+        "ich-komme-aus",
+        "ich-spreche"
+      ],
+      "grammar": "Build a short introduction from simple main clauses. Each clause has its own verb in second position. Avoid translating English word order mechanically.",
+      "sentences": [
+        {
+          "id": "a1-tell-me-about-yourself-1",
+          "english": "My name is Anna.",
+          "tokens": [
+            "Ich",
+            "heiße",
+            "Anna."
+          ]
+        },
+        {
+          "id": "a1-tell-me-about-yourself-2",
+          "english": "I come from England.",
+          "tokens": [
+            "Ich",
+            "komme",
+            "aus",
+            "England."
+          ]
+        },
+        {
+          "id": "a1-tell-me-about-yourself-3",
+          "english": "I live in Berlin.",
+          "tokens": [
+            "Ich",
+            "wohne",
+            "in",
+            "Berlin."
+          ]
+        },
+        {
+          "id": "a1-tell-me-about-yourself-4",
+          "english": "I speak a little German.",
+          "tokens": [
+            "Ich",
+            "spreche",
+            "ein",
+            "bisschen",
+            "Deutsch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-describing-family",
+      "title": "Describing family",
+      "level": "A1",
+      "description": "Add ages and simple descriptions when talking about family members.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "alt-family",
+        "jung",
+        "freundlich",
+        "die-kinder"
+      ],
+      "grammar": "Use ist for one person and sind for more than one. Adjectives after sein do not take adjective endings: Meine Eltern sind nett.",
+      "sentences": [
+        {
+          "id": "a1-describing-family-1",
+          "english": "My parents are friendly.",
+          "tokens": [
+            "Meine",
+            "Eltern",
+            "sind",
+            "freundlich."
+          ]
+        },
+        {
+          "id": "a1-describing-family-2",
+          "english": "My sister is young.",
+          "tokens": [
+            "Meine",
+            "Schwester",
+            "ist",
+            "jung."
+          ]
+        },
+        {
+          "id": "a1-describing-family-3",
+          "english": "The children are small.",
+          "tokens": [
+            "Die",
+            "Kinder",
+            "sind",
+            "klein."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-who-is-who",
+      "title": "Who is who?",
+      "level": "A1",
+      "description": "Ask who someone is and identify familiar people.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "der-freund",
+        "die-freundin",
+        "die-person",
+        "dieser-diese"
+      ],
+      "grammar": "Use wer to ask who. Use das ist to identify someone or something. Revisit possessives mein/meine and the verb sein.",
+      "sentences": [
+        {
+          "id": "a1-who-is-who-1",
+          "english": "Who is that man?",
+          "tokens": [
+            "Wer",
+            "ist",
+            "dieser",
+            "Mann?"
+          ]
+        },
+        {
+          "id": "a1-who-is-who-2",
+          "english": "That is my friend.",
+          "tokens": [
+            "Das",
+            "ist",
+            "mein",
+            "Freund."
+          ]
+        },
+        {
+          "id": "a1-who-is-who-3",
+          "english": "This woman is nice.",
+          "tokens": [
+            "Diese",
+            "Frau",
+            "ist",
+            "nett."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-my-family-conversation",
+      "title": "People in my life",
+      "level": "A1",
+      "description": "Describe several familiar people using connected simple sentences.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "und",
+        "aber",
+        "zusammen",
+        "wir"
+      ],
+      "grammar": "Join simple clauses with und. Keep the verb in second position in each main clause. Use plural sind with plural subjects.",
+      "sentences": [
+        {
+          "id": "a1-my-family-conversation-1",
+          "english": "My mother and father are nice.",
+          "tokens": [
+            "Meine",
+            "Mutter",
+            "und",
+            "mein",
+            "Vater",
+            "sind",
+            "nett."
+          ]
+        },
+        {
+          "id": "a1-my-family-conversation-2",
+          "english": "We are a family.",
+          "tokens": [
+            "Wir",
+            "sind",
+            "eine",
+            "Familie."
+          ]
+        },
+        {
+          "id": "a1-my-family-conversation-3",
+          "english": "My brother is small but nice.",
+          "tokens": [
+            "Mein",
+            "Bruder",
+            "ist",
+            "klein",
+            "aber",
+            "nett."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-numbers-in-real-life",
+      "title": "Numbers in real life",
+      "level": "A1",
+      "description": "Use numbers for quantities, prices and simple everyday information.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "dreizehn",
+        "vierzehn",
+        "fuenfzehn",
+        "zwanzig",
+        "einundzwanzig"
+      ],
+      "grammar": "Numbers from thirteen to nineteen generally combine the unit and zehn. From twenty, German commonly says the unit before the tens: einundzwanzig. Learn numbers in useful chunks and practise hearing them.",
+      "sentences": [
+        {
+          "id": "a1-numbers-in-real-life-1",
+          "english": "That costs thirteen euros.",
+          "tokens": [
+            "Das",
+            "kostet",
+            "dreizehn",
+            "Euro."
+          ]
+        },
+        {
+          "id": "a1-numbers-in-real-life-2",
+          "english": "I am twenty-one years old.",
+          "tokens": [
+            "Ich",
+            "bin",
+            "einundzwanzig",
+            "Jahre",
+            "alt."
+          ]
+        },
+        {
+          "id": "a1-numbers-in-real-life-3",
+          "english": "That costs twenty euros.",
+          "tokens": [
+            "Das",
+            "kostet",
+            "zwanzig",
+            "Euro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-days-and-dates",
+      "title": "Days and dates",
+      "level": "A1",
+      "description": "Name months, ask about dates and say when an event takes place.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "januar",
+        "februar",
+        "maerz",
+        "geburtstag",
+        "heute-ist"
+      ],
+      "grammar": "Months are nouns and begin with a capital letter. Use am with weekdays and dates in common calendar expressions. Learn date ordinals in practical phrases.",
+      "sentences": [
+        {
+          "id": "a1-days-and-dates-1",
+          "english": "When is your birthday?",
+          "tokens": [
+            "Wann",
+            "ist",
+            "dein",
+            "Geburtstag?"
+          ]
+        },
+        {
+          "id": "a1-days-and-dates-2",
+          "english": "My birthday is in May.",
+          "tokens": [
+            "Mein",
+            "Geburtstag",
+            "ist",
+            "im",
+            "Mai."
+          ]
+        },
+        {
+          "id": "a1-days-and-dates-3",
+          "english": "Today is the first of May.",
+          "tokens": [
+            "Heute",
+            "ist",
+            "der",
+            "erste",
+            "Mai."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-making-plans-time",
+      "title": "When shall we meet?",
+      "level": "A1",
+      "description": "Suggest a simple meeting time and understand a basic arrangement.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "treffen",
+        "um-wie-viel-uhr",
+        "morgen-abend",
+        "die-zeit"
+      ],
+      "grammar": "Use am with a day and um with a clock time: am Montag um acht Uhr. The time or day can begin the sentence; the conjugated verb remains in second position.",
+      "sentences": [
+        {
+          "id": "a1-making-plans-time-1",
+          "english": "At what time are we meeting?",
+          "tokens": [
+            "Um",
+            "wie",
+            "viel",
+            "Uhr",
+            "treffen",
+            "wir",
+            "uns?"
+          ]
+        },
+        {
+          "id": "a1-making-plans-time-2",
+          "english": "We are meeting on Monday at eight.",
+          "tokens": [
+            "Wir",
+            "treffen",
+            "uns",
+            "am",
+            "Montag",
+            "um",
+            "acht",
+            "Uhr."
+          ]
+        },
+        {
+          "id": "a1-making-plans-time-3",
+          "english": "Do you have time tomorrow?",
+          "tokens": [
+            "Hast",
+            "du",
+            "morgen",
+            "Zeit?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-food-and-drink",
+      "title": "Food and drinks",
+      "level": "A1",
+      "description": "Recognise common food and drink items and say what you like.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "das-brot",
+        "der-kaese",
+        "der-apfel",
+        "die-banane",
+        "das-fleisch",
+        "der-fisch",
+        "das-wasser"
+      ],
+      "grammar": "German nouns begin with capital letters and have grammatical gender. Learn each noun with its article. Use ich mag + noun to say that you like something.",
+      "sentences": [
+        {
+          "id": "a1-food-and-drink-1",
+          "english": "I like cheese.",
+          "tokens": [
+            "Ich",
+            "mag",
+            "Käse."
+          ]
+        },
+        {
+          "id": "a1-food-and-drink-2",
+          "english": "I eat an apple.",
+          "tokens": [
+            "Ich",
+            "esse",
+            "einen",
+            "Apfel."
+          ]
+        },
+        {
+          "id": "a1-food-and-drink-3",
+          "english": "I don't eat meat.",
+          "tokens": [
+            "Ich",
+            "esse",
+            "kein",
+            "Fleisch."
+          ]
+        },
+        {
+          "id": "a1-food-and-drink-4",
+          "english": "I drink water.",
+          "tokens": [
+            "Ich",
+            "trinke",
+            "Wasser."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-what-would-you-like",
+      "title": "What would you like?",
+      "level": "A1",
+      "description": "Say what you would like and understand simple offers.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "ich-moechte",
+        "was-moechtest-du",
+        "trinken",
+        "essen"
+      ],
+      "grammar": "Möchten is a polite form for expressing what you would like. It behaves like a modal verb: the conjugated form is second and the infinitive goes to the end when used with another verb.",
+      "sentences": [
+        {
+          "id": "a1-what-would-you-like-1",
+          "english": "I would like a coffee.",
+          "tokens": [
+            "Ich",
+            "möchte",
+            "einen",
+            "Kaffee."
+          ]
+        },
+        {
+          "id": "a1-what-would-you-like-2",
+          "english": "What would you like to drink?",
+          "tokens": [
+            "Was",
+            "möchtest",
+            "du",
+            "trinken?"
+          ]
+        },
+        {
+          "id": "a1-what-would-you-like-3",
+          "english": "I would like to eat bread.",
+          "tokens": [
+            "Ich",
+            "möchte",
+            "Brot",
+            "essen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-ordering-in-a-cafe",
+      "title": "Ordering in a café",
+      "level": "A1",
+      "description": "Order food and drinks politely in a café.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "das-wasser",
+        "der-kaffee",
+        "der-tee",
+        "der-saft",
+        "der-kuchen",
+        "die-speisekarte",
+        "ich-haette-gern"
+      ],
+      "grammar": "Use bitte to make a request polite. Ich hätte gern is another useful polite chunk. Notice masculine accusative einen in einen Kaffee, while neuter and feminine forms differ.",
+      "sentences": [
+        {
+          "id": "a1-ordering-in-a-cafe-1",
+          "english": "A coffee, please.",
+          "tokens": [
+            "Einen",
+            "Kaffee",
+            "bitte."
+          ]
+        },
+        {
+          "id": "a1-ordering-in-a-cafe-2",
+          "english": "I would like a tea.",
+          "tokens": [
+            "Ich",
+            "hätte",
+            "gern",
+            "einen",
+            "Tee."
+          ]
+        },
+        {
+          "id": "a1-ordering-in-a-cafe-3",
+          "english": "The menu, please.",
+          "tokens": [
+            "Die",
+            "Speisekarte",
+            "bitte."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-at-the-table",
+      "title": "At the table",
+      "level": "A1",
+      "description": "Ask for something, say what you need and ask for the bill.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "können-sie",
+        "helfen",
+        "das-salz",
+        "noch-einmal"
+      ],
+      "grammar": "Use noch einmal for another time and noch ein/eine for another item. Use the polite question Können Sie…? as a useful chunk; the infinitive goes to the end.",
+      "sentences": [
+        {
+          "id": "a1-at-the-table-1",
+          "english": "Can you help me?",
+          "tokens": [
+            "Können",
+            "Sie",
+            "mir",
+            "helfen?"
+          ]
+        },
+        {
+          "id": "a1-at-the-table-2",
+          "english": "The salt, please.",
+          "tokens": [
+            "Das",
+            "Salz",
+            "bitte."
+          ]
+        },
+        {
+          "id": "a1-at-the-table-3",
+          "english": "The bill, please.",
+          "tokens": [
+            "Die",
+            "Rechnung",
+            "bitte."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-my-day",
+      "title": "My day",
+      "level": "A1",
+      "description": "Describe common activities in a typical day.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "aufstehen",
+        "frühstücken",
+        "arbeiten",
+        "lernen-de"
+      ],
+      "grammar": "Use the present tense for routines. Many regular verbs follow a predictable pattern: ich mache, du machst. Put the conjugated verb in second position.",
+      "sentences": [
+        {
+          "id": "a1-my-day-1",
+          "english": "I get up at seven.",
+          "tokens": [
+            "Ich",
+            "stehe",
+            "um",
+            "sieben",
+            "Uhr",
+            "auf."
+          ]
+        },
+        {
+          "id": "a1-my-day-2",
+          "english": "I have breakfast at eight.",
+          "tokens": [
+            "Ich",
+            "frühstücke",
+            "um",
+            "acht",
+            "Uhr."
+          ]
+        },
+        {
+          "id": "a1-my-day-3",
+          "english": "I work on Monday.",
+          "tokens": [
+            "Ich",
+            "arbeite",
+            "am",
+            "Montag."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-when-do-you",
+      "title": "When do you…?",
+      "level": "A1",
+      "description": "Ask and answer when everyday activities happen.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "morgens",
+        "mittags",
+        "nachts",
+        "wann-stehst-du-auf"
+      ],
+      "grammar": "Use morgens, mittags, abends and nachts for broad times of day. Time expressions can start a sentence; the verb remains in second position, so the subject follows it.",
+      "sentences": [
+        {
+          "id": "a1-when-do-you-1",
+          "english": "In the mornings I drink coffee.",
+          "tokens": [
+            "Morgens",
+            "trinke",
+            "ich",
+            "Kaffee."
+          ]
+        },
+        {
+          "id": "a1-when-do-you-2",
+          "english": "When do you get up?",
+          "tokens": [
+            "Wann",
+            "stehst",
+            "du",
+            "auf?"
+          ]
+        },
+        {
+          "id": "a1-when-do-you-3",
+          "english": "At night I sleep.",
+          "tokens": [
+            "Nachts",
+            "schlafe",
+            "ich."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-getting-things-done",
+      "title": "Getting things done",
+      "level": "A1",
+      "description": "Use common separable verbs to describe everyday tasks.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "einkaufen",
+        "anrufen",
+        "fernsehen",
+        "aufräumen"
+      ],
+      "grammar": "Some German verbs have a prefix that separates in a main clause. The conjugated verb stays in second position and the prefix moves to the end: Ich kaufe heute ein.",
+      "sentences": [
+        {
+          "id": "a1-getting-things-done-1",
+          "english": "I am shopping today.",
+          "tokens": [
+            "Ich",
+            "kaufe",
+            "heute",
+            "ein."
+          ]
+        },
+        {
+          "id": "a1-getting-things-done-2",
+          "english": "I will call you tomorrow.",
+          "tokens": [
+            "Ich",
+            "rufe",
+            "dich",
+            "morgen",
+            "an."
+          ]
+        },
+        {
+          "id": "a1-getting-things-done-3",
+          "english": "We watch television in the evening.",
+          "tokens": [
+            "Wir",
+            "sehen",
+            "am",
+            "Abend",
+            "fern."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-a-typical-weekday",
+      "title": "A typical weekday",
+      "level": "A1",
+      "description": "Describe a simple sequence of activities and say how often you do them.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "jeden-tag",
+        "morgens",
+        "abends",
+        "oft",
+        "manchmal",
+        "nie",
+        "danach"
+      ],
+      "grammar": "Use frequency words such as oft, manchmal and nie. Join ideas with und and aber. If a time phrase begins the sentence, the verb still comes second.",
+      "sentences": [
+        {
+          "id": "a1-a-typical-weekday-1",
+          "english": "I often cook in the evening.",
+          "tokens": [
+            "Ich",
+            "koche",
+            "abends",
+            "oft."
+          ]
+        },
+        {
+          "id": "a1-a-typical-weekday-2",
+          "english": "Sometimes I play football.",
+          "tokens": [
+            "Manchmal",
+            "spiele",
+            "ich",
+            "Fußball."
+          ]
+        },
+        {
+          "id": "a1-a-typical-weekday-3",
+          "english": "Afterwards I go home.",
+          "tokens": [
+            "Danach",
+            "gehe",
+            "ich",
+            "nach",
+            "Hause."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-around-town",
+      "title": "Around town",
+      "level": "A1",
+      "description": "Recognise useful places and ask where services are.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "der-bahnhof",
+        "die-apotheke",
+        "der-supermarkt",
+        "die-bank",
+        "das-hotel",
+        "das-cafe"
+      ],
+      "grammar": "Learn place nouns with their article. Use es gibt to say that something exists or is available; the noun after es gibt is commonly accusative.",
+      "sentences": [
+        {
+          "id": "a1-around-town-1",
+          "english": "There is a supermarket here.",
+          "tokens": [
+            "Hier",
+            "gibt",
+            "es",
+            "einen",
+            "Supermarkt."
+          ]
+        },
+        {
+          "id": "a1-around-town-2",
+          "english": "Where is the station?",
+          "tokens": [
+            "Wo",
+            "ist",
+            "der",
+            "Bahnhof?"
+          ]
+        },
+        {
+          "id": "a1-around-town-3",
+          "english": "The hotel is there.",
+          "tokens": [
+            "Das",
+            "Hotel",
+            "ist",
+            "dort."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-where-is-it",
+      "title": "Where is…?",
+      "level": "A1",
+      "description": "Ask for a place and describe a simple location.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "vor",
+        "hinter",
+        "zwischen",
+        "der-platz"
+      ],
+      "grammar": "Use wo for location and common phrases such as neben dem Hotel. For location, two-way prepositions such as neben take the dative; learn frequent combinations as whole phrases first.",
+      "sentences": [
+        {
+          "id": "a1-where-is-it-1",
+          "english": "The bank is next to the café.",
+          "tokens": [
+            "Die",
+            "Bank",
+            "ist",
+            "neben",
+            "dem",
+            "Café."
+          ]
+        },
+        {
+          "id": "a1-where-is-it-2",
+          "english": "The hotel is in front of the station.",
+          "tokens": [
+            "Das",
+            "Hotel",
+            "ist",
+            "vor",
+            "dem",
+            "Bahnhof."
+          ]
+        },
+        {
+          "id": "a1-where-is-it-3",
+          "english": "Where is the pharmacy?",
+          "tokens": [
+            "Wo",
+            "ist",
+            "die",
+            "Apotheke?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-how-do-i-get-there",
+      "title": "How do I get there?",
+      "level": "A1",
+      "description": "Understand and give simple directions around town.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "links",
+        "rechts",
+        "geradeaus",
+        "hier",
+        "dort",
+        "neben",
+        "gehen"
+      ],
+      "grammar": "Use the polite imperative as a practical phrase: Gehen Sie geradeaus! The imperative form is introduced as a chunk, without requiring full conjugation mastery.",
+      "sentences": [
+        {
+          "id": "a1-how-do-i-get-there-1",
+          "english": "Go straight ahead.",
+          "tokens": [
+            "Gehen",
+            "Sie",
+            "geradeaus."
+          ]
+        },
+        {
+          "id": "a1-how-do-i-get-there-2",
+          "english": "Turn left.",
+          "tokens": [
+            "Gehen",
+            "Sie",
+            "links."
+          ]
+        },
+        {
+          "id": "a1-how-do-i-get-there-3",
+          "english": "Go right.",
+          "tokens": [
+            "Gehen",
+            "Sie",
+            "rechts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-finding-your-way",
+      "title": "Finding your way",
+      "level": "A1",
+      "description": "Follow and describe a short route using landmarks.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "zuerst",
+        "dann",
+        "bis",
+        "der-platz-hier"
+      ],
+      "grammar": "Combine direction phrases with place names. Use zuerst and dann to give instructions in a clear sequence.",
+      "sentences": [
+        {
+          "id": "a1-finding-your-way-1",
+          "english": "First go straight ahead.",
+          "tokens": [
+            "Zuerst",
+            "gehen",
+            "Sie",
+            "geradeaus."
+          ]
+        },
+        {
+          "id": "a1-finding-your-way-2",
+          "english": "Then turn left.",
+          "tokens": [
+            "Dann",
+            "gehen",
+            "Sie",
+            "links."
+          ]
+        },
+        {
+          "id": "a1-finding-your-way-3",
+          "english": "Go as far as the station.",
+          "tokens": [
+            "Gehen",
+            "Sie",
+            "bis",
+            "zum",
+            "Bahnhof."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-in-the-shop",
+      "title": "In the shop",
+      "level": "A1",
+      "description": "Name common shops and everyday goods and ask whether something is available.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "der-laden",
+        "das-geld",
+        "der-euro",
+        "kosten",
+        "teuer",
+        "billig",
+        "haben-sie"
+      ],
+      "grammar": "Use haben Sie…? to ask whether a shop has an item. Learn common nouns with their article and use bitte to soften requests.",
+      "sentences": [
+        {
+          "id": "a1-in-the-shop-1",
+          "english": "Do you have water?",
+          "tokens": [
+            "Haben",
+            "Sie",
+            "Wasser?"
+          ]
+        },
+        {
+          "id": "a1-in-the-shop-2",
+          "english": "The shop is open.",
+          "tokens": [
+            "Der",
+            "Laden",
+            "ist",
+            "offen."
+          ]
+        },
+        {
+          "id": "a1-in-the-shop-3",
+          "english": "I have no money.",
+          "tokens": [
+            "Ich",
+            "habe",
+            "kein",
+            "Geld."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-how-much-is-it",
+      "title": "How much is it?",
+      "level": "A1",
+      "description": "Ask prices and understand simple amounts in euros.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "wie-viel",
+        "fünfzig",
+        "hundert",
+        "zu"
+      ],
+      "grammar": "Use Wie viel kostet das? for a price. Euro is commonly unchanged after a number. Use kein to negate a noun and nicht to negate other parts of a sentence.",
+      "sentences": [
+        {
+          "id": "a1-how-much-is-it-1",
+          "english": "How much does that cost?",
+          "tokens": [
+            "Wie",
+            "viel",
+            "kostet",
+            "das?"
+          ]
+        },
+        {
+          "id": "a1-how-much-is-it-2",
+          "english": "That costs fifty euros.",
+          "tokens": [
+            "Das",
+            "kostet",
+            "fünfzig",
+            "Euro."
+          ]
+        },
+        {
+          "id": "a1-how-much-is-it-3",
+          "english": "That is too expensive.",
+          "tokens": [
+            "Das",
+            "ist",
+            "zu",
+            "teuer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-size-colour-choice",
+      "title": "Size, colour and choice",
+      "level": "A1",
+      "description": "Describe an item and ask for another size or colour.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "rot",
+        "blau",
+        "schwarz",
+        "weiß",
+        "die-größe",
+        "passen"
+      ],
+      "grammar": "Use simple adjective phrases and questions with haben Sie. Adjective endings vary with gender, case and article; at this stage focus on common complete phrases rather than memorising every ending.",
+      "sentences": [
+        {
+          "id": "a1-size-colour-choice-1",
+          "english": "Do you have the blue bag?",
+          "tokens": [
+            "Haben",
+            "Sie",
+            "die",
+            "blaue",
+            "Tasche?"
+          ]
+        },
+        {
+          "id": "a1-size-colour-choice-2",
+          "english": "The shoes fit.",
+          "tokens": [
+            "Die",
+            "Schuhe",
+            "passen."
+          ]
+        },
+        {
+          "id": "a1-size-colour-choice-3",
+          "english": "What size do you have?",
+          "tokens": [
+            "Welche",
+            "Größe",
+            "haben",
+            "Sie?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-buying-something",
+      "title": "Buying something",
+      "level": "A1",
+      "description": "Complete a short purchase and understand common shop responses.",
+      "estimatedMinutes": 8,
+      "vocabularyIds": [
+        "ich-nehme",
+        "das-macht",
+        "bar",
+        "mit-karte"
+      ],
+      "grammar": "Combine polite requests, prices and simple descriptions. Use ich nehme… to say what you will take, and accusative forms such as einen/eine/ein with direct objects.",
+      "sentences": [
+        {
+          "id": "a1-buying-something-1",
+          "english": "I'll take that.",
+          "tokens": [
+            "Ich",
+            "nehme",
+            "das."
+          ]
+        },
+        {
+          "id": "a1-buying-something-2",
+          "english": "That comes to ten euros.",
+          "tokens": [
+            "Das",
+            "macht",
+            "zehn",
+            "Euro."
+          ]
+        },
+        {
+          "id": "a1-buying-something-3",
+          "english": "Can I pay by card?",
+          "tokens": [
+            "Kann",
+            "ich",
+            "mit",
+            "Karte",
+            "zahlen?"
+          ]
+        },
+        {
+          "id": "a1-buying-something-4",
+          "english": "I'll pay in cash.",
+          "tokens": [
+            "Ich",
+            "zahle",
+            "bar."
+          ]
+        }
+      ]
     }
   ]
 }
