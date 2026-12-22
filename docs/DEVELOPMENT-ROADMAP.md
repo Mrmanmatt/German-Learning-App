@@ -58,3 +58,5 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - Maintain a `testing/vX.Y.Z.md` checklist for every release.
 - Do not describe planned functionality as implemented.
 - Validate each milestone on a phone.
+
+- [x] 0.6.1: Restore consistent internal padding and button spacing in the More → Your Data panel.
