@@ -26,3 +26,6 @@ The scheduled Review queue should offer every due word, allow the learner to end
 Version 0.7.1 fixes review-state initialisation when loading existing progress. Confirm the app loads with both existing progress and an empty progress store.
 
 Version 0.7.2 exposes the upcoming review schedule. Review and Progress show counts for later today, tomorrow, the next 2–7 days and later; an expandable list shows each scheduled word, date and local time. Confirm the display agrees with saved nextDueAt values and that due words remain in the active queue.
+
+
+Version 0.8.0 adds three A1 lessons and new shared vocabulary. Check all lesson sections independently, verify German number/day/time expressions and confirm the expanded vocabulary count and review schedule.
