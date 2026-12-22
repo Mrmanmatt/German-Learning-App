@@ -1,6 +1,6 @@
 # German course blueprint
 
-**Status:** Draft for review  
+**Status:** Agreed course specification  
 **Purpose:** Define the complete learning journey before expanding the app's lesson data.  
 **Target:** Practical conversational German from beginner level through A2, then towards independent B1 interaction.
 
