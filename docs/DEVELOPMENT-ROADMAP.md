@@ -39,7 +39,8 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [ ] Validate and tune spaced-repetition intervals through real use.
 - [ ] Add central mistake notebook and targeted review.
 - [ ] Add picture-based vocabulary practice.
-- [ ] Add more A1 lessons and grammar concept records.
+- [x] 0.8.0: Add People and Family, Numbers and Days, and Telling the Time lessons, with shared vocabulary and sentence-building practice.
+- [ ] Add further A1 lessons and grammar concept records.
 - [ ] Add safer backup merge/restore validation and backup reminders.
 
 ## Phase 4 — Listening and conversation
