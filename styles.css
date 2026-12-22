@@ -55,3 +55,8 @@
 .completed-review summary strong,.completed-review summary small{display:block}
 .completed-review summary small{color:var(--muted);font-size:.78rem;margin-top:3px}
 .completed-review-actions{display:flex;flex-wrap:wrap;gap:8px;padding:0 4px 14px}
+
+
+/* More page data panel: restore the same inset framing as other panels (v0.6.1) */
+.backup-panel{padding:22px;overflow:hidden}
+.backup-panel .primary,.backup-panel .secondary{display:block;width:100%;margin:12px 0 0}
