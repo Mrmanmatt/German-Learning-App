@@ -67,6 +67,7 @@ docs/
   CONTENT-SCHEMA.md
   PROJECT-VISION.md
   SYLLABUS.md
+  COURSE-BLUEPRINT.md
   LEARNING-METHODOLOGY.md
   VOCABULARY-SYSTEM.md
   SPACED-REPETITION.md
@@ -84,7 +85,7 @@ testing/
 
 Course content is data-driven. Vocabulary is stored once and lessons reference stable vocabulary IDs. Learner progress remains separate from course content. Each release has a corresponding test record under `testing/`; see [testing/README.md](testing/README.md).
 
-See [docs/CONTENT-SCHEMA.md](docs/CONTENT-SCHEMA.md) for the data model, [docs/SYLLABUS.md](docs/SYLLABUS.md) for the course direction and [docs/DEVELOPMENT-ROADMAP.md](docs/DEVELOPMENT-ROADMAP.md) for planned work.
+See [docs/CONTENT-SCHEMA.md](docs/CONTENT-SCHEMA.md) for the data model, [docs/SYLLABUS.md](docs/SYLLABUS.md) for the course direction, [docs/COURSE-BLUEPRINT.md](docs/COURSE-BLUEPRINT.md) for the detailed A1–B1 lesson plan, and [docs/DEVELOPMENT-ROADMAP.md](docs/DEVELOPMENT-ROADMAP.md) for planned work.
 
 ## References
 
