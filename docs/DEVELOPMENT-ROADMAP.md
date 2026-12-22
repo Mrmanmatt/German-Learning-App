@@ -18,6 +18,8 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 
 ## Phase 2 — Structured A1 learning (POC 0.3.x)
 
+- [x] 0.3.2: Add a clearly labelled temporary shortcut from lesson learning directly to sentence-builder testing.
+
 - [x] 0.3.1: Fix shuffled sentence tile mapping; make hint-assisted recall ratings honest; show sentence feedback in a centred overlay.
 - [x] Separate shared vocabulary records from lesson records.
 - [x] Add About Me lesson.
