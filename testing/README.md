@@ -21,3 +21,6 @@ The More page's Data & backup panel should retain the same inset spacing and vis
 
 
 The scheduled Review queue should offer every due word, allow the learner to end a session at any point, and leave unattempted words due for the next session. Recall outcomes schedule reviews; recognition must not be counted as productive recall.
+
+
+Version 0.7.1 fixes review-state initialisation when loading existing progress. Confirm the app loads with both existing progress and an empty progress store.
