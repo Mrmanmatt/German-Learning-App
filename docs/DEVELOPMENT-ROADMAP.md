@@ -23,6 +23,7 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] 0.3.1: Fix shuffled sentence tile mapping; make hint-assisted recall ratings honest; show sentence feedback in a centred overlay.
 - [x] Separate shared vocabulary records from lesson records.
 - [x] Add About Me lesson.
+- [x] Add Where I'm From lesson with cumulative country and language vocabulary.
 - [x] Implement selectable word-tile sentence construction.
 - [x] Track recognition, recall confidence, hints and sentence attempts separately.
 - [x] Add manual JSON progress export/import.
@@ -30,7 +31,7 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [ ] Complete user testing of v0.3.0 on phone.
 - [ ] Review all German content and exercise answers.
 
-- [x] 0.5.0: Add Learn / Review / Progress / More navigation, focus the Learn page on the next incomplete lesson, separate completed lessons for review, and move backup tools under More.
+- [x] 0.6.0: Add Learn / Review / Progress / More navigation, focus the Learn page on the next incomplete lesson, separate completed lessons for review, and move backup tools under More.
 
 ## Phase 3 — Improve retention and exercise variety
 - [ ] Implement proper spaced-repetition scheduling.
