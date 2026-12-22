@@ -34,7 +34,8 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] 0.6.0: Add Learn / Review / Progress / More navigation, focus the Learn page on the next incomplete lesson, separate completed lessons for review, and move backup tools under More.
 
 ## Phase 3 — Improve retention and exercise variety
-- [ ] Implement proper spaced-repetition scheduling.
+- [x] 0.7.0: Add first spaced-repetition queue for all encountered vocabulary, with recall-based intervals and interruptible sessions.
+- [ ] Validate and tune spaced-repetition intervals through real use.
 - [ ] Add central mistake notebook and targeted review.
 - [ ] Add picture-based vocabulary practice.
 - [ ] Add more A1 lessons and grammar concept records.
