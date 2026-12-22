@@ -41,7 +41,7 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [ ] Add central mistake notebook and targeted review.
 - [ ] Add picture-based vocabulary practice.
 - [x] 0.9.0: Add People and Family, Numbers and Days, and Telling the Time lessons, with shared vocabulary and sentence-building practice.
-- [x] 0.9.0: Populate all eight A1 modules with 32 lessons and expanded shared vocabulary/sentence content.
+- [x] 0.9.0: Populate all eight A1 modules with 33 lessons and expanded shared vocabulary/sentence content.
 - [ ] Review A1 lesson quality and exercise balance through learner testing.
 - [ ] Add dedicated grammar concept records and audio/listening activities.
 - [ ] Add safer backup merge/restore validation and backup reminders.
