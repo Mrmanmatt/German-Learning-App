@@ -1098,6 +1098,1631 @@
         "numbers-days",
         "time"
       ]
+    },
+    {
+      "id": "wie-gehts",
+      "german": "Wie geht's?",
+      "english": "How are you?",
+      "pronunciation": "",
+      "example": "Hallo! Wie geht's?",
+      "exampleEnglish": "Hello! How are you?",
+      "note": "Informal shortened form of Wie geht es?",
+      "level": "A1",
+      "topics": [
+        "a1-first-conversation"
+      ]
+    },
+    {
+      "id": "gut",
+      "german": "gut",
+      "english": "well / good",
+      "pronunciation": "",
+      "example": "Mir geht's gut.",
+      "exampleEnglish": "I'm well.",
+      "note": "In this expression, gut describes how things are.",
+      "level": "A1",
+      "topics": [
+        "a1-first-conversation"
+      ]
+    },
+    {
+      "id": "und-dir",
+      "german": "und dir?",
+      "english": "and you? (informal)",
+      "pronunciation": "",
+      "example": "Gut, danke. Und dir?",
+      "exampleEnglish": "Fine, thanks. And you?",
+      "note": "Informal dative phrase.",
+      "level": "A1",
+      "topics": [
+        "a1-first-conversation"
+      ]
+    },
+    {
+      "id": "auch",
+      "german": "auch",
+      "english": "also / too",
+      "pronunciation": "",
+      "example": "Ich auch!",
+      "exampleEnglish": "Me too!",
+      "note": "Useful short response.",
+      "level": "A1",
+      "topics": [
+        "a1-first-conversation"
+      ]
+    },
+    {
+      "id": "die-stadt",
+      "german": "die Stadt",
+      "english": "town / city",
+      "pronunciation": "",
+      "example": "Ich wohne in einer Stadt.",
+      "exampleEnglish": "I live in a town.",
+      "note": "Feminine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-where-i-live"
+      ]
+    },
+    {
+      "id": "das-dorf",
+      "german": "das Dorf",
+      "english": "village",
+      "pronunciation": "",
+      "example": "Ich wohne in einem Dorf.",
+      "exampleEnglish": "I live in a village.",
+      "note": "Neuter noun.",
+      "level": "A1",
+      "topics": [
+        "a1-where-i-live"
+      ]
+    },
+    {
+      "id": "wo",
+      "german": "wo",
+      "english": "where",
+      "pronunciation": "",
+      "example": "Wo wohnst du?",
+      "exampleEnglish": "Where do you live?",
+      "note": "Asks about location, not direction.",
+      "level": "A1",
+      "topics": [
+        "a1-where-i-live"
+      ]
+    },
+    {
+      "id": "in",
+      "german": "in",
+      "english": "in",
+      "pronunciation": "",
+      "example": "Ich wohne in Leeds.",
+      "exampleEnglish": "I live in Leeds.",
+      "note": "Use in for a place where you live.",
+      "level": "A1",
+      "topics": [
+        "a1-where-i-live"
+      ]
+    },
+    {
+      "id": "ein-bisschen",
+      "german": "ein bisschen",
+      "english": "a little",
+      "pronunciation": "",
+      "example": "Ich spreche ein bisschen Deutsch.",
+      "exampleEnglish": "I speak a little German.",
+      "note": "Useful phrase for describing ability.",
+      "level": "A1",
+      "topics": [
+        "a1-languages-i-speak"
+      ]
+    },
+    {
+      "id": "sehr-gut",
+      "german": "sehr gut",
+      "english": "very well",
+      "pronunciation": "",
+      "example": "Ich spreche Englisch sehr gut.",
+      "exampleEnglish": "I speak English very well.",
+      "note": "Sehr intensifies gut.",
+      "level": "A1",
+      "topics": [
+        "a1-languages-i-speak"
+      ]
+    },
+    {
+      "id": "nur",
+      "german": "nur",
+      "english": "only",
+      "pronunciation": "",
+      "example": "Ich spreche nur Englisch.",
+      "exampleEnglish": "I only speak English.",
+      "note": "Adverb.",
+      "level": "A1",
+      "topics": [
+        "a1-languages-i-speak"
+      ]
+    },
+    {
+      "id": "die-sprache",
+      "german": "die Sprache",
+      "english": "language",
+      "pronunciation": "",
+      "example": "Deutsch ist eine Sprache.",
+      "exampleEnglish": "German is a language.",
+      "note": "Feminine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-languages-i-speak"
+      ]
+    },
+    {
+      "id": "die-nummer",
+      "german": "die Nummer",
+      "english": "number",
+      "pronunciation": "",
+      "example": "Wie ist deine Telefonnummer?",
+      "exampleEnglish": "What is your phone number?",
+      "note": "Feminine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-personal-details"
+      ]
+    },
+    {
+      "id": "die-telefonnummer",
+      "german": "die Telefonnummer",
+      "english": "telephone number",
+      "pronunciation": "",
+      "example": "Meine Telefonnummer ist …",
+      "exampleEnglish": "My phone number is …",
+      "note": "Feminine compound noun.",
+      "level": "A1",
+      "topics": [
+        "a1-personal-details"
+      ]
+    },
+    {
+      "id": "zwanzig",
+      "german": "zwanzig",
+      "english": "twenty",
+      "pronunciation": "",
+      "example": "Ich bin zwanzig Jahre alt.",
+      "exampleEnglish": "I am twenty years old.",
+      "note": "The tens are formed with -zig, with some exceptions.",
+      "level": "A1",
+      "topics": [
+        "a1-personal-details"
+      ]
+    },
+    {
+      "id": "dreissig",
+      "german": "dreißig",
+      "english": "thirty",
+      "pronunciation": "",
+      "example": "Sie ist dreißig Jahre alt.",
+      "exampleEnglish": "She is thirty years old.",
+      "note": "Irregular spelling: dreißig.",
+      "level": "A1",
+      "topics": [
+        "a1-personal-details"
+      ]
+    },
+    {
+      "id": "ich-bin",
+      "german": "ich bin",
+      "english": "I am",
+      "pronunciation": "",
+      "example": "Ich bin Anna.",
+      "exampleEnglish": "I am Anna.",
+      "note": "First-person form of sein.",
+      "level": "A1",
+      "topics": [
+        "a1-tell-me-about-yourself"
+      ]
+    },
+    {
+      "id": "ich-wohne",
+      "german": "ich wohne",
+      "english": "I live",
+      "pronunciation": "",
+      "example": "Ich wohne in Berlin.",
+      "exampleEnglish": "I live in Berlin.",
+      "note": "First-person form of wohnen.",
+      "level": "A1",
+      "topics": [
+        "a1-tell-me-about-yourself"
+      ]
+    },
+    {
+      "id": "ich-komme-aus",
+      "german": "ich komme aus",
+      "english": "I come from",
+      "pronunciation": "",
+      "example": "Ich komme aus England.",
+      "exampleEnglish": "I come from England.",
+      "note": "Useful origin phrase.",
+      "level": "A1",
+      "topics": [
+        "a1-tell-me-about-yourself"
+      ]
+    },
+    {
+      "id": "ich-spreche",
+      "german": "ich spreche",
+      "english": "I speak",
+      "pronunciation": "",
+      "example": "Ich spreche Deutsch.",
+      "exampleEnglish": "I speak German.",
+      "note": "First-person form of sprechen.",
+      "level": "A1",
+      "topics": [
+        "a1-tell-me-about-yourself"
+      ]
+    },
+    {
+      "id": "alt-family",
+      "german": "alt",
+      "english": "old",
+      "pronunciation": "",
+      "example": "Mein Vater ist alt.",
+      "exampleEnglish": "My father is old.",
+      "note": "Adjective; also used in Wie alt bist du?.",
+      "level": "A1",
+      "topics": [
+        "a1-describing-family"
+      ]
+    },
+    {
+      "id": "jung",
+      "german": "jung",
+      "english": "young",
+      "pronunciation": "",
+      "example": "Meine Schwester ist jung.",
+      "exampleEnglish": "My sister is young.",
+      "note": "Adjective.",
+      "level": "A1",
+      "topics": [
+        "a1-describing-family"
+      ]
+    },
+    {
+      "id": "freundlich",
+      "german": "freundlich",
+      "english": "friendly",
+      "pronunciation": "",
+      "example": "Meine Mutter ist freundlich.",
+      "exampleEnglish": "My mother is friendly.",
+      "note": "Adjective.",
+      "level": "A1",
+      "topics": [
+        "a1-describing-family"
+      ]
+    },
+    {
+      "id": "die-kinder",
+      "german": "die Kinder",
+      "english": "the children",
+      "pronunciation": "",
+      "example": "Die Kinder sind klein.",
+      "exampleEnglish": "The children are small.",
+      "note": "Plural of das Kind.",
+      "level": "A1",
+      "topics": [
+        "a1-describing-family"
+      ]
+    },
+    {
+      "id": "der-freund",
+      "german": "der Freund",
+      "english": "friend (male)",
+      "pronunciation": "",
+      "example": "Das ist mein Freund.",
+      "exampleEnglish": "That is my friend.",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-who-is-who"
+      ]
+    },
+    {
+      "id": "die-freundin",
+      "german": "die Freundin",
+      "english": "friend (female)",
+      "pronunciation": "",
+      "example": "Das ist meine Freundin.",
+      "exampleEnglish": "That is my friend.",
+      "note": "Feminine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-who-is-who"
+      ]
+    },
+    {
+      "id": "die-person",
+      "german": "die Person",
+      "english": "person",
+      "pronunciation": "",
+      "example": "Wer ist diese Person?",
+      "exampleEnglish": "Who is this person?",
+      "note": "Feminine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-who-is-who"
+      ]
+    },
+    {
+      "id": "dieser-diese",
+      "german": "dieser / diese",
+      "english": "this",
+      "pronunciation": "",
+      "example": "Diese Frau ist nett.",
+      "exampleEnglish": "This woman is nice.",
+      "note": "Demonstrative forms; learn common examples as chunks.",
+      "level": "A1",
+      "topics": [
+        "a1-who-is-who"
+      ]
+    },
+    {
+      "id": "und",
+      "german": "und",
+      "english": "and",
+      "pronunciation": "",
+      "example": "Meine Mutter und mein Vater sind nett.",
+      "exampleEnglish": "My mother and father are nice.",
+      "note": "Coordinating conjunction.",
+      "level": "A1",
+      "topics": [
+        "a1-my-family-conversation"
+      ]
+    },
+    {
+      "id": "aber",
+      "german": "aber",
+      "english": "but",
+      "pronunciation": "",
+      "example": "Mein Bruder ist klein, aber nett.",
+      "exampleEnglish": "My brother is small but nice.",
+      "note": "Word order stays like a main clause.",
+      "level": "A1",
+      "topics": [
+        "a1-my-family-conversation"
+      ]
+    },
+    {
+      "id": "zusammen",
+      "german": "zusammen",
+      "english": "together",
+      "pronunciation": "",
+      "example": "Wir wohnen zusammen.",
+      "exampleEnglish": "We live together.",
+      "note": "Adverb.",
+      "level": "A1",
+      "topics": [
+        "a1-my-family-conversation"
+      ]
+    },
+    {
+      "id": "wir",
+      "german": "wir",
+      "english": "we",
+      "pronunciation": "",
+      "example": "Wir sind eine Familie.",
+      "exampleEnglish": "We are a family.",
+      "note": "First-person plural pronoun.",
+      "level": "A1",
+      "topics": [
+        "a1-my-family-conversation"
+      ]
+    },
+    {
+      "id": "dreizehn",
+      "german": "dreizehn",
+      "english": "thirteen",
+      "pronunciation": "",
+      "example": "Das kostet dreizehn Euro.",
+      "exampleEnglish": "That costs thirteen euros.",
+      "note": "13.",
+      "level": "A1",
+      "topics": [
+        "a1-numbers-in-real-life"
+      ]
+    },
+    {
+      "id": "vierzehn",
+      "german": "vierzehn",
+      "english": "fourteen",
+      "pronunciation": "",
+      "example": "Ich bin vierzehn.",
+      "exampleEnglish": "I am fourteen.",
+      "note": "14.",
+      "level": "A1",
+      "topics": [
+        "a1-numbers-in-real-life"
+      ]
+    },
+    {
+      "id": "fuenfzehn",
+      "german": "fünfzehn",
+      "english": "fifteen",
+      "pronunciation": "",
+      "example": "Das kostet fünfzehn Euro.",
+      "exampleEnglish": "That costs fifteen euros.",
+      "note": "15.",
+      "level": "A1",
+      "topics": [
+        "a1-numbers-in-real-life"
+      ]
+    },
+    {
+      "id": "einundzwanzig",
+      "german": "einundzwanzig",
+      "english": "twenty-one",
+      "pronunciation": "",
+      "example": "Ich bin einundzwanzig.",
+      "exampleEnglish": "I am twenty-one.",
+      "note": "Literally one-and-twenty.",
+      "level": "A1",
+      "topics": [
+        "a1-numbers-in-real-life"
+      ]
+    },
+    {
+      "id": "januar",
+      "german": "der Januar",
+      "english": "January",
+      "pronunciation": "",
+      "example": "Im Januar ist es kalt.",
+      "exampleEnglish": "It is cold in January.",
+      "note": "Masculine month name.",
+      "level": "A1",
+      "topics": [
+        "a1-days-and-dates"
+      ]
+    },
+    {
+      "id": "februar",
+      "german": "der Februar",
+      "english": "February",
+      "pronunciation": "",
+      "example": "Mein Geburtstag ist im Februar.",
+      "exampleEnglish": "My birthday is in February.",
+      "note": "Masculine month name.",
+      "level": "A1",
+      "topics": [
+        "a1-days-and-dates"
+      ]
+    },
+    {
+      "id": "maerz",
+      "german": "der März",
+      "english": "March",
+      "pronunciation": "",
+      "example": "Im März beginnt der Frühling.",
+      "exampleEnglish": "Spring begins in March.",
+      "note": "Spelling uses ä.",
+      "level": "A1",
+      "topics": [
+        "a1-days-and-dates"
+      ]
+    },
+    {
+      "id": "geburtstag",
+      "german": "der Geburtstag",
+      "english": "birthday",
+      "pronunciation": "",
+      "example": "Wann ist dein Geburtstag?",
+      "exampleEnglish": "When is your birthday?",
+      "note": "Masculine compound noun.",
+      "level": "A1",
+      "topics": [
+        "a1-days-and-dates"
+      ]
+    },
+    {
+      "id": "heute-ist",
+      "german": "heute ist",
+      "english": "today is",
+      "pronunciation": "",
+      "example": "Heute ist der erste Mai.",
+      "exampleEnglish": "Today is the first of May.",
+      "note": "Dates use ordinal numbers.",
+      "level": "A1",
+      "topics": [
+        "a1-days-and-dates"
+      ]
+    },
+    {
+      "id": "treffen",
+      "german": "treffen",
+      "english": "to meet",
+      "pronunciation": "",
+      "example": "Wir treffen uns am Montag.",
+      "exampleEnglish": "We are meeting on Monday.",
+      "note": "Reflexive phrase sich treffen.",
+      "level": "A1",
+      "topics": [
+        "a1-making-plans-time"
+      ]
+    },
+    {
+      "id": "um-wie-viel-uhr",
+      "german": "um wie viel Uhr",
+      "english": "at what time",
+      "pronunciation": "",
+      "example": "Um wie viel Uhr treffen wir uns?",
+      "exampleEnglish": "At what time are we meeting?",
+      "note": "Useful question phrase.",
+      "level": "A1",
+      "topics": [
+        "a1-making-plans-time"
+      ]
+    },
+    {
+      "id": "morgen-abend",
+      "german": "morgen Abend",
+      "english": "tomorrow evening",
+      "pronunciation": "",
+      "example": "Morgen Abend habe ich Zeit.",
+      "exampleEnglish": "I have time tomorrow evening.",
+      "note": "Time phrase.",
+      "level": "A1",
+      "topics": [
+        "a1-making-plans-time"
+      ]
+    },
+    {
+      "id": "die-zeit",
+      "german": "die Zeit",
+      "english": "time",
+      "pronunciation": "",
+      "example": "Hast du am Dienstag Zeit?",
+      "exampleEnglish": "Do you have time on Tuesday?",
+      "note": "Feminine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-making-plans-time"
+      ]
+    },
+    {
+      "id": "das-brot",
+      "german": "das Brot",
+      "english": "bread",
+      "pronunciation": "",
+      "example": "Ich esse Brot.",
+      "exampleEnglish": "I eat bread.",
+      "note": "Neuter noun.",
+      "level": "A1",
+      "topics": [
+        "a1-food-and-drink"
+      ]
+    },
+    {
+      "id": "der-kaese",
+      "german": "der Käse",
+      "english": "cheese",
+      "pronunciation": "",
+      "example": "Ich mag Käse.",
+      "exampleEnglish": "I like cheese.",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-food-and-drink"
+      ]
+    },
+    {
+      "id": "der-apfel",
+      "german": "der Apfel",
+      "english": "apple",
+      "pronunciation": "",
+      "example": "Ich esse einen Apfel.",
+      "exampleEnglish": "I eat an apple.",
+      "note": "Masculine noun; accusative einen.",
+      "level": "A1",
+      "topics": [
+        "a1-food-and-drink"
+      ]
+    },
+    {
+      "id": "die-banane",
+      "german": "die Banane",
+      "english": "banana",
+      "pronunciation": "",
+      "example": "Eine Banane, bitte.",
+      "exampleEnglish": "A banana, please.",
+      "note": "Feminine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-food-and-drink"
+      ]
+    },
+    {
+      "id": "das-fleisch",
+      "german": "das Fleisch",
+      "english": "meat",
+      "pronunciation": "",
+      "example": "Ich esse kein Fleisch.",
+      "exampleEnglish": "I don't eat meat.",
+      "note": "Neuter noun.",
+      "level": "A1",
+      "topics": [
+        "a1-food-and-drink"
+      ]
+    },
+    {
+      "id": "der-fisch",
+      "german": "der Fisch",
+      "english": "fish",
+      "pronunciation": "",
+      "example": "Der Fisch ist gut.",
+      "exampleEnglish": "The fish is good.",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-food-and-drink"
+      ]
+    },
+    {
+      "id": "das-wasser",
+      "german": "das Wasser",
+      "english": "water",
+      "pronunciation": "",
+      "example": "Ein Wasser, bitte.",
+      "exampleEnglish": "A water, please.",
+      "note": "Neuter noun; often ordered with bitte.",
+      "level": "A1",
+      "topics": [
+        "a1-food-and-drink"
+      ]
+    },
+    {
+      "id": "ich-moechte",
+      "german": "ich möchte",
+      "english": "I would like",
+      "pronunciation": "",
+      "example": "Ich möchte einen Kaffee.",
+      "exampleEnglish": "I would like a coffee.",
+      "note": "First-person form of möchten.",
+      "level": "A1",
+      "topics": [
+        "a1-what-would-you-like"
+      ]
+    },
+    {
+      "id": "was-moechtest-du",
+      "german": "Was möchtest du?",
+      "english": "What would you like?",
+      "pronunciation": "",
+      "example": "Was möchtest du trinken?",
+      "exampleEnglish": "What would you like to drink?",
+      "note": "Informal question.",
+      "level": "A1",
+      "topics": [
+        "a1-what-would-you-like"
+      ]
+    },
+    {
+      "id": "trinken",
+      "german": "trinken",
+      "english": "to drink",
+      "pronunciation": "",
+      "example": "Ich möchte Wasser trinken.",
+      "exampleEnglish": "I would like to drink water.",
+      "note": "Infinitive moves to the end after möchte.",
+      "level": "A1",
+      "topics": [
+        "a1-what-would-you-like"
+      ]
+    },
+    {
+      "id": "essen",
+      "german": "essen",
+      "english": "to eat",
+      "pronunciation": "",
+      "example": "Was möchtest du essen?",
+      "exampleEnglish": "What would you like to eat?",
+      "note": "Irregular du isst.",
+      "level": "A1",
+      "topics": [
+        "a1-what-would-you-like"
+      ]
+    },
+    {
+      "id": "der-kaffee",
+      "german": "der Kaffee",
+      "english": "coffee",
+      "pronunciation": "",
+      "example": "Ich nehme einen Kaffee.",
+      "exampleEnglish": "I'll have a coffee.",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-ordering-in-a-cafe"
+      ]
+    },
+    {
+      "id": "der-tee",
+      "german": "der Tee",
+      "english": "tea",
+      "pronunciation": "",
+      "example": "Möchtest du Tee?",
+      "exampleEnglish": "Would you like tea?",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-ordering-in-a-cafe"
+      ]
+    },
+    {
+      "id": "der-saft",
+      "german": "der Saft",
+      "english": "juice",
+      "pronunciation": "",
+      "example": "Der Saft ist kalt.",
+      "exampleEnglish": "The juice is cold.",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-ordering-in-a-cafe"
+      ]
+    },
+    {
+      "id": "der-kuchen",
+      "german": "der Kuchen",
+      "english": "cake",
+      "pronunciation": "",
+      "example": "Ein Stück Kuchen, bitte.",
+      "exampleEnglish": "A piece of cake, please.",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-ordering-in-a-cafe"
+      ]
+    },
+    {
+      "id": "die-speisekarte",
+      "german": "die Speisekarte",
+      "english": "menu",
+      "pronunciation": "",
+      "example": "Die Speisekarte, bitte.",
+      "exampleEnglish": "The menu, please.",
+      "note": "Feminine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-ordering-in-a-cafe"
+      ]
+    },
+    {
+      "id": "ich-haette-gern",
+      "german": "Ich hätte gern …",
+      "english": "I would like …",
+      "pronunciation": "",
+      "example": "Ich hätte gern einen Tee.",
+      "exampleEnglish": "I would like a tea.",
+      "note": "Polite fixed phrase; hätte is subjunctive II of haben.",
+      "level": "A1",
+      "topics": [
+        "a1-ordering-in-a-cafe"
+      ]
+    },
+    {
+      "id": "können-sie",
+      "german": "Können Sie …?",
+      "english": "Can you …? (polite)",
+      "pronunciation": "",
+      "example": "Können Sie mir helfen?",
+      "exampleEnglish": "Can you help me?",
+      "note": "Polite question using können.",
+      "level": "A1",
+      "topics": [
+        "a1-at-the-table"
+      ]
+    },
+    {
+      "id": "helfen",
+      "german": "helfen",
+      "english": "to help",
+      "pronunciation": "",
+      "example": "Können Sie mir helfen?",
+      "exampleEnglish": "Can you help me?",
+      "note": "Common verb with dative mir.",
+      "level": "A1",
+      "topics": [
+        "a1-at-the-table"
+      ]
+    },
+    {
+      "id": "das-salz",
+      "german": "das Salz",
+      "english": "salt",
+      "pronunciation": "",
+      "example": "Das Salz, bitte.",
+      "exampleEnglish": "The salt, please.",
+      "note": "Neuter noun.",
+      "level": "A1",
+      "topics": [
+        "a1-at-the-table"
+      ]
+    },
+    {
+      "id": "noch-einmal",
+      "german": "noch einmal",
+      "english": "once more / again",
+      "pronunciation": "",
+      "example": "Noch einmal, bitte.",
+      "exampleEnglish": "Once more, please.",
+      "note": "Useful request for repetition.",
+      "level": "A1",
+      "topics": [
+        "a1-at-the-table"
+      ]
+    },
+    {
+      "id": "aufstehen",
+      "german": "aufstehen",
+      "english": "to get up",
+      "pronunciation": "",
+      "example": "Ich stehe um sieben Uhr auf.",
+      "exampleEnglish": "I get up at seven.",
+      "note": "Separable verb: auf moves to the end.",
+      "level": "A1",
+      "topics": [
+        "a1-my-day"
+      ]
+    },
+    {
+      "id": "frühstücken",
+      "german": "frühstücken",
+      "english": "to have breakfast",
+      "pronunciation": "",
+      "example": "Ich frühstücke um acht.",
+      "exampleEnglish": "I have breakfast at eight.",
+      "note": "Regular verb.",
+      "level": "A1",
+      "topics": [
+        "a1-my-day"
+      ]
+    },
+    {
+      "id": "arbeiten",
+      "german": "arbeiten",
+      "english": "to work",
+      "pronunciation": "",
+      "example": "Ich arbeite am Montag.",
+      "exampleEnglish": "I work on Monday.",
+      "note": "Regular verb.",
+      "level": "A1",
+      "topics": [
+        "a1-my-day"
+      ]
+    },
+    {
+      "id": "lernen-de",
+      "german": "lernen",
+      "english": "to learn / study",
+      "pronunciation": "",
+      "example": "Ich lerne Deutsch.",
+      "exampleEnglish": "I study German.",
+      "note": "Regular verb.",
+      "level": "A1",
+      "topics": [
+        "a1-my-day"
+      ]
+    },
+    {
+      "id": "morgens",
+      "german": "morgens",
+      "english": "in the mornings",
+      "pronunciation": "",
+      "example": "Morgens trinke ich Tee.",
+      "exampleEnglish": "In the mornings I drink tea.",
+      "note": "Adverb of time.",
+      "level": "A1",
+      "topics": [
+        "a1-when-do-you"
+      ]
+    },
+    {
+      "id": "mittags",
+      "german": "mittags",
+      "english": "at midday",
+      "pronunciation": "",
+      "example": "Mittags esse ich zu Hause.",
+      "exampleEnglish": "At midday I eat at home.",
+      "note": "Adverb of time.",
+      "level": "A1",
+      "topics": [
+        "a1-when-do-you"
+      ]
+    },
+    {
+      "id": "nachts",
+      "german": "nachts",
+      "english": "at night",
+      "pronunciation": "",
+      "example": "Nachts schlafe ich.",
+      "exampleEnglish": "At night I sleep.",
+      "note": "Adverb of time.",
+      "level": "A1",
+      "topics": [
+        "a1-when-do-you"
+      ]
+    },
+    {
+      "id": "wann-stehst-du-auf",
+      "german": "Wann stehst du auf?",
+      "english": "When do you get up?",
+      "pronunciation": "",
+      "example": "Wann stehst du auf?",
+      "exampleEnglish": "When do you get up?",
+      "note": "Separable verb aufstehen.",
+      "level": "A1",
+      "topics": [
+        "a1-when-do-you"
+      ]
+    },
+    {
+      "id": "einkaufen",
+      "german": "einkaufen",
+      "english": "to shop",
+      "pronunciation": "",
+      "example": "Ich kaufe heute ein.",
+      "exampleEnglish": "I am shopping today.",
+      "note": "Separable: ein moves to the end.",
+      "level": "A1",
+      "topics": [
+        "a1-getting-things-done"
+      ]
+    },
+    {
+      "id": "anrufen",
+      "german": "anrufen",
+      "english": "to phone / call",
+      "pronunciation": "",
+      "example": "Ich rufe dich morgen an.",
+      "exampleEnglish": "I'll call you tomorrow.",
+      "note": "Separable prefix an.",
+      "level": "A1",
+      "topics": [
+        "a1-getting-things-done"
+      ]
+    },
+    {
+      "id": "fernsehen",
+      "german": "fernsehen",
+      "english": "to watch television",
+      "pronunciation": "",
+      "example": "Wir sehen am Abend fern.",
+      "exampleEnglish": "We watch television in the evening.",
+      "note": "Separable prefix fern.",
+      "level": "A1",
+      "topics": [
+        "a1-getting-things-done"
+      ]
+    },
+    {
+      "id": "aufräumen",
+      "german": "aufräumen",
+      "english": "to tidy up",
+      "pronunciation": "",
+      "example": "Ich räume mein Zimmer auf.",
+      "exampleEnglish": "I tidy my room.",
+      "note": "Separable prefix auf.",
+      "level": "A1",
+      "topics": [
+        "a1-getting-things-done"
+      ]
+    },
+    {
+      "id": "jeden-tag",
+      "german": "jeden Tag",
+      "english": "every day",
+      "pronunciation": "",
+      "example": "Ich lerne jeden Tag.",
+      "exampleEnglish": "I study every day.",
+      "note": "Time expression.",
+      "level": "A1",
+      "topics": [
+        "a1-a-typical-weekday"
+      ]
+    },
+    {
+      "id": "abends",
+      "german": "abends",
+      "english": "in the evenings",
+      "pronunciation": "",
+      "example": "Abends lese ich.",
+      "exampleEnglish": "I read in the evenings.",
+      "note": "Adverb.",
+      "level": "A1",
+      "topics": [
+        "a1-a-typical-weekday"
+      ]
+    },
+    {
+      "id": "oft",
+      "german": "oft",
+      "english": "often",
+      "pronunciation": "",
+      "example": "Ich koche oft.",
+      "exampleEnglish": "I often cook.",
+      "note": "Frequency adverb.",
+      "level": "A1",
+      "topics": [
+        "a1-a-typical-weekday"
+      ]
+    },
+    {
+      "id": "manchmal",
+      "german": "manchmal",
+      "english": "sometimes",
+      "pronunciation": "",
+      "example": "Manchmal spiele ich Fußball.",
+      "exampleEnglish": "Sometimes I play football.",
+      "note": "Frequency adverb.",
+      "level": "A1",
+      "topics": [
+        "a1-a-typical-weekday"
+      ]
+    },
+    {
+      "id": "nie",
+      "german": "nie",
+      "english": "never",
+      "pronunciation": "",
+      "example": "Ich rauche nie.",
+      "exampleEnglish": "I never smoke.",
+      "note": "Frequency adverb.",
+      "level": "A1",
+      "topics": [
+        "a1-a-typical-weekday"
+      ]
+    },
+    {
+      "id": "danach",
+      "german": "danach",
+      "english": "afterwards",
+      "pronunciation": "",
+      "example": "Danach gehe ich nach Hause.",
+      "exampleEnglish": "Afterwards I go home.",
+      "note": "Sequence adverb.",
+      "level": "A1",
+      "topics": [
+        "a1-a-typical-weekday"
+      ]
+    },
+    {
+      "id": "der-bahnhof",
+      "german": "der Bahnhof",
+      "english": "train station",
+      "pronunciation": "",
+      "example": "Wo ist der Bahnhof?",
+      "exampleEnglish": "Where is the train station?",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-around-town"
+      ]
+    },
+    {
+      "id": "die-apotheke",
+      "german": "die Apotheke",
+      "english": "pharmacy",
+      "pronunciation": "",
+      "example": "Die Apotheke ist hier.",
+      "exampleEnglish": "The pharmacy is here.",
+      "note": "Feminine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-around-town"
+      ]
+    },
+    {
+      "id": "der-supermarkt",
+      "german": "der Supermarkt",
+      "english": "supermarket",
+      "pronunciation": "",
+      "example": "Der Supermarkt ist dort.",
+      "exampleEnglish": "The supermarket is over there.",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-around-town"
+      ]
+    },
+    {
+      "id": "die-bank",
+      "german": "die Bank",
+      "english": "bank",
+      "pronunciation": "",
+      "example": "Die Bank ist neben dem Café.",
+      "exampleEnglish": "The bank is next to the café.",
+      "note": "Feminine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-around-town"
+      ]
+    },
+    {
+      "id": "das-hotel",
+      "german": "das Hotel",
+      "english": "hotel",
+      "pronunciation": "",
+      "example": "Das Hotel ist groß.",
+      "exampleEnglish": "The hotel is big.",
+      "note": "Neuter noun.",
+      "level": "A1",
+      "topics": [
+        "a1-around-town"
+      ]
+    },
+    {
+      "id": "das-cafe",
+      "german": "das Café",
+      "english": "café",
+      "pronunciation": "",
+      "example": "Das Café ist hier.",
+      "exampleEnglish": "The café is here.",
+      "note": "Neuter noun.",
+      "level": "A1",
+      "topics": [
+        "a1-around-town"
+      ]
+    },
+    {
+      "id": "hinter",
+      "german": "hinter",
+      "english": "behind",
+      "pronunciation": "",
+      "example": "Das Café ist hinter dem Bahnhof.",
+      "exampleEnglish": "The café is behind the station.",
+      "note": "Location phrase takes dative.",
+      "level": "A1",
+      "topics": [
+        "a1-where-is-it"
+      ]
+    },
+    {
+      "id": "zwischen",
+      "german": "zwischen",
+      "english": "between",
+      "pronunciation": "",
+      "example": "Die Bank ist zwischen dem Hotel und dem Café.",
+      "exampleEnglish": "The bank is between the hotel and the café.",
+      "note": "Location phrase takes dative.",
+      "level": "A1",
+      "topics": [
+        "a1-where-is-it"
+      ]
+    },
+    {
+      "id": "der-platz",
+      "german": "der Platz",
+      "english": "square / place",
+      "pronunciation": "",
+      "example": "Der Platz ist hier.",
+      "exampleEnglish": "The square is here.",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-where-is-it"
+      ]
+    },
+    {
+      "id": "links",
+      "german": "links",
+      "english": "left",
+      "pronunciation": "",
+      "example": "Gehen Sie links.",
+      "exampleEnglish": "Go left.",
+      "note": "Direction.",
+      "level": "A1",
+      "topics": [
+        "a1-how-do-i-get-there"
+      ]
+    },
+    {
+      "id": "rechts",
+      "german": "rechts",
+      "english": "right",
+      "pronunciation": "",
+      "example": "Gehen Sie rechts.",
+      "exampleEnglish": "Go right.",
+      "note": "Direction.",
+      "level": "A1",
+      "topics": [
+        "a1-how-do-i-get-there"
+      ]
+    },
+    {
+      "id": "geradeaus",
+      "german": "geradeaus",
+      "english": "straight ahead",
+      "pronunciation": "",
+      "example": "Gehen Sie geradeaus.",
+      "exampleEnglish": "Go straight ahead.",
+      "note": "Direction.",
+      "level": "A1",
+      "topics": [
+        "a1-how-do-i-get-there"
+      ]
+    },
+    {
+      "id": "hier",
+      "german": "hier",
+      "english": "here",
+      "pronunciation": "",
+      "example": "Ich bin hier.",
+      "exampleEnglish": "I am here.",
+      "note": "Position.",
+      "level": "A1",
+      "topics": [
+        "a1-how-do-i-get-there"
+      ]
+    },
+    {
+      "id": "dort",
+      "german": "dort",
+      "english": "there / over there",
+      "pronunciation": "",
+      "example": "Das Hotel ist dort.",
+      "exampleEnglish": "The hotel is over there.",
+      "note": "Position.",
+      "level": "A1",
+      "topics": [
+        "a1-how-do-i-get-there"
+      ]
+    },
+    {
+      "id": "neben",
+      "german": "neben",
+      "english": "next to",
+      "pronunciation": "",
+      "example": "Das Café ist neben dem Hotel.",
+      "exampleEnglish": "The café is next to the hotel.",
+      "note": "Takes dative for location; learn as a phrase initially.",
+      "level": "A1",
+      "topics": [
+        "a1-how-do-i-get-there"
+      ]
+    },
+    {
+      "id": "gehen",
+      "german": "gehen",
+      "english": "to go / walk",
+      "pronunciation": "",
+      "example": "Gehen Sie geradeaus.",
+      "exampleEnglish": "Go straight ahead.",
+      "note": "Polite imperative: gehen Sie.",
+      "level": "A1",
+      "topics": [
+        "a1-how-do-i-get-there"
+      ]
+    },
+    {
+      "id": "zuerst",
+      "german": "zuerst",
+      "english": "first",
+      "pronunciation": "",
+      "example": "Zuerst gehen Sie geradeaus.",
+      "exampleEnglish": "First go straight ahead.",
+      "note": "Sequence adverb.",
+      "level": "A1",
+      "topics": [
+        "a1-finding-your-way"
+      ]
+    },
+    {
+      "id": "dann",
+      "german": "dann",
+      "english": "then",
+      "pronunciation": "",
+      "example": "Dann gehen Sie links.",
+      "exampleEnglish": "Then go left.",
+      "note": "Sequence adverb.",
+      "level": "A1",
+      "topics": [
+        "a1-finding-your-way"
+      ]
+    },
+    {
+      "id": "bis",
+      "german": "bis",
+      "english": "until / as far as",
+      "pronunciation": "",
+      "example": "Gehen Sie bis zum Bahnhof.",
+      "exampleEnglish": "Go as far as the station.",
+      "note": "Contraction zu dem = zum.",
+      "level": "A1",
+      "topics": [
+        "a1-finding-your-way"
+      ]
+    },
+    {
+      "id": "der-platz-hier",
+      "german": "der Platz",
+      "english": "square",
+      "pronunciation": "",
+      "example": "Der Platz ist neben dem Hotel.",
+      "exampleEnglish": "The square is next to the hotel.",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-finding-your-way"
+      ]
+    },
+    {
+      "id": "der-laden",
+      "german": "der Laden",
+      "english": "shop",
+      "pronunciation": "",
+      "example": "Der Laden ist offen.",
+      "exampleEnglish": "The shop is open.",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-in-the-shop"
+      ]
+    },
+    {
+      "id": "das-geld",
+      "german": "das Geld",
+      "english": "money",
+      "pronunciation": "",
+      "example": "Ich habe kein Geld.",
+      "exampleEnglish": "I have no money.",
+      "note": "Neuter noun.",
+      "level": "A1",
+      "topics": [
+        "a1-in-the-shop"
+      ]
+    },
+    {
+      "id": "der-euro",
+      "german": "der Euro",
+      "english": "euro",
+      "pronunciation": "",
+      "example": "Das kostet fünf Euro.",
+      "exampleEnglish": "That costs five euros.",
+      "note": "Masculine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-in-the-shop"
+      ]
+    },
+    {
+      "id": "kosten",
+      "german": "kosten",
+      "english": "to cost",
+      "pronunciation": "",
+      "example": "Wie viel kostet das?",
+      "exampleEnglish": "How much does that cost?",
+      "note": "Question uses kostet for singular.",
+      "level": "A1",
+      "topics": [
+        "a1-in-the-shop"
+      ]
+    },
+    {
+      "id": "teuer",
+      "german": "teuer",
+      "english": "expensive",
+      "pronunciation": "",
+      "example": "Das ist zu teuer.",
+      "exampleEnglish": "That is too expensive.",
+      "note": "Adjective.",
+      "level": "A1",
+      "topics": [
+        "a1-in-the-shop"
+      ]
+    },
+    {
+      "id": "billig",
+      "german": "billig",
+      "english": "cheap",
+      "pronunciation": "",
+      "example": "Das ist billig.",
+      "exampleEnglish": "That is cheap.",
+      "note": "Adjective.",
+      "level": "A1",
+      "topics": [
+        "a1-in-the-shop"
+      ]
+    },
+    {
+      "id": "haben-sie",
+      "german": "Haben Sie …?",
+      "english": "Do you have …? (polite)",
+      "pronunciation": "",
+      "example": "Haben Sie Wasser?",
+      "exampleEnglish": "Do you have water?",
+      "note": "Polite question.",
+      "level": "A1",
+      "topics": [
+        "a1-in-the-shop"
+      ]
+    },
+    {
+      "id": "wie-viel",
+      "german": "wie viel",
+      "english": "how much",
+      "pronunciation": "",
+      "example": "Wie viel kostet das?",
+      "exampleEnglish": "How much does that cost?",
+      "note": "Question phrase.",
+      "level": "A1",
+      "topics": [
+        "a1-how-much-is-it"
+      ]
+    },
+    {
+      "id": "fünfzig",
+      "german": "fünfzig",
+      "english": "fifty",
+      "pronunciation": "",
+      "example": "Das kostet fünfzig Euro.",
+      "exampleEnglish": "That costs fifty euros.",
+      "note": "50.",
+      "level": "A1",
+      "topics": [
+        "a1-how-much-is-it"
+      ]
+    },
+    {
+      "id": "hundert",
+      "german": "hundert",
+      "english": "one hundred",
+      "pronunciation": "",
+      "example": "Das kostet hundert Euro.",
+      "exampleEnglish": "That costs one hundred euros.",
+      "note": "100.",
+      "level": "A1",
+      "topics": [
+        "a1-how-much-is-it"
+      ]
+    },
+    {
+      "id": "zu",
+      "german": "zu",
+      "english": "too",
+      "pronunciation": "",
+      "example": "Das ist zu teuer.",
+      "exampleEnglish": "That is too expensive.",
+      "note": "Here means excessively.",
+      "level": "A1",
+      "topics": [
+        "a1-how-much-is-it"
+      ]
+    },
+    {
+      "id": "rot",
+      "german": "rot",
+      "english": "red",
+      "pronunciation": "",
+      "example": "Ich möchte das rote T-Shirt.",
+      "exampleEnglish": "I would like the red T-shirt.",
+      "note": "Colour adjective; endings depend on article.",
+      "level": "A1",
+      "topics": [
+        "a1-size-colour-choice"
+      ]
+    },
+    {
+      "id": "blau",
+      "german": "blau",
+      "english": "blue",
+      "pronunciation": "",
+      "example": "Die Tasche ist blau.",
+      "exampleEnglish": "The bag is blue.",
+      "note": "Colour adjective.",
+      "level": "A1",
+      "topics": [
+        "a1-size-colour-choice"
+      ]
+    },
+    {
+      "id": "schwarz",
+      "german": "schwarz",
+      "english": "black",
+      "pronunciation": "",
+      "example": "Haben Sie das in Schwarz?",
+      "exampleEnglish": "Do you have that in black?",
+      "note": "Colour can be used as a noun.",
+      "level": "A1",
+      "topics": [
+        "a1-size-colour-choice"
+      ]
+    },
+    {
+      "id": "weiß",
+      "german": "weiß",
+      "english": "white",
+      "pronunciation": "",
+      "example": "Das Hemd ist weiß.",
+      "exampleEnglish": "The shirt is white.",
+      "note": "ß sounds like ss.",
+      "level": "A1",
+      "topics": [
+        "a1-size-colour-choice"
+      ]
+    },
+    {
+      "id": "die-größe",
+      "german": "die Größe",
+      "english": "size",
+      "pronunciation": "",
+      "example": "Welche Größe haben Sie?",
+      "exampleEnglish": "What size do you have?",
+      "note": "Feminine noun.",
+      "level": "A1",
+      "topics": [
+        "a1-size-colour-choice"
+      ]
+    },
+    {
+      "id": "passen",
+      "german": "passen",
+      "english": "to fit",
+      "pronunciation": "",
+      "example": "Die Schuhe passen.",
+      "exampleEnglish": "The shoes fit.",
+      "note": "Often used with dative person: Das passt mir.",
+      "level": "A1",
+      "topics": [
+        "a1-size-colour-choice"
+      ]
+    },
+    {
+      "id": "ich-nehme",
+      "german": "ich nehme",
+      "english": "I'll take",
+      "pronunciation": "",
+      "example": "Ich nehme das.",
+      "exampleEnglish": "I'll take that.",
+      "note": "First-person form of nehmen.",
+      "level": "A1",
+      "topics": [
+        "a1-buying-something"
+      ]
+    },
+    {
+      "id": "das-macht",
+      "german": "Das macht …",
+      "english": "That comes to …",
+      "pronunciation": "",
+      "example": "Das macht zehn Euro.",
+      "exampleEnglish": "That comes to ten euros.",
+      "note": "Common phrase when stating a total.",
+      "level": "A1",
+      "topics": [
+        "a1-buying-something"
+      ]
+    },
+    {
+      "id": "bar",
+      "german": "bar",
+      "english": "in cash",
+      "pronunciation": "",
+      "example": "Ich zahle bar.",
+      "exampleEnglish": "I'll pay in cash.",
+      "note": "Adverb.",
+      "level": "A1",
+      "topics": [
+        "a1-buying-something"
+      ]
+    },
+    {
+      "id": "mit-karte",
+      "german": "mit Karte",
+      "english": "by card",
+      "pronunciation": "",
+      "example": "Kann ich mit Karte zahlen?",
+      "exampleEnglish": "Can I pay by card?",
+      "note": "Useful payment phrase.",
+      "level": "A1",
+      "topics": [
+        "a1-buying-something"
+      ]
     }
   ]
 }
