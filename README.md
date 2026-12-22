@@ -2,9 +2,9 @@
 
 A mobile-first German-learning app designed around practical conversation, CEFR-aligned progression and durable recall.
 
-> **Current version: 0.7.2 — Review schedule visibility**
+> **Current version: 0.8.0 — A1 course expansion**
 >
-> The app now has three A1 lessons, shared vocabulary records, multiple-choice recognition, hint-assisted recall, selectable sentence construction and manual progress backup/restore (in a secondary Data & Backup panel), expandable lessons with independent section practice, a clickable file-version panel, four-section bottom navigation (Learn, Review, Progress and More), a next-incomplete-lesson focus, and a scheduled review queue that brings encountered vocabulary back for self-assessed recall. Version 0.7.2 makes the schedule visible: Review and Progress show upcoming counts, and an expandable date-by-date list shows each word and its next scheduled review time. The review queue includes every due word and can be stopped at any point; unattempted words remain due. Recall outcomes schedule the next review while recognition remains separate. It remains an early prototype.
+> The app now has six A1 lessons, shared vocabulary records, multiple-choice recognition, hint-assisted recall, selectable sentence construction and manual progress backup/restore (in a secondary Data & Backup panel), expandable lessons with independent section practice, a clickable file-version panel, four-section bottom navigation (Learn, Review, Progress and More), a next-incomplete-lesson focus, and a scheduled review queue that brings encountered vocabulary back for self-assessed recall. Version 0.7.2 made the schedule visible: Review and Progress show upcoming counts, and an expandable date-by-date list shows each word and its next scheduled review time. The review queue includes every due word and can be stopped at any point; unattempted words remain due. Recall outcomes schedule the next review while recognition remains separate. The 0.8.0 content release expands the course to six lessons and 77 vocabulary records. It remains an early prototype.
 
 ## Learning goal
 
@@ -29,6 +29,9 @@ Build practical conversational German from beginner level towards **CEFR B1**, w
 | A1 First Contact lesson | Implemented |
 | A1 About Me lesson | Implemented |
 | A1 Where I'm From lesson | Implemented |
+| A1 People and Family lesson | Implemented |
+| A1 Numbers and Days lesson | Implemented |
+| A1 Telling the Time lesson | Implemented | |
 | Shared vocabulary data referenced by lessons | Implemented |
 | Phrase explanations, pronunciation guides and examples | Implemented |
 | Multiple-choice recognition | Implemented |
