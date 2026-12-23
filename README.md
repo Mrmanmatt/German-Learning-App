@@ -2,9 +2,9 @@
 
 A mobile-first German-learning app designed around practical conversation, CEFR-aligned progression and durable recall.
 
-> **Current version: 0.10.0 — A1 content quality audit**
+> **Current version: 0.11.0 — Cumulative grammar checkpoints**
 >
-> The app now has 33 A1 lessons across all eight A1 modules, with shared vocabulary records, multiple-choice recognition, hint-assisted recall, selectable sentence construction and manual progress backup/restore (in a secondary Data & Backup panel), expandable lessons with independent section practice, a clickable file-version panel, four-section bottom navigation (Learn, Review, Progress and More), a next-incomplete-lesson focus, and a scheduled review queue that brings encountered vocabulary back for self-assessed recall. Version 0.7.2 made the schedule visible: Review and Progress show upcoming counts, and an expandable date-by-date list shows each word and its next scheduled review time. The review queue includes every due word and can be stopped at any point; unattempted words remain due. Recall outcomes schedule the next review while recognition remains separate. The 0.10.0 quality release audits the 33-lesson A1 course, consolidates duplicate vocabulary records without losing existing progress, adds noun gender metadata, improves sentence wording and aligns lesson order with the syllabus. Grammar checkpoints, picture recall and conversation partners are specified for future releases. Listening/audio remains planned; structured conversation-partner practice is designed but not yet implemented. It remains an early prototype.
+> The app now has 33 A1 lessons across all eight A1 modules, with shared vocabulary records, multiple-choice recognition, hint-assisted recall, selectable sentence construction and manual progress backup/restore (in a secondary Data & Backup panel), expandable lessons with independent section practice, a clickable file-version panel, four-section bottom navigation (Learn, Review, Progress and More), a next-incomplete-lesson focus, and a scheduled review queue that brings encountered vocabulary back for self-assessed recall. Version 0.7.2 made the schedule visible: Review and Progress show upcoming counts, and an expandable date-by-date list shows each word and its next scheduled review time. The review queue includes every due word and can be stopped at any point; unattempted words remain due. Recall outcomes schedule the next review while recognition remains separate. The 0.10.0 quality release audited the 33-lesson A1 course and consolidated duplicate vocabulary while preserving progress. Version 0.11.0 adds eight dedicated A1 grammar checkpoints, introduced progressively after related lessons. Each checkpoint explains concepts with worked examples and includes a short understanding check. Grammar progress is tracked separately and included in backups. Picture recall and conversation partners remain planned. Listening/audio remains planned; structured conversation-partner practice is designed but not yet implemented. It remains an early prototype.
 
 ## Learning goal
 
@@ -35,6 +35,7 @@ Build practical conversational German from beginner level towards **CEFR B1**, w
 | Complete A1 course across eight modules (33 lessons) | Implemented (content pass) |
 | Shared vocabulary data referenced by lessons | Implemented |
 | Phrase explanations, pronunciation guides and examples | Implemented |
+| Eight progressive A1 grammar checkpoints with worked examples and practice | Implemented (v0.11.0) |
 | Noun gender and article metadata | Implemented for authored noun records |
 | Multiple-choice recognition | Implemented |
 | Hint-assisted self-assessed recall | Implemented |
@@ -73,6 +74,7 @@ docs/
   GRAMMAR-PROGRESSION.md
   CONVERSATION-PRACTICE.md
   PICTURE-RECALL.md
+  GRAMMAR-PROGRESSION.md
   A1-CONTENT-AUDIT.md
   LEARNING-METHODOLOGY.md
   VOCABULARY-SYSTEM.md
