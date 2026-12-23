@@ -38,19 +38,21 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] 0.7.0: Add first spaced-repetition queue for all encountered vocabulary, with recall-based intervals and interruptible sessions.
 - [x] 0.7.2: Show upcoming review counts and each word's next scheduled date/time on Review and Progress.
 - [ ] Validate and tune spaced-repetition intervals through real use.
-- [ ] Add central mistake notebook and targeted review.
-- [ ] Add picture-based vocabulary practice.
 - [x] 0.9.0: Add People and Family, Numbers and Days, and Telling the Time lessons, with shared vocabulary and sentence-building practice.
 - [x] 0.9.0: Populate all eight A1 modules with 33 lessons and expanded shared vocabulary/sentence content.
-- [ ] Review A1 lesson quality and exercise balance through learner testing.
-- [ ] Add dedicated grammar concept records and audio/listening activities.
+- [x] 0.10.0: Audit A1 content, correct language and sentence issues, consolidate duplicate vocabulary safely, add noun gender metadata and align lesson order with the syllabus.
+- [ ] 0.11.0: Add dedicated grammar explanations and cumulative grammar checkpoints.
+- [ ] 0.12.0: Add picture-to-word spoken recall, with image variation and separate progress tracking.
+- [ ] 0.13.0: Add an A1 conversation-partner engine with varied, structured multi-turn dialogues.
+- [ ] 0.14.0: Expand conversation partners through A2/B1 and add listening/audio practice.
+- [ ] 0.15.0: Add central mistake notebook and targeted review based on recurring vocabulary and grammar weaknesses.
 - [ ] Add safer backup merge/restore validation and backup reminders.
 
 ## Phase 4 — Listening and conversation
 - [ ] Add spoken word and phrase audio.
 - [ ] Add short listening comprehension activities.
-- [ ] Add practical scenario dialogues.
 - [ ] Make speaking prompts and self-assessment explicit.
+- [ ] Extend the conversation engine to less predictable A2/B1 exchanges.
 
 ## Phase 5 — Resilience and adaptive learning
 - [ ] Implement automatic remote daily backups and recovery (see GitHub Issue #5).
