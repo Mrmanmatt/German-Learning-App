@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "releaseVersion": "0.13.0",
+  "description": "Illustrated visual prompts for concrete A1 vocabulary. Each prompt has alternative visual variants and descriptive alt text.",
+  "prompts": [
+    {
+      "id": "der-apfel",
+      "visuals": [
+        {
+          "symbol": "🍎",
+          "alt": "A red apple"
+        },
+        {
+          "symbol": "🍏",
+          "alt": "A green apple"
+        }
+      ]
+    },
+    {
+      "id": "die-banane",
+      "visuals": [
+        {
+          "symbol": "🍌",
+          "alt": "A ripe banana"
+        },
+        {
+          "symbol": "🍌",
+          "alt": "A small bunch of bananas"
+        }
+      ]
+    },
+    {
+      "id": "das-brot",
+      "visuals": [
+        {
+          "symbol": "🍞",
+          "alt": "A loaf of sliced bread"
+        },
+        {
+          "symbol": "🥖",
+          "alt": "A fresh bread loaf"
+        }
+      ]
+    },
+    {
+      "id": "der-kaese",
+      "visuals": [
+        {
+          "symbol": "🧀",
+          "alt": "A piece of cheese"
+        },
+        {
+          "symbol": "🧀",
+          "alt": "A wedge of cheese"
+        }
+      ]
+    },
+    {
+      "id": "das-fleisch",
+      "visuals": [
+        {
+          "symbol": "🥩",
+          "alt": "A piece of meat"
+        },
+        {
+          "symbol": "🍖",
+          "alt": "A cooked piece of meat"
+        }
+      ]
+    },
+    {
+      "id": "der-fisch",
+      "visuals": [
+        {
+          "symbol": "🐟",
+          "alt": "A fish"
+        },
+        {
+          "symbol": "🐠",
+          "alt": "A colourful fish"
+        }
+      ]
+    },
+    {
+      "id": "das-wasser",
+      "visuals": [
+        {
+          "symbol": "💧",
+          "alt": "A drop of water"
+        },
+        {
+          "symbol": "🚰",
+          "alt": "Water flowing from a tap"
+        }
+      ]
+    },
+    {
+      "id": "der-kaffee",
+      "visuals": [
+        {
+          "symbol": "☕",
+          "alt": "A cup of coffee"
+        },
+        {
+          "symbol": "🫘",
+          "alt": "Coffee beans"
+        }
+      ]
+    },
+    {
+      "id": "der-tee",
+      "visuals": [
+        {
+          "symbol": "🍵",
+          "alt": "A cup of tea"
+        },
+        {
+          "symbol": "🫖",
+          "alt": "A teapot of tea"
+        }
+      ]
+    },
+    {
+      "id": "der-saft",
+      "visuals": [
+        {
+          "symbol": "🧃",
+          "alt": "A carton of juice"
+        },
+        {
+          "symbol": "🍊",
+          "alt": "Fresh orange juice"
+        }
+      ]
+    },
+    {
+      "id": "der-kuchen",
+      "visuals": [
+        {
+          "symbol": "🍰",
+          "alt": "A slice of cake"
+        },
+        {
+          "symbol": "🎂",
+          "alt": "A birthday cake"
+        }
+      ]
+    },
+    {
+      "id": "die-speisekarte",
+      "visuals": [
+        {
+          "symbol": "📖",
+          "alt": "A restaurant menu"
+        },
+        {
+          "symbol": "📋",
+          "alt": "A menu on a clipboard"
+        }
+      ]
+    },
+    {
+      "id": "das-salz",
+      "visuals": [
+        {
+          "symbol": "🧂",
+          "alt": "A salt shaker"
+        },
+        {
+          "symbol": "🧂",
+          "alt": "Salt being sprinkled"
+        }
+      ]
+    },
+    {
+      "id": "der-bahnhof",
+      "visuals": [
+        {
+          "symbol": "🚉",
+          "alt": "A railway station"
+        },
+        {
+          "symbol": "🚆",
+          "alt": "A train at a station"
+        }
+      ]
+    },
+    {
+      "id": "die-apotheke",
+      "visuals": [
+        {
+          "symbol": "🏪",
+          "alt": "A pharmacy storefront"
+        },
+        {
+          "symbol": "💊",
+          "alt": "Medicine displayed in a pharmacy"
+        }
+      ]
+    },
+    {
+      "id": "der-supermarkt",
+      "visuals": [
+        {
+          "symbol": "🛒",
+          "alt": "A supermarket shopping trolley"
+        },
+        {
+          "symbol": "🥫",
+          "alt": "Groceries on a supermarket shelf"
+        }
+      ]
+    },
+    {
+      "id": "die-bank",
+      "visuals": [
+        {
+          "symbol": "🏦",
+          "alt": "A bank building"
+        },
+        {
+          "symbol": "💳",
+          "alt": "A bank card"
+        }
+      ]
+    },
+    {
+      "id": "das-hotel",
+      "visuals": [
+        {
+          "symbol": "🏨",
+          "alt": "A hotel building"
+        },
+        {
+          "symbol": "🛎️",
+          "alt": "A hotel reception bell"
+        }
+      ]
+    },
+    {
+      "id": "das-cafe",
+      "visuals": [
+        {
+          "symbol": "🥐",
+          "alt": "A café table with a croissant"
+        },
+        {
+          "symbol": "☕",
+          "alt": "A cup served in a café"
+        }
+      ]
+    },
+    {
+      "id": "der-platz",
+      "visuals": [
+        {
+          "symbol": "🏛️",
+          "alt": "A town square with buildings"
+        },
+        {
+          "symbol": "⛲",
+          "alt": "A fountain in a public square"
+        }
+      ]
+    },
+    {
+      "id": "der-laden",
+      "visuals": [
+        {
+          "symbol": "🏬",
+          "alt": "A shop building"
+        },
+        {
+          "symbol": "🛍️",
+          "alt": "Shopping bags from a shop"
+        }
+      ]
+    },
+    {
+      "id": "das-dorf",
+      "visuals": [
+        {
+          "symbol": "🏡",
+          "alt": "A small village house"
+        },
+        {
+          "symbol": "🌳",
+          "alt": "A quiet village street"
+        }
+      ]
+    },
+    {
+      "id": "die-stadt",
+      "visuals": [
+        {
+          "symbol": "🏙️",
+          "alt": "A city skyline"
+        },
+        {
+          "symbol": "🌆",
+          "alt": "A city at sunset"
+        }
+      ]
+    },
+    {
+      "id": "familie",
+      "visuals": [
+        {
+          "symbol": "👨‍👩‍👧‍👦",
+          "alt": "A family together"
+        },
+        {
+          "symbol": "👪",
+          "alt": "Parents with their child"
+        }
+      ]
+    },
+    {
+      "id": "mutter",
+      "visuals": [
+        {
+          "symbol": "👩",
+          "alt": "A mother"
+        },
+        {
+          "symbol": "👩‍🦰",
+          "alt": "A woman representing a mother"
+        }
+      ]
+    },
+    {
+      "id": "vater",
+      "visuals": [
+        {
+          "symbol": "👨",
+          "alt": "A father"
+        },
+        {
+          "symbol": "👨‍🦱",
+          "alt": "A man representing a father"
+        }
+      ]
+    },
+    {
+      "id": "bruder",
+      "visuals": [
+        {
+          "symbol": "👦",
+          "alt": "A boy representing a brother"
+        },
+        {
+          "symbol": "🧑",
+          "alt": "A young man representing a brother"
+        }
+      ]
+    },
+    {
+      "id": "schwester",
+      "visuals": [
+        {
+          "symbol": "👧",
+          "alt": "A girl representing a sister"
+        },
+        {
+          "symbol": "🧑‍🦰",
+          "alt": "A young woman representing a sister"
+        }
+      ]
+    },
+    {
+      "id": "kind",
+      "visuals": [
+        {
+          "symbol": "🧒",
+          "alt": "A child"
+        },
+        {
+          "symbol": "👶",
+          "alt": "A baby"
+        }
+      ]
+    },
+    {
+      "id": "der-freund",
+      "visuals": [
+        {
+          "symbol": "👨‍🤝‍👨",
+          "alt": "Two male friends together"
+        },
+        {
+          "symbol": "🤝",
+          "alt": "Two friends shaking hands"
+        }
+      ]
+    },
+    {
+      "id": "die-freundin",
+      "visuals": [
+        {
+          "symbol": "👩‍🤝‍👩",
+          "alt": "Two female friends together"
+        },
+        {
+          "symbol": "🤝",
+          "alt": "Two friends shaking hands"
+        }
+      ]
+    },
+    {
+      "id": "die-person",
+      "visuals": [
+        {
+          "symbol": "🧍",
+          "alt": "A person standing"
+        },
+        {
+          "symbol": "🧑",
+          "alt": "A person"
+        }
+      ]
+    },
+    {
+      "id": "uhr",
+      "visuals": [
+        {
+          "symbol": "🕒",
+          "alt": "An analogue clock showing three o'clock"
+        },
+        {
+          "symbol": "⏰",
+          "alt": "An alarm clock"
+        }
+      ]
+    },
+    {
+      "id": "die-telefonnummer",
+      "visuals": [
+        {
+          "symbol": "☎️",
+          "alt": "A telephone"
+        },
+        {
+          "symbol": "📱",
+          "alt": "A mobile phone"
+        }
+      ]
+    },
+    {
+      "id": "die-sprache",
+      "visuals": [
+        {
+          "symbol": "🗣️",
+          "alt": "A person speaking"
+        },
+        {
+          "symbol": "💬",
+          "alt": "A speech bubble"
+        }
+      ]
+    },
+    {
+      "id": "die-zeit",
+      "visuals": [
+        {
+          "symbol": "⏳",
+          "alt": "An hourglass representing time"
+        },
+        {
+          "symbol": "🕰️",
+          "alt": "A clock representing time"
+        }
+      ]
+    }
+  ]
+}
