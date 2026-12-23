@@ -45,7 +45,7 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [ ] 0.12.0: Add picture-to-word spoken recall, with image variation and separate progress tracking.
 - [ ] 0.13.0: Add an A1 conversation-partner engine with varied, structured multi-turn dialogues.
 - [ ] 0.14.0: Expand conversation partners through A2/B1 and add listening/audio practice.
-- [ ] 0.15.0: Add central mistake notebook and targeted review based on recurring vocabulary and grammar weaknesses.
+- [ ] 0.15.0: Extend weakness detection to sentence building, listening and conversation, and generate broader targeted practice.
 - [ ] Add safer backup merge/restore validation and backup reminders.
 
 ## Phase 4 — Listening and conversation
@@ -72,3 +72,4 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 
 ## Delivered maintenance release
 - [x] **0.11.1** — Put Continue Learning before the grammar overview on Learn and complete pronunciation cues for all 198 existing vocabulary records.
+\n\n## Delivered release\n- [x] **0.12.0** — Add an independent Mistake Review lifecycle for vocabulary and grammar errors, including adaptive return intervals, graduation, reactivation and backup support. Picture recall is deferred to a later milestone.\n
