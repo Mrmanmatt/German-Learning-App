@@ -19,7 +19,8 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 
 ## Phase 2 — Structured A1 learning (POC 0.3.x–0.4.x)
 
-- [x] 0.4.0: Replace the temporary testing shortcut with expandable lessons and independent practice entry points for vocabulary, recognition, recall and sentence building.\n- [x] 0.4.3: Move progress export/import into a collapsed Data & Backup panel so the home screen prioritises learning.
+- [x] 0.4.0: Replace the temporary testing shortcut with expandable lessons and independent practice entry points for vocabulary, recognition, recall and sentence building.
+- [x] 0.4.3: Move progress export/import into a collapsed Data & Backup panel so the home screen prioritises learning.
 
 - [x] 0.3.1: Fix shuffled sentence tile mapping; make hint-assisted recall ratings honest; show sentence feedback in a centred overlay.
 - [x] Separate shared vocabulary records from lesson records.
@@ -45,7 +46,8 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] 0.12.0: Add a separate Mistake Review queue for vocabulary and grammar errors, with independent scheduling, progressive practice and graduation.
 - [x] 0.13.0: Add illustrated A1 Picture Recall with independent progress, scheduling, Mistake Review integration and backup support.
 - [ ] 0.14.0: Add an A1 conversation-partner engine with varied, structured multi-turn dialogues.
-- [ ] 0.15.0: Expand conversation partners through A2/B1 and add listening/audio practice.\n- [ ] 0.16.0: Extend weakness detection to sentence building, listening and conversation, and generate broader targeted practice.
+- [ ] 0.15.0: Expand conversation partners through A2/B1 and add listening/audio practice.
+- [ ] 0.16.0: Extend weakness detection to sentence building, listening and conversation, and generate broader targeted practice.
 - [ ] Add safer backup merge/restore validation and backup reminders.
 
 ## Phase 4 — Listening and conversation
@@ -72,7 +74,11 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 
 ## Delivered maintenance release
 - [x] **0.11.1** — Put Continue Learning before the grammar overview on Learn and complete pronunciation cues for all 198 existing vocabulary records.
-\n\n## Delivered release\n- [x] **0.12.0** — Add an independent Mistake Review lifecycle for vocabulary and grammar errors, including adaptive return intervals, graduation, reactivation and backup support. Picture recall is deferred to a later milestone.\n
+
+
+## Delivered release
+- [x] **0.12.0** — Add an independent Mistake Review lifecycle for vocabulary and grammar errors, including adaptive return intervals, graduation, reactivation and backup support.
+
 
 ## Delivered release
 - [x] **0.13.0** — Add illustrated picture-to-German recall for concrete A1 vocabulary, with alternative visual prompts, separate recall statistics and intervals, Mistake Review capture, and backup compatibility.
