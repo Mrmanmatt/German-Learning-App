@@ -42,7 +42,7 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] 0.9.0: Populate all eight A1 modules with 33 lessons and expanded shared vocabulary/sentence content.
 - [x] 0.10.0: Audit A1 content, correct language and sentence issues, consolidate duplicate vocabulary safely, add noun gender metadata and align lesson order with the syllabus.
 - [x] 0.11.1: Add eight dedicated A1 grammar checkpoints with plain-language explanations, worked examples, understanding checks and separate progress tracking.
-- [ ] 0.12.0: Add picture-to-word spoken recall, with image variation and separate progress tracking.
+- [x] 0.12.0: Add a separate Mistake Review queue for vocabulary and grammar errors, with independent scheduling, progressive practice and graduation.
 - [ ] 0.13.0: Add an A1 conversation-partner engine with varied, structured multi-turn dialogues.
 - [ ] 0.14.0: Expand conversation partners through A2/B1 and add listening/audio practice.
 - [ ] 0.15.0: Extend weakness detection to sentence building, listening and conversation, and generate broader targeted practice.
