@@ -68,6 +68,7 @@ data/
   vocabulary.json
   lessons.json
   grammar.json
+  picture-prompts.json
 docs/
   CONTENT-SCHEMA.md
   PROJECT-VISION.md
@@ -75,7 +76,8 @@ docs/
   COURSE-BLUEPRINT.md
   GRAMMAR-PROGRESSION.md
   CONVERSATION-PRACTICE.md
-  PICTURE-RECALL.md\n  MISTAKE-REVIEW.md
+  PICTURE-RECALL.md
+  MISTAKE-REVIEW.md
   A1-CONTENT-AUDIT.md
   LEARNING-METHODOLOGY.md
   VOCABULARY-SYSTEM.md
@@ -84,7 +86,8 @@ docs/
   DEVELOPMENT-ROADMAP.md
 testing/
   README.md
-  v0.13.0.md\n  v0.12.0.md
+  v0.13.0.md
+  v0.12.0.md
   v0.10.0.md
   v0.7.0.md
   v0.6.1.md
