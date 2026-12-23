@@ -43,9 +43,9 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] 0.10.0: Audit A1 content, correct language and sentence issues, consolidate duplicate vocabulary safely, add noun gender metadata and align lesson order with the syllabus.
 - [x] 0.11.1: Add eight dedicated A1 grammar checkpoints with plain-language explanations, worked examples, understanding checks and separate progress tracking.
 - [x] 0.12.0: Add a separate Mistake Review queue for vocabulary and grammar errors, with independent scheduling, progressive practice and graduation.
-- [ ] 0.13.0: Add an A1 conversation-partner engine with varied, structured multi-turn dialogues.
-- [ ] 0.14.0: Expand conversation partners through A2/B1 and add listening/audio practice.
-- [ ] 0.15.0: Extend weakness detection to sentence building, listening and conversation, and generate broader targeted practice.
+- [x] 0.13.0: Add illustrated A1 Picture Recall with independent progress, scheduling, Mistake Review integration and backup support.
+- [ ] 0.14.0: Add an A1 conversation-partner engine with varied, structured multi-turn dialogues.
+- [ ] 0.15.0: Expand conversation partners through A2/B1 and add listening/audio practice.\n- [ ] 0.16.0: Extend weakness detection to sentence building, listening and conversation, and generate broader targeted practice.
 - [ ] Add safer backup merge/restore validation and backup reminders.
 
 ## Phase 4 — Listening and conversation
@@ -73,3 +73,6 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 ## Delivered maintenance release
 - [x] **0.11.1** — Put Continue Learning before the grammar overview on Learn and complete pronunciation cues for all 198 existing vocabulary records.
 \n\n## Delivered release\n- [x] **0.12.0** — Add an independent Mistake Review lifecycle for vocabulary and grammar errors, including adaptive return intervals, graduation, reactivation and backup support. Picture recall is deferred to a later milestone.\n
+
+## Delivered release
+- [x] **0.13.0** — Add illustrated picture-to-German recall for concrete A1 vocabulary, with alternative visual prompts, separate recall statistics and intervals, Mistake Review capture, and backup compatibility.
