@@ -1,5 +1,9 @@
 # Picture-to-word recall specification
 
+## Status — implemented in v0.13.0
+
+The first implementation uses emoji-style pictograms as visual illustrations, not photographs. It covers a curated set of concrete A1 words. Each target has alternative prompt variants where practical. Picture progress and scheduling are stored independently from ordinary vocabulary recall. Uncertain or hint-assisted responses are also added to Mistake Review. Speech recognition and pronunciation scoring are not included; the learner self-assesses.
+
 ## Purpose
 
 Picture recall trains the learner to retrieve a German word from a visual concept, rather than recognising a German word or translating an English prompt.
@@ -36,3 +40,13 @@ Typing is not required. The first implementation can use spoken self-assessment;
 - Include article/gender in the answer for nouns.
 - Rotate image variants and avoid repeating the same image too often.
 - Keep sessions short and interruptible.
+
+
+## First implementation details
+- 36 curated concrete A1 targets are supplied in `data/picture-prompts.json`.
+- Each target has two visual variants with descriptive alt text. A variant is rotated to avoid immediate repetition.
+- Sessions contain up to ten due or new prompts and can be exited at any time.
+- Clean unaided success intervals: 1, 2, 4, 7, 14 and 30 days. Nearly returns after two days; unknown or hint-assisted attempts return after one day.
+- Picture attempts, self-ratings and hint counts are stored under `progress.pictureRecall`; they do not alter ordinary recall scheduling.
+- Nearly, unknown and hint-assisted outcomes create/update a vocabulary Mistake Review record.
+- Emoji pictograms are a lightweight first visual set. Photographic/contextual image assets are a future content-quality improvement.
