@@ -41,3 +41,6 @@ Version 0.11.1 adds eight progressive grammar checkpoints. Check each checkpoint
 
 
 Version 0.11.1 moves the Continue Learning panel above the grammar overview and completes pronunciation cues for every existing vocabulary record. See [v0.11.1.md](v0.11.1.md).
+
+
+Version 0.12.0 adds separate Mistake Review for vocabulary recognition/recall and grammar checkpoint errors. Check capture, independent scheduling, progressive intervals, graduation/reactivation, backup merge and mobile presentation. See [v0.12.0.md](v0.12.0.md).
