@@ -212,7 +212,7 @@ The lesson titles below are working titles. The exact vocabulary, grammar scope 
 
 ## 3. Grammar progression across the course
 
-Grammar should be taught as a tool for expressing meaning, not as a detached checklist. Each concept should have a first introduction, guided practice and later reuse.
+Grammar should be taught as a tool for expressing meaning, not as a detached checklist. Each concept should have a first introduction, a plain-language explanation, guided practice and later reuse. The app will use dedicated grammar checkpoints after short groups of lessons so learners can consolidate a pattern before the next layer is introduced. See [GRAMMAR-PROGRESSION.md](GRAMMAR-PROGRESSION.md) for the proposed checkpoint sequence.
 
 | Area | First introduction | Revisited / extended |
 |---|---|---|
@@ -240,8 +240,8 @@ The app should gradually move from supported practice to meaningful communicatio
 
 | Stage | Learner should increasingly be able to… | Useful activity types |
 |---|---|---|
-| Early A1 | Recognise and retrieve common words and short phrases; understand a simple question; build a basic sentence. | Picture-to-word recognition, audio-to-meaning, recall prompts, sentence tiles, short modelled exchanges. |
-| Later A1 | Understand short exchanges and respond appropriately in familiar situations. | Short listening clips, response selection, sentence ordering, practical mini-dialogues, simple scenario choices. |
+| Early A1 | Recognise and retrieve common words and short phrases; understand a simple question; build a basic sentence. | Picture-to-word spoken recall, audio-to-meaning, recall prompts, sentence tiles, short modelled exchanges. |
+| Later A1 | Understand short exchanges and respond appropriately in familiar situations. | Short listening clips, response selection, sentence ordering, varied multi-turn conversation-partner dialogues, simple scenario choices. |
 | A2 | Understand connected everyday language, explain a simple problem and describe past events. | Listening for key details, dialogue completion, sentence building with varied word order, branching scenarios, guided spoken responses. |
 | B1 | Follow a longer exchange, narrate, explain reasons, clarify and respond to unexpected follow-ups. | Longer listening, multi-turn dialogues, scenario challenges, paraphrase/clarification prompts, spoken response with self-assessment. |
 
@@ -295,7 +295,15 @@ The current six lessons are a partial start, not a complete set of modules:
 
 Existing lessons should be retained and improved where needed; they should not be duplicated just to fit the new outline. When the detailed lesson map is approved, we can reconcile each existing lesson against its intended outcome and identify the remaining content gaps.
 
-## 8. Delivery approach
+## 8. Activity specifications
+
+The next activity systems are specified separately so implementation can remain modular:
+- [Conversation practice](CONVERSATION-PRACTICE.md): structured, controlled dialogue variation; comprehension before response selection; local no-repeat history.
+- [Picture recall](PICTURE-RECALL.md): image prompt followed by spoken word retrieval, answer reveal and self-assessment; noun articles are included in the target.
+
+These are planned capabilities, not features in the current app.
+
+## 9. Delivery approach
 
 1. Review and agree this blueprint before bulk content authoring.
 2. Refine A1 lesson sequencing and map the six existing lessons precisely.
