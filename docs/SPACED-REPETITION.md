@@ -75,3 +75,33 @@ This is intentionally a transparent first pass. The interval values, ordering an
 ## Schedule visibility (v0.7.2)
 
 The Review and Progress pages show how many words are scheduled later today, tomorrow, in 2–7 days and beyond. An expandable date-by-date list displays each upcoming vocabulary item, its English meaning, the local calendar date and its scheduled local time. These are the timestamps stored in each item's `review.nextDueAt`; the display does not alter scheduling. Items already due remain in the active Review queue.
+
+
+## Separate Mistake Review (v0.12.0)
+
+Mistake Review is independent of the standard vocabulary recall schedule. A word can be due for ordinary spaced repetition and also be active in Mistake Review; completing one queue does not clear or reschedule the other.
+
+### What is recorded
+- Incorrect vocabulary recognition answers.
+- Vocabulary recall rated "Nearly" or "Did not know", including hint-assisted responses.
+- Incorrect grammar checkpoint answers, linked to the exact checkpoint question.
+
+Each record stores category/source, occurrence history, practice attempts, clean successes, lifecycle state and next due date. It is included in local progress backups.
+
+### Lifecycle
+| State | Meaning |
+|---|---|
+| New | First recorded error, ready for targeted practice |
+| Needs attention | Repeated error or unsuccessful targeted attempt |
+| Improving | At least one clean targeted success |
+| Nearly resolved | Three clean targeted successes |
+| Graduated | Four clean successes across at least three separate Mistake Review sessions |
+| Reopened | A graduated target is missed again |
+
+Vocabulary success requires unaided recall and the "I knew it" rating. Grammar success requires a correct answer to the linked checkpoint question. An unsuccessful targeted attempt resets the success run and schedules another attempt for the following day. Graduated records remain in history; a later error reopens them.
+
+### Independent scheduling
+Clean-success intervals are 1, 2, 4, 7, 14 and 30 days. Mistake practice never changes the normal recall interval, and ordinary recall success does not graduate a mistake. Unattempted records remain due; active records not yet due remain visible.
+
+### Scope and limitations
+The first implementation covers vocabulary recognition/recall and grammar checkpoint questions. Sentence-builder, listening and conversation mistakes are not yet captured. Grammar practice currently reuses the exact question that exposed the weakness; varied concept-level practice is a future improvement. The lifecycle is a practical adaptive rule, not a scientifically calibrated mastery estimate.
