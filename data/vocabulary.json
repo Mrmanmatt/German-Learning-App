@@ -223,7 +223,9 @@
       "topics": [
         "first-contact",
         "about-me"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter"
     },
     {
       "id": "wie",
@@ -246,11 +248,12 @@
       "pronunciation": "ahlt",
       "example": "Ich bin 38 Jahre alt.",
       "exampleEnglish": "I am 38 years old.",
-      "note": "Age is expressed with sein + Jahre alt.",
+      "note": "Adjective meaning old. Age is expressed with sein + number + Jahre alt; it is also used in Wie alt bist du? (How old are you?).",
       "level": "A1",
       "topics": [
         "first-contact",
-        "about-me"
+        "about-me",
+        "a1-describing-family"
       ]
     },
     {
@@ -265,7 +268,10 @@
       "topics": [
         "first-contact",
         "about-me"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "plural": "Jahre"
     },
     {
       "id": "sein",
@@ -292,7 +298,9 @@
       "level": "A1",
       "topics": [
         "where-im-from"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter"
     },
     {
       "id": "frankreich",
@@ -305,7 +313,9 @@
       "level": "A1",
       "topics": [
         "where-im-from"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter"
     },
     {
       "id": "spanien",
@@ -318,7 +328,9 @@
       "level": "A1",
       "topics": [
         "where-im-from"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter"
     },
     {
       "id": "italien",
@@ -331,7 +343,9 @@
       "level": "A1",
       "topics": [
         "where-im-from"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter"
     },
     {
       "id": "deutsch",
@@ -344,7 +358,9 @@
       "level": "A1",
       "topics": [
         "where-im-from"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter"
     },
     {
       "id": "englisch",
@@ -357,7 +373,9 @@
       "level": "A1",
       "topics": [
         "where-im-from"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter"
     },
     {
       "id": "sprechen",
@@ -382,7 +400,8 @@
       "note": "A regular verb: ich lerne, du lernst.",
       "level": "A1",
       "topics": [
-        "where-im-from"
+        "where-im-from",
+        "a1-my-day"
       ]
     },
     {
@@ -1162,7 +1181,10 @@
       "level": "A1",
       "topics": [
         "a1-where-i-live"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Städte"
     },
     {
       "id": "das-dorf",
@@ -1175,7 +1197,10 @@
       "level": "A1",
       "topics": [
         "a1-where-i-live"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "plural": "Dörfer"
     },
     {
       "id": "wo",
@@ -1221,7 +1246,7 @@
       "german": "sehr gut",
       "english": "very well",
       "pronunciation": "",
-      "example": "Ich spreche Englisch sehr gut.",
+      "example": "Ich spreche sehr gut Englisch.",
       "exampleEnglish": "I speak English very well.",
       "note": "Sehr intensifies gut.",
       "level": "A1",
@@ -1253,7 +1278,10 @@
       "level": "A1",
       "topics": [
         "a1-languages-i-speak"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Sprachen"
     },
     {
       "id": "die-nummer",
@@ -1266,7 +1294,10 @@
       "level": "A1",
       "topics": [
         "a1-personal-details"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Nummern"
     },
     {
       "id": "die-telefonnummer",
@@ -1279,7 +1310,10 @@
       "level": "A1",
       "topics": [
         "a1-personal-details"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Telefonnummern"
     },
     {
       "id": "zwanzig",
@@ -1360,19 +1394,6 @@
       ]
     },
     {
-      "id": "alt-family",
-      "german": "alt",
-      "english": "old",
-      "pronunciation": "",
-      "example": "Mein Vater ist alt.",
-      "exampleEnglish": "My father is old.",
-      "note": "Adjective; also used in Wie alt bist du?.",
-      "level": "A1",
-      "topics": [
-        "a1-describing-family"
-      ]
-    },
-    {
       "id": "jung",
       "german": "jung",
       "english": "young",
@@ -1409,7 +1430,9 @@
       "level": "A1",
       "topics": [
         "a1-describing-family"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "plural"
     },
     {
       "id": "der-freund",
@@ -1422,7 +1445,10 @@
       "level": "A1",
       "topics": [
         "a1-who-is-who"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Freunde"
     },
     {
       "id": "die-freundin",
@@ -1435,7 +1461,10 @@
       "level": "A1",
       "topics": [
         "a1-who-is-who"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Freundinnen"
     },
     {
       "id": "die-person",
@@ -1448,7 +1477,10 @@
       "level": "A1",
       "topics": [
         "a1-who-is-who"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Personen"
     },
     {
       "id": "dieser-diese",
@@ -1578,7 +1610,9 @@
       "level": "A1",
       "topics": [
         "a1-days-and-dates"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine"
     },
     {
       "id": "februar",
@@ -1591,7 +1625,9 @@
       "level": "A1",
       "topics": [
         "a1-days-and-dates"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine"
     },
     {
       "id": "maerz",
@@ -1604,7 +1640,9 @@
       "level": "A1",
       "topics": [
         "a1-days-and-dates"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine"
     },
     {
       "id": "geburtstag",
@@ -1617,7 +1655,10 @@
       "level": "A1",
       "topics": [
         "a1-days-and-dates"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Geburtstage"
     },
     {
       "id": "heute-ist",
@@ -1682,7 +1723,10 @@
       "level": "A1",
       "topics": [
         "a1-making-plans-time"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Zeiten"
     },
     {
       "id": "das-brot",
@@ -1695,7 +1739,10 @@
       "level": "A1",
       "topics": [
         "a1-food-and-drink"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "plural": "Brote"
     },
     {
       "id": "der-kaese",
@@ -1708,7 +1755,10 @@
       "level": "A1",
       "topics": [
         "a1-food-and-drink"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Käse"
     },
     {
       "id": "der-apfel",
@@ -1721,7 +1771,10 @@
       "level": "A1",
       "topics": [
         "a1-food-and-drink"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Äpfel"
     },
     {
       "id": "die-banane",
@@ -1734,7 +1787,10 @@
       "level": "A1",
       "topics": [
         "a1-food-and-drink"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Bananen"
     },
     {
       "id": "das-fleisch",
@@ -1747,7 +1803,9 @@
       "level": "A1",
       "topics": [
         "a1-food-and-drink"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter"
     },
     {
       "id": "der-fisch",
@@ -1760,7 +1818,10 @@
       "level": "A1",
       "topics": [
         "a1-food-and-drink"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Fische"
     },
     {
       "id": "das-wasser",
@@ -1773,7 +1834,9 @@
       "level": "A1",
       "topics": [
         "a1-food-and-drink"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter"
     },
     {
       "id": "ich-moechte",
@@ -1838,7 +1901,9 @@
       "level": "A1",
       "topics": [
         "a1-ordering-in-a-cafe"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine"
     },
     {
       "id": "der-tee",
@@ -1851,7 +1916,10 @@
       "level": "A1",
       "topics": [
         "a1-ordering-in-a-cafe"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Tees"
     },
     {
       "id": "der-saft",
@@ -1864,7 +1932,10 @@
       "level": "A1",
       "topics": [
         "a1-ordering-in-a-cafe"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Säfte"
     },
     {
       "id": "der-kuchen",
@@ -1877,7 +1948,10 @@
       "level": "A1",
       "topics": [
         "a1-ordering-in-a-cafe"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Kuchen"
     },
     {
       "id": "die-speisekarte",
@@ -1890,7 +1964,10 @@
       "level": "A1",
       "topics": [
         "a1-ordering-in-a-cafe"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Speisekarten"
     },
     {
       "id": "ich-haette-gern",
@@ -1942,7 +2019,9 @@
       "level": "A1",
       "topics": [
         "a1-at-the-table"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter"
     },
     {
       "id": "noch-einmal",
@@ -1990,19 +2069,6 @@
       "pronunciation": "",
       "example": "Ich arbeite am Montag.",
       "exampleEnglish": "I work on Monday.",
-      "note": "Regular verb.",
-      "level": "A1",
-      "topics": [
-        "a1-my-day"
-      ]
-    },
-    {
-      "id": "lernen-de",
-      "german": "lernen",
-      "english": "to learn / study",
-      "pronunciation": "",
-      "example": "Ich lerne Deutsch.",
-      "exampleEnglish": "I study German.",
       "note": "Regular verb.",
       "level": "A1",
       "topics": [
@@ -2202,7 +2268,10 @@
       "level": "A1",
       "topics": [
         "a1-around-town"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Bahnhöfe"
     },
     {
       "id": "die-apotheke",
@@ -2215,7 +2284,10 @@
       "level": "A1",
       "topics": [
         "a1-around-town"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Apotheken"
     },
     {
       "id": "der-supermarkt",
@@ -2228,7 +2300,10 @@
       "level": "A1",
       "topics": [
         "a1-around-town"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Supermärkte"
     },
     {
       "id": "die-bank",
@@ -2241,7 +2316,10 @@
       "level": "A1",
       "topics": [
         "a1-around-town"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Banken"
     },
     {
       "id": "das-hotel",
@@ -2254,7 +2332,10 @@
       "level": "A1",
       "topics": [
         "a1-around-town"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "plural": "Hotels"
     },
     {
       "id": "das-cafe",
@@ -2267,7 +2348,10 @@
       "level": "A1",
       "topics": [
         "a1-around-town"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter",
+      "plural": "Cafés"
     },
     {
       "id": "hinter",
@@ -2302,11 +2386,15 @@
       "pronunciation": "",
       "example": "Der Platz ist hier.",
       "exampleEnglish": "The square is here.",
-      "note": "Masculine noun.",
+      "note": "Masculine noun: der Platz. Can mean a square or a place.",
       "level": "A1",
       "topics": [
-        "a1-where-is-it"
-      ]
+        "a1-where-is-it",
+        "a1-finding-your-way"
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Plätze"
     },
     {
       "id": "links",
@@ -2439,19 +2527,6 @@
       ]
     },
     {
-      "id": "der-platz-hier",
-      "german": "der Platz",
-      "english": "square",
-      "pronunciation": "",
-      "example": "Der Platz ist neben dem Hotel.",
-      "exampleEnglish": "The square is next to the hotel.",
-      "note": "Masculine noun.",
-      "level": "A1",
-      "topics": [
-        "a1-finding-your-way"
-      ]
-    },
-    {
       "id": "der-laden",
       "german": "der Laden",
       "english": "shop",
@@ -2462,7 +2537,10 @@
       "level": "A1",
       "topics": [
         "a1-in-the-shop"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Läden"
     },
     {
       "id": "das-geld",
@@ -2475,7 +2553,9 @@
       "level": "A1",
       "topics": [
         "a1-in-the-shop"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "neuter"
     },
     {
       "id": "der-euro",
@@ -2488,7 +2568,10 @@
       "level": "A1",
       "topics": [
         "a1-in-the-shop"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "masculine",
+      "plural": "Euro"
     },
     {
       "id": "kosten",
@@ -2657,7 +2740,10 @@
       "level": "A1",
       "topics": [
         "a1-size-colour-choice"
-      ]
+      ],
+      "partOfSpeech": "noun",
+      "gender": "feminine",
+      "plural": "Größen"
     },
     {
       "id": "passen",
