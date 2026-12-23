@@ -105,3 +105,8 @@ Clean-success intervals are 1, 2, 4, 7, 14 and 30 days. Mistake practice never c
 
 ### Scope and limitations
 The first implementation covers vocabulary recognition/recall and grammar checkpoint questions. Sentence-builder, listening and conversation mistakes are not yet captured. Grammar practice currently reuses the exact question that exposed the weakness; varied concept-level practice is a future improvement. The lifecycle is a practical adaptive rule, not a scientifically calibrated mastery estimate.
+
+
+## Picture Recall (v0.13.0)
+
+Picture Recall has its own per-vocabulary record in `progress.pictureRecall`. It is not merged into the standard English-prompt recall schedule. A clean unaided response receives intervals of 1, 2, 4, 7, 14 and 30 days. A nearly response returns after two days; an unknown or hint-assisted response returns after one day and is also captured by Mistake Review. Recognition, ordinary recall and picture recall remain distinct measures.
