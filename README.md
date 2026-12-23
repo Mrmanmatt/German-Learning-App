@@ -35,7 +35,7 @@ Build practical conversational German from beginner level towards **CEFR B1**, w
 | Complete A1 course across eight modules (33 lessons) | Implemented (content pass) |
 | Shared vocabulary data referenced by lessons | Implemented |
 | Phrase explanations, pronunciation guides and examples | Implemented |
-| Eight progressive A1 grammar checkpoints with worked examples and practice | Implemented (v0.12.0) |
+| Eight progressive A1 grammar checkpoints with worked examples and practice | Implemented (v0.11.0) |
 | Noun gender and article metadata | Implemented for authored noun records |
 | Multiple-choice recognition | Implemented |
 | Hint-assisted self-assessed recall | Implemented |
@@ -49,7 +49,6 @@ Build practical conversational German from beginner level towards **CEFR B1**, w
 | Picture-based vocabulary practice | Planned (design specified) |
 | Audio and listening exercises | Planned |
 | Conversation-partner practice | Planned (design specified) |
-| Separate Mistake Review for vocabulary and grammar errors, with adaptive scheduling and graduation | Implemented (v0.11.0) |
 | Separate Mistake Review for vocabulary and grammar errors, with adaptive scheduling and graduation | Implemented (v0.12.0) |
 | Adaptive weakness detection across broader exercise types | Planned |
 
