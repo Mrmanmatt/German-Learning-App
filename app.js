@@ -3,7 +3,7 @@ versionButton?.addEventListener('click',()=>versionDialog?.showModal());
 document.getElementById('closeVersionDialog')?.addEventListener('click',()=>versionDialog?.close());
 versionDialog?.addEventListener('click',e=>{if(e.target===versionDialog)versionDialog.close()});
 const root=document.getElementById('app'),KEY='german-learning-progress-v1';
-let progress,vocabulary=[],lessons=[],grammarCheckpoints=[],activeGrammar,grammarQuestionIndex=0,grammarSessionCorrect=0,activeLesson,learnIndex=0,questions=[],qIndex=0,results=[],hintUsed=false,practiceMode='full';
+let progress,vocabulary=[],lessons=[],picturePrompts=[],grammarCheckpoints=[],activeGrammar,grammarQuestionIndex=0,grammarSessionCorrect=0,activeLesson,learnIndex=0,questions=[],qIndex=0,results=[],hintUsed=false,practiceMode='full';
 try{progress=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){progress={}}
 progress.items=progress.items||{};progress.completed=progress.completed||[];progress.sentences=progress.sentences||{};progress.grammar=progress.grammar||{};progress.mistakes=progress.mistakes||{};progress.pictureRecall=progress.pictureRecall||{};
 function normaliseProgressItem(s={}){return {...s,recognitionCorrect:s.recognitionCorrect??s.recognition??0,recognitionWrong:s.recognitionWrong??0,recallKnown:s.recallKnown??s.known??0,recallNearly:s.recallNearly??s.nearly??0,recallUnknown:s.recallUnknown??s.unknown??0,hints:s.hints??s.hintUsed??0}}
