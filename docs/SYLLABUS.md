@@ -41,7 +41,7 @@ Level labels are guides; individual outcomes may span levels. Detailed lesson se
 
 ## Parallel grammar progression
 
-Grammar is introduced when it helps the learner communicate, then revisited in increasingly demanding contexts.
+Grammar is introduced when it helps the learner communicate, then revisited in increasingly demanding contexts. The app will teach it through dedicated, cumulative checkpoints rather than relying only on short notes attached to vocabulary lessons. See [GRAMMAR-PROGRESSION.md](GRAMMAR-PROGRESSION.md).
 
 ### Foundations / early A1
 - German sounds, spelling and pronunciation patterns.
