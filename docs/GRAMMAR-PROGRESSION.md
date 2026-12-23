@@ -1,5 +1,7 @@
 # Grammar progression and checkpoints
 
+**Implementation status:** Eight A1 checkpoints are implemented in `data/grammar.json` and surfaced progressively in Learn and Review. Each checkpoint becomes available after its linked lesson is completed. Learner grammar results are tracked separately from vocabulary and sentence practice, and are included in the existing progress backup.
+
 ## Teaching principle
 
 Grammar should help the learner understand why a sentence works and how to build a new one. It should not be a list of terms to memorise.
