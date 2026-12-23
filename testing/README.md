@@ -32,3 +32,6 @@ Version 0.8.0 adds three A1 lessons and new shared vocabulary. Check all lesson 
 
 
 Version 0.9.0 expands the app to the complete first-pass A1 course: 33 lessons across eight modules. Check lesson ordering, all independent activity entry points, vocabulary references, German examples, sentence answers and preservation of existing progress. Audio and dialogue activities are not included in this release.
+
+
+Version 0.10.0 audits the A1 course content. Confirm that duplicate vocabulary aliases migrate existing progress and imported backups, noun article/gender metadata is consistent, lesson order follows the syllabus, and corrected German sentence prompts display and build correctly. Grammar checkpoints, picture recall and conversation partners are documented future work, not implemented in this release.
