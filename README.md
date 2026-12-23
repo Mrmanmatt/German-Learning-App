@@ -66,6 +66,7 @@ app.js
 data/
   vocabulary.json
   lessons.json
+  grammar.json
 docs/
   CONTENT-SCHEMA.md
   PROJECT-VISION.md
