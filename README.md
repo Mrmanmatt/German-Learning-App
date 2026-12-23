@@ -49,7 +49,9 @@ Build practical conversational German from beginner level towards **CEFR B1**, w
 | Picture-based vocabulary practice | Planned (design specified) |
 | Audio and listening exercises | Planned |
 | Conversation-partner practice | Planned (design specified) |
-| Separate Mistake Review for vocabulary and grammar errors, with adaptive scheduling and graduation | Implemented (v0.12.0) |\n| Adaptive weakness detection across broader exercise types | Planned |
+| Separate Mistake Review for vocabulary and grammar errors, with adaptive scheduling and graduation | Implemented (v0.11.0) |
+| Separate Mistake Review for vocabulary and grammar errors, with adaptive scheduling and graduation | Implemented (v0.12.0) |
+| Adaptive weakness detection across broader exercise types | Planned |
 
 ## Running the app
 
