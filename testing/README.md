@@ -35,3 +35,6 @@ Version 0.9.0 expands the app to the complete first-pass A1 course: 33 lessons a
 
 
 Version 0.10.0 audits the A1 course content. Confirm that duplicate vocabulary aliases migrate existing progress and imported backups, noun article/gender metadata is consistent, lesson order follows the syllabus, and corrected German sentence prompts display and build correctly. Grammar checkpoints, picture recall and conversation partners are documented future work, not implemented in this release.
+
+
+Version 0.11.0 adds eight progressive grammar checkpoints. Check each checkpoint unlocks only after its prerequisite lesson is completed, its explanation and examples render on mobile, all practice questions give useful feedback, progress appears separately in Progress, and export/import preserves grammar results. See [v0.11.0.md](v0.11.0.md).
