@@ -1,0 +1,773 @@
+{
+  "schemaVersion": 1,
+  "checkpoints": [
+    {
+      "id": "g01-first-sentences",
+      "title": "Building your first sentences",
+      "module": "First contact",
+      "unlockAfter": "a1-first-conversation",
+      "intro": "You already know how to greet someone and ask a simple question. Now let's look at the small set of rules that makes those sentences work.",
+      "concepts": [
+        {
+          "title": "The verb changes to match the person",
+          "explanation": "German verbs usually change their ending depending on who is doing the action. Start by learning the whole useful form with its subject. With sein (to be), the forms are irregular, so learn them as a small set rather than trying to apply a regular rule.",
+          "examples": [
+            [
+              "Ich bin Matt.",
+              "I am Matt."
+            ],
+            [
+              "Du bist hier.",
+              "You are here."
+            ],
+            [
+              "Sie sind willkommen.",
+              "You are welcome."
+            ]
+          ]
+        },
+        {
+          "title": "The verb is usually in position two",
+          "explanation": "In a normal German statement, the conjugated verb takes the second sentence position. Position means the second idea or phrase, not necessarily the second individual word. If you start with a name or a time phrase, the verb still comes next.",
+          "examples": [
+            [
+              "Ich heiße Anna.",
+              "My name is Anna."
+            ],
+            [
+              "Heute bin ich hier.",
+              "Today I am here."
+            ],
+            [
+              "Am Montag lerne ich Deutsch.",
+              "On Monday I learn German."
+            ]
+          ]
+        },
+        {
+          "title": "Questions have two common shapes",
+          "explanation": "For a yes/no question, put the conjugated verb first. For a question asking for information, put the question word first and the verb immediately after it.",
+          "examples": [
+            [
+              "Kommst du aus England?",
+              "Are you from England?"
+            ],
+            [
+              "Wie heißt du?",
+              "What is your name?"
+            ],
+            [
+              "Wo wohnen Sie?",
+              "Where do you live?"
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the natural German word order for 'Today I am here.'",
+          "options": [
+            "Heute bin ich hier.",
+            "Heute ich bin hier.",
+            "Bin heute ich hier."
+          ],
+          "answer": 0,
+          "explanation": "Heute is the first phrase, so bin comes next. The subject ich follows the verb."
+        },
+        {
+          "prompt": "Which is the correct yes/no question: 'Are you from England?'",
+          "options": [
+            "Du kommst aus England?",
+            "Kommst du aus England?",
+            "Aus England kommst du?"
+          ],
+          "answer": 1,
+          "explanation": "A yes/no question normally begins with the conjugated verb: Kommst du…?"
+        },
+        {
+          "prompt": "Which question asks 'Where do you live?' politely?",
+          "options": [
+            "Wo Sie wohnen?",
+            "Wo wohnen Sie?",
+            "Wohnen wo Sie?"
+          ],
+          "answer": 1,
+          "explanation": "The question word wo comes first, followed by the verb wohnen and then the polite subject Sie."
+        }
+      ]
+    },
+    {
+      "id": "g02-talking-about-yourself",
+      "title": "Talking about yourself",
+      "module": "About me",
+      "unlockAfter": "a1-tell-me-about-yourself",
+      "intro": "You can now introduce yourself and share basic details. This checkpoint explains the verb patterns that let you change a sentence from talking about yourself to asking someone else.",
+      "concepts": [
+        {
+          "title": "Regular present-tense verbs",
+          "explanation": "Many German verbs use a predictable set of endings. Remove -en from the infinitive to find the stem, then add the ending for the subject. For wohnen: wohn- + e = wohne; wohn- + st = wohnst. Learn the ich and du forms first because you will use them constantly.",
+          "examples": [
+            [
+              "Ich wohne in Leeds.",
+              "I live in Leeds."
+            ],
+            [
+              "Du wohnst in Berlin.",
+              "You live in Berlin."
+            ],
+            [
+              "Ich lerne Deutsch.",
+              "I am learning German."
+            ]
+          ]
+        },
+        {
+          "title": "Some common verbs change their vowel",
+          "explanation": "A few very common verbs change their stem vowel in the du form. Sprechen becomes du sprichst. The ending still matters, but the vowel changes too. This is a pattern to recognise, not a rule that applies to every verb.",
+          "examples": [
+            [
+              "Ich spreche Englisch.",
+              "I speak English."
+            ],
+            [
+              "Du sprichst Deutsch.",
+              "You speak German."
+            ],
+            [
+              "Ich komme aus England.",
+              "I come from England."
+            ]
+          ]
+        },
+        {
+          "title": "Build a useful introduction",
+          "explanation": "You can combine short main clauses to give several facts. Each clause has its own conjugated verb in second position. German capitalises nouns, including language names such as Deutsch and Englisch.",
+          "examples": [
+            [
+              "Ich heiße Matt und ich wohne in Leeds.",
+              "My name is Matt and I live in Leeds."
+            ],
+            [
+              "Ich komme aus England.",
+              "I come from England."
+            ],
+            [
+              "Ich spreche Englisch und lerne Deutsch.",
+              "I speak English and am learning German."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Complete the sentence: 'Du ___ in Berlin.' (You live in Berlin.)",
+          "options": [
+            "wohne",
+            "wohnst",
+            "wohnt"
+          ],
+          "answer": 1,
+          "explanation": "For du, regular verbs usually take -st: wohnen → du wohnst."
+        },
+        {
+          "prompt": "Choose the correct form: 'You speak German.'",
+          "options": [
+            "Du sprechst Deutsch.",
+            "Du sprechen Deutsch.",
+            "Du sprichst Deutsch."
+          ],
+          "answer": 2,
+          "explanation": "Sprechen changes its stem vowel in the du form: du sprichst."
+        },
+        {
+          "prompt": "Which sentence is written correctly?",
+          "options": [
+            "Ich lerne deutsch.",
+            "Ich Deutsch lerne.",
+            "Ich lerne Deutsch."
+          ],
+          "answer": 2,
+          "explanation": "The conjugated verb lerne is in position two, and Deutsch is capitalised as a noun."
+        }
+      ]
+    },
+    {
+      "id": "g03-nouns-and-people",
+      "title": "Nouns, articles and people",
+      "module": "People and family",
+      "unlockAfter": "a1-my-family-conversation",
+      "intro": "German nouns have a grammatical gender. It affects the little words before a noun, so learning the article with the noun is one of the most useful habits you can build.",
+      "concepts": [
+        {
+          "title": "Every noun has a grammatical gender",
+          "explanation": "German uses three grammatical genders: masculine der, feminine die and neuter das. The gender is a property of the German noun; it is not always predictable from the meaning. Learn the article as part of the word: der Bruder, die Schwester, das Kind. Plural nouns use die.",
+          "examples": [
+            [
+              "der Bruder",
+              "the brother"
+            ],
+            [
+              "die Schwester",
+              "the sister"
+            ],
+            [
+              "das Kind",
+              "the child"
+            ],
+            [
+              "die Eltern",
+              "the parents"
+            ]
+          ]
+        },
+        {
+          "title": "Mein changes to match the noun",
+          "explanation": "When you say my, the form changes in these basic examples. Use mein with masculine and neuter nouns in the subject pattern, and meine with feminine and plural nouns. This is the beginning of a larger system; for now, learn these common combinations.",
+          "examples": [
+            [
+              "mein Vater",
+              "my father"
+            ],
+            [
+              "mein Kind",
+              "my child"
+            ],
+            [
+              "meine Mutter",
+              "my mother"
+            ],
+            [
+              "meine Eltern",
+              "my parents"
+            ]
+          ]
+        },
+        {
+          "title": "The masculine object changes after haben",
+          "explanation": "The person or thing directly affected by haben (to have) is its object. A masculine object takes einen in this pattern: Ich habe einen Bruder. Feminine eine and neuter ein stay different. This is called the accusative case; you only need this first practical pattern for now.",
+          "examples": [
+            [
+              "Ich habe einen Bruder.",
+              "I have a brother."
+            ],
+            [
+              "Ich habe eine Schwester.",
+              "I have a sister."
+            ],
+            [
+              "Ich habe ein Kind.",
+              "I have a child."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which article belongs with Schwester?",
+          "options": [
+            "der Schwester",
+            "die Schwester",
+            "das Schwester"
+          ],
+          "answer": 1,
+          "explanation": "Schwester is feminine: die Schwester. Learn the article together with the noun."
+        },
+        {
+          "prompt": "Choose the correct phrase for 'my mother'.",
+          "options": [
+            "mein Mutter",
+            "meine Mutter",
+            "meinen Mutter"
+          ],
+          "answer": 1,
+          "explanation": "Mutter is feminine, so this basic possessive form is meine Mutter."
+        },
+        {
+          "prompt": "Complete: 'Ich habe ___ Bruder.'",
+          "options": [
+            "ein",
+            "eine",
+            "einen"
+          ],
+          "answer": 2,
+          "explanation": "Bruder is masculine and is the direct object of habe, so use the accusative form einen."
+        }
+      ]
+    },
+    {
+      "id": "g04-numbers-dates-time",
+      "title": "Talking about dates and time",
+      "module": "Numbers and time",
+      "unlockAfter": "a1-making-plans-time",
+      "intro": "German uses a couple of very common prepositions when talking about when something happens. The easiest way to remember them is to connect each one to the kind of time expression it introduces.",
+      "concepts": [
+        {
+          "title": "Use am with days and dates",
+          "explanation": "Use am when you say on a particular day or date. You can also start a sentence with the day; the conjugated verb still comes second, so the subject moves after it.",
+          "examples": [
+            [
+              "am Montag",
+              "on Monday"
+            ],
+            [
+              "am Dienstag",
+              "on Tuesday"
+            ],
+            [
+              "Am Montag lerne ich Deutsch.",
+              "On Monday I learn German."
+            ]
+          ]
+        },
+        {
+          "title": "Use um with clock times",
+          "explanation": "Use um before a clock time to say at what time something happens. Uhr is used when stating an exact clock time. Learn the whole phrase together.",
+          "examples": [
+            [
+              "um acht Uhr",
+              "at eight o'clock"
+            ],
+            [
+              "um halb sieben",
+              "at half past six"
+            ],
+            [
+              "Ich arbeite um neun Uhr.",
+              "I work at nine o'clock."
+            ]
+          ]
+        },
+        {
+          "title": "Halb points to the next hour",
+          "explanation": "This catches many English speakers out. Halb acht means halfway to eight, which is 7:30. It does not mean half past eight. Vor means before/to and nach means past/after.",
+          "examples": [
+            [
+              "halb acht",
+              "7:30"
+            ],
+            [
+              "Viertel nach drei",
+              "3:15"
+            ],
+            [
+              "Viertel vor vier",
+              "3:45"
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "How do you say 'on Monday'?",
+          "options": [
+            "um Montag",
+            "am Montag",
+            "in Montag"
+          ],
+          "answer": 1,
+          "explanation": "Use am with a weekday: am Montag."
+        },
+        {
+          "prompt": "How do you say 'at eight o'clock'?",
+          "options": [
+            "am acht Uhr",
+            "um acht Uhr",
+            "in acht Uhr"
+          ],
+          "answer": 1,
+          "explanation": "Use um with a clock time: um acht Uhr."
+        },
+        {
+          "prompt": "What time is halb acht?",
+          "options": [
+            "7:30",
+            "8:30",
+            "7:15"
+          ],
+          "answer": 0,
+          "explanation": "Halb acht means halfway to eight: 7:30."
+        }
+      ]
+    },
+    {
+      "id": "g05-food-and-polite-requests",
+      "title": "Food, requests and the accusative",
+      "module": "Food and drink",
+      "unlockAfter": "a1-ordering-in-a-cafe",
+      "intro": "You can now order food and drinks. This checkpoint connects polite ways of asking for something with the article changes you have started to see.",
+      "concepts": [
+        {
+          "title": "Mögen and möchten are not the same",
+          "explanation": "Mögen means to like something. Möchten means would like and is a polite way to say what you want. Möchten is a special verb form often taught with modal verbs. When another infinitive follows it, that infinitive goes to the end.",
+          "examples": [
+            [
+              "Ich mag Kaffee.",
+              "I like coffee."
+            ],
+            [
+              "Ich möchte einen Kaffee.",
+              "I would like a coffee."
+            ],
+            [
+              "Ich möchte bezahlen.",
+              "I would like to pay."
+            ]
+          ]
+        },
+        {
+          "title": "Polite request patterns",
+          "explanation": "German often uses short, complete phrases to make requests. Bitte adds politeness. Ich hätte gern means I would like and is another useful expression. You do not need to translate each word literally to use these naturally.",
+          "examples": [
+            [
+              "Einen Kaffee, bitte.",
+              "A coffee, please."
+            ],
+            [
+              "Ich hätte gern Wasser.",
+              "I would like water."
+            ],
+            [
+              "Die Rechnung, bitte.",
+              "The bill, please."
+            ]
+          ]
+        },
+        {
+          "title": "The article changes for a masculine object",
+          "explanation": "When you order or want a masculine noun as the direct object, use einen. Feminine nouns use eine and neuter nouns use ein in these examples. This is the accusative pattern you first met with haben; now you can use it in real requests too.",
+          "examples": [
+            [
+              "Ich möchte einen Tee.",
+              "I would like a tea."
+            ],
+            [
+              "Ich möchte eine Suppe.",
+              "I would like a soup."
+            ],
+            [
+              "Ich möchte ein Wasser.",
+              "I would like a water."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which sentence means 'I like coffee'?",
+          "options": [
+            "Ich möchte Kaffee.",
+            "Ich mag Kaffee.",
+            "Ich hätte Kaffee."
+          ],
+          "answer": 1,
+          "explanation": "Mögen expresses liking: Ich mag Kaffee. Möchten means would like."
+        },
+        {
+          "prompt": "Choose the polite phrase for 'I would like to pay.'",
+          "options": [
+            "Ich möchte bezahlen.",
+            "Ich bezahle möchte.",
+            "Ich möchte bezahlt."
+          ],
+          "answer": 0,
+          "explanation": "With möchten plus another verb, the infinitive bezahlen goes to the end."
+        },
+        {
+          "prompt": "Complete: 'Ich möchte ___ Tee.'",
+          "options": [
+            "ein",
+            "eine",
+            "einen"
+          ],
+          "answer": 2,
+          "explanation": "Tee is masculine, and it is the direct object here: einen Tee."
+        }
+      ]
+    },
+    {
+      "id": "g06-daily-routines",
+      "title": "Daily routines and separable verbs",
+      "module": "Daily life",
+      "unlockAfter": "a1-a-typical-weekday",
+      "intro": "German routines often use verbs that split into two parts. The main verb stays near the beginning of the sentence while its prefix moves to the end.",
+      "concepts": [
+        {
+          "title": "Regular verbs use a familiar pattern",
+          "explanation": "Many present-tense verbs follow the same endings. For machen, remove -en to get mach-, then add -e for ich and -st for du. The conjugated verb normally stays in the second position of a statement.",
+          "examples": [
+            [
+              "Ich mache Frühstück.",
+              "I make breakfast."
+            ],
+            [
+              "Du machst Sport.",
+              "You do sport/exercise."
+            ],
+            [
+              "Heute mache ich Pause.",
+              "Today I take a break."
+            ]
+          ]
+        },
+        {
+          "title": "Some verbs split in a main clause",
+          "explanation": "A separable verb has a prefix that moves to the end of a main clause. The verb is conjugated as usual in position two, while the prefix appears at the end. Think of the two parts as one verb with a special sentence shape.",
+          "examples": [
+            [
+              "Ich stehe um sieben Uhr auf.",
+              "I get up at seven."
+            ],
+            [
+              "Ich kaufe heute ein.",
+              "I shop today."
+            ],
+            [
+              "Ich rufe meine Mutter an.",
+              "I call my mother."
+            ]
+          ]
+        },
+        {
+          "title": "Time words can begin the sentence",
+          "explanation": "Words such as morgens, heute and am Montag can go at the start. The verb still comes second, which means the subject usually follows it when the time phrase is first.",
+          "examples": [
+            [
+              "Morgens trinke ich Tee.",
+              "In the mornings I drink tea."
+            ],
+            [
+              "Heute stehe ich früh auf.",
+              "Today I get up early."
+            ],
+            [
+              "Am Abend sehe ich fern.",
+              "In the evening I watch TV."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Choose the correct du form: 'You make breakfast.'",
+          "options": [
+            "Du mache Frühstück.",
+            "Du machst Frühstück.",
+            "Du macht Frühstück."
+          ],
+          "answer": 1,
+          "explanation": "The regular du ending is usually -st: du machst."
+        },
+        {
+          "prompt": "Complete: 'Ich stehe um sieben Uhr ___. '",
+          "options": [
+            "auf",
+            "aufstehe",
+            "stehe"
+          ],
+          "answer": 0,
+          "explanation": "Aufstehen is separable. The conjugated stehe is in position two and auf moves to the end."
+        },
+        {
+          "prompt": "Choose the correct word order for 'In the morning I drink tea.'",
+          "options": [
+            "Morgens ich trinke Tee.",
+            "Morgens trinke ich Tee.",
+            "Morgens Tee trinke ich."
+          ],
+          "answer": 1,
+          "explanation": "With Morgens first, the conjugated verb trinke follows it; ich comes after the verb."
+        }
+      ]
+    },
+    {
+      "id": "g07-places-and-directions",
+      "title": "Places and where things are",
+      "module": "Places and directions",
+      "unlockAfter": "a1-finding-your-way",
+      "intro": "You can ask where places are and follow simple directions. German distinguishes between asking where something is and describing movement towards somewhere. We will start with location phrases you can learn as useful chunks.",
+      "concepts": [
+        {
+          "title": "Use wo to ask where something is",
+          "explanation": "Wo asks about a location: where something or someone is. Use ist for one thing and sind for more than one. Keep the question word first and the conjugated verb next.",
+          "examples": [
+            [
+              "Wo ist der Bahnhof?",
+              "Where is the station?"
+            ],
+            [
+              "Wo ist die Apotheke?",
+              "Where is the pharmacy?"
+            ],
+            [
+              "Wo sind die Toiletten?",
+              "Where are the toilets?"
+            ]
+          ]
+        },
+        {
+          "title": "Location phrases can change the article",
+          "explanation": "Some prepositions, such as neben (next to), take the dative when describing a location. You may notice der becoming dem for a masculine noun: neben dem Bahnhof. Learn common phrases as whole units first; the wider dative system comes later.",
+          "examples": [
+            [
+              "neben dem Hotel",
+              "next to the hotel"
+            ],
+            [
+              "neben der Bank",
+              "next to the bank"
+            ],
+            [
+              "Das Café ist neben dem Hotel.",
+              "The café is next to the hotel."
+            ]
+          ]
+        },
+        {
+          "title": "Give directions with useful chunks",
+          "explanation": "For now, learn common polite direction phrases as complete expressions. Sie is the polite form of you. Zuerst means first and dann means then, which help you put instructions in order.",
+          "examples": [
+            [
+              "Gehen Sie geradeaus!",
+              "Go straight ahead!"
+            ],
+            [
+              "Gehen Sie nach links!",
+              "Go left!"
+            ],
+            [
+              "Zuerst geradeaus, dann rechts.",
+              "First straight ahead, then right."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Which question asks 'Where is the station?'",
+          "options": [
+            "Wer ist der Bahnhof?",
+            "Wo ist der Bahnhof?",
+            "Wo der Bahnhof ist?"
+          ],
+          "answer": 1,
+          "explanation": "Wo asks where. The verb ist follows the question word."
+        },
+        {
+          "prompt": "Choose the correct phrase for 'next to the hotel'.",
+          "options": [
+            "neben der Hotel",
+            "neben dem Hotel",
+            "neben den Hotel"
+          ],
+          "answer": 1,
+          "explanation": "Hotel is neuter (das Hotel); in this dative location phrase it becomes dem Hotel."
+        },
+        {
+          "prompt": "Which is the polite instruction 'Go left!'?",
+          "options": [
+            "Gehen Sie nach links!",
+            "Sie gehen links nach?",
+            "Gehst du nach links!"
+          ],
+          "answer": 0,
+          "explanation": "Gehen Sie… is the polite imperative chunk, and nach links means to the left."
+        }
+      ]
+    },
+    {
+      "id": "g08-shopping-and-consolidation",
+      "title": "Shopping and putting it together",
+      "module": "Shopping",
+      "unlockAfter": "a1-buying-something",
+      "intro": "This final A1 grammar checkpoint brings together the patterns you have met: articles, direct objects, questions and simple negative statements. The aim is to use them in everyday situations, not memorise a long list of endings.",
+      "concepts": [
+        {
+          "title": "Use es gibt to say something is available",
+          "explanation": "Es gibt means there is or there are. The noun after es gibt is a direct object, so masculine nouns use the accusative form: einen. Feminine eine and neuter ein are unchanged in these examples.",
+          "examples": [
+            [
+              "Es gibt einen Supermarkt.",
+              "There is a supermarket."
+            ],
+            [
+              "Es gibt eine Apotheke.",
+              "There is a pharmacy."
+            ],
+            [
+              "Es gibt ein Café.",
+              "There is a café."
+            ]
+          ]
+        },
+        {
+          "title": "Kein and nicht do different jobs",
+          "explanation": "Kein is used with a noun when you mean no or not a/an: Ich habe keinen Kaffee. Nicht negates a verb, adjective or statement: Das ist nicht teuer. The exact position of nicht depends on what you are negating, so learn it in full examples rather than treating it as a fixed English-style word.",
+          "examples": [
+            [
+              "Ich habe kein Geld.",
+              "I have no money."
+            ],
+            [
+              "Das ist nicht teuer.",
+              "That is not expensive."
+            ],
+            [
+              "Ich kaufe heute nicht ein.",
+              "I am not shopping today."
+            ]
+          ]
+        },
+        {
+          "title": "Put familiar patterns together",
+          "explanation": "A practical exchange often combines a question, a polite request and a short answer. Keep the conjugated verb in its usual position, use the article that belongs with the noun, and remember that a masculine direct object often takes -en in the article.",
+          "examples": [
+            [
+              "Wie viel kostet der Kaffee?",
+              "How much does the coffee cost?"
+            ],
+            [
+              "Ich nehme einen Tee.",
+              "I'll have a tea."
+            ],
+            [
+              "Heute kaufe ich ein Geschenk.",
+              "Today I am buying a present."
+            ]
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Complete: 'Es gibt ___ Supermarkt.'",
+          "options": [
+            "ein",
+            "eine",
+            "einen"
+          ],
+          "answer": 2,
+          "explanation": "Supermarkt is masculine and follows es gibt as a direct object: einen Supermarkt."
+        },
+        {
+          "prompt": "Which sentence correctly says 'That is not expensive.'?",
+          "options": [
+            "Das ist kein teuer.",
+            "Das ist nicht teuer.",
+            "Das nicht ist teuer."
+          ],
+          "answer": 1,
+          "explanation": "Nicht negates the adjective teuer in this sentence."
+        },
+        {
+          "prompt": "Choose the correct sentence for 'Today I am buying a present.'",
+          "options": [
+            "Heute ich kaufe ein Geschenk.",
+            "Heute kaufe ich ein Geschenk.",
+            "Heute kaufe ein Geschenk ich."
+          ],
+          "answer": 1,
+          "explanation": "Heute is first, so the conjugated verb kaufe is second; the subject ich follows it."
+        }
+      ]
+    }
+  ]
+}
