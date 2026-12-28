@@ -45,8 +45,8 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] 0.11.1: Add eight dedicated A1 grammar checkpoints with plain-language explanations, worked examples, understanding checks and separate progress tracking.
 - [x] 0.12.0: Add a separate Mistake Review queue for vocabulary and grammar errors, with independent scheduling, progressive practice and graduation.
 - [x] 0.13.0: Add illustrated A1 Picture Recall with independent progress, scheduling, Mistake Review integration and backup support.
-- [ ] 0.14.0: Add an A1 conversation-partner engine with varied, structured multi-turn dialogues.
-- [ ] 0.15.0: Expand conversation partners through A2/B1 and add listening/audio practice.
+- [x] 0.14.0: Make the app installable as a PWA, cache the app shell and A1 content for offline use, and add automatic service-worker update handling.\n- [ ] 0.15.0: Add an A1 conversation-partner engine with varied, structured multi-turn dialogues.
+- [ ] 0.16.0: Expand conversation partners through A2/B1 and add listening/audio practice.
 - [ ] 0.16.0: Extend weakness detection to sentence building, listening and conversation, and generate broader targeted practice.
 - [ ] Add safer backup merge/restore validation and backup reminders.
 
@@ -60,7 +60,7 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [ ] Implement automatic remote daily backups and recovery (see GitHub Issue #5).
 - [ ] Identify recurring vocabulary and grammar weaknesses.
 - [ ] Recommend targeted practice based on evidence.
-- [ ] Evaluate PWA installation and offline support.
+- [x] Evaluate and implement PWA installation and offline support (v0.14.0).
 
 ## Delivery principles
 - Keep the repository as the source of truth.
@@ -82,3 +82,7 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 
 ## Delivered release
 - [x] **0.13.0** — Add illustrated picture-to-German recall for concrete A1 vocabulary, with alternative visual prompts, separate recall statistics and intervals, Mistake Review capture, and backup compatibility.
+
+
+## Delivered release
+- [x] **0.14.0** — Add installable PWA metadata, app icon, offline app-shell/course-data caching, online/offline status and automatic service-worker updates. Progress remains local to each browser installation.
