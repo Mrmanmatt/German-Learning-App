@@ -36,14 +36,15 @@ self.addEventListener('fetch',event=>{
       const response=await fetch(request);
       if(response&&response.ok&&response.type!=='opaque'){
         const cache=await caches.open(CACHE_NAME);
-        cache.put(request,response.clone());
+        await cache.put(request,response.clone());
       }
       return response;
     }catch(error){
-      const cached=await caches.match(request);
+      const cache=await caches.open(CACHE_NAME);
+      const cached=await cache.match(request);
       if(cached)return cached;
       if(request.mode==='navigate'){
-        const shell=await caches.match('./index.html');
+        const shell=await cache.match('./index.html');
         if(shell)return shell;
       }
       return new Response('You are offline and this item is not available in the saved app yet.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});
