@@ -45,9 +45,10 @@ Milestones are capability gates, not calendar deadlines. Each phase should be sm
 - [x] 0.11.1: Add eight dedicated A1 grammar checkpoints with plain-language explanations, worked examples, understanding checks and separate progress tracking.
 - [x] 0.12.0: Add a separate Mistake Review queue for vocabulary and grammar errors, with independent scheduling, progressive practice and graduation.
 - [x] 0.13.0: Add illustrated A1 Picture Recall with independent progress, scheduling, Mistake Review integration and backup support.
-- [x] 0.14.0: Make the app installable as a PWA, cache the app shell and A1 content for offline use, and add automatic service-worker update handling.\n- [ ] 0.15.0: Add an A1 conversation-partner engine with varied, structured multi-turn dialogues.
+- [x] 0.14.0: Make the app installable as a PWA, cache the app shell and A1 content for offline use, and add automatic service-worker update handling.
+- [ ] 0.15.0: Add an A1 conversation-partner engine with varied, structured multi-turn dialogues.
 - [ ] 0.16.0: Expand conversation partners through A2/B1 and add listening/audio practice.
-- [ ] 0.16.0: Extend weakness detection to sentence building, listening and conversation, and generate broader targeted practice.
+- [ ] 0.17.0: Extend weakness detection to sentence building, listening and conversation, and generate broader targeted practice.
 - [ ] Add safer backup merge/restore validation and backup reminders.
 
 ## Phase 4 — Listening and conversation
