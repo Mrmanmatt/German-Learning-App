@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "German Learning App",
+  "short_name": "German Learning",
+  "description": "A practical, conversation-first route through German.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#101b1a",
+  "theme_color": "#172b28",
+  "categories": [
+    "education",
+    "learning"
+  ],
+  "icons": [
+    {
+      "src": "icons/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
