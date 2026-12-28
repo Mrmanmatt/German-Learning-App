@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<rect width="512" height="512" rx="112" fill="#172b28"/>
-<path d="M105 370V142h72l158 137V142h72v228h-69L177 229v141z" fill="#b9e4a5"/>
-
+  <defs>
+    <clipPath id="flag-circle">
+      <circle cx="256" cy="256" r="232"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#flag-circle)">
+    <rect x="24" y="24" width="464" height="464" fill="#000000"/>
+    <rect x="24" y="178.67" width="464" height="154.66" fill="#DD0000"/>
+    <rect x="24" y="333.33" width="464" height="154.67" fill="#FFCE00"/>
+  </g>
 </svg>
