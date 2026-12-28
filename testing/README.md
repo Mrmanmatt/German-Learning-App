@@ -47,3 +47,6 @@ Version 0.12.0 adds separate Mistake Review for vocabulary recognition/recall an
 
 
 Version 0.13.0 adds illustrated Picture Recall for concrete A1 words. Check that prompts contain no English/German labels before reveal, variants rotate, noun answers include their article, hint use cannot count as clean success, and picture scheduling/progress remain independent from ordinary recall. Confirm uncertain picture responses enter Mistake Review and backup export/import preserves picture records. See [v0.13.0.md](v0.13.0.md).
+
+
+Version 0.14.0 makes the app installable as a PWA. Check manifest scope under the GitHub Pages repository path, first-load caching, offline shell/course access, install flow, automatic service-worker update/reload, and preservation of local progress. See [v0.14.0.md](v0.14.0.md) and [docs/PWA.md](../docs/PWA.md).
