@@ -11,7 +11,7 @@ The German Learning App is served from GitHub Pages at the repository subpath. A
 - Same-origin requests are network-first and saved to the current release cache. When offline, the matching cached response is returned; the cached app shell is the navigation fallback.
 - On activation, older `german-learning-shell-*` caches are removed and the new worker claims open clients.
 - The new worker calls `skipWaiting()`. The page listens for `controllerchange` and reloads once when an already-controlled page receives the new worker.
-- The page requests an update on startup, focus and visibility return, and checks periodically while open. The browser also performs its normal service-worker update checks.
+- The page requests an update on app startup, and the browser also performs its normal service-worker update checks. The More page offers a manual update check. Updates are not polled repeatedly during an active lesson, avoiding unexpected interruption.
 - The header shows online/offline status. More includes installation guidance, the browser install prompt when available, and a manual update check.
 
 ## Install on Android
