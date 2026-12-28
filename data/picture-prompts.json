@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "releaseVersion": "0.13.0",
+  "releaseVersion": "0.14.0",
   "description": "Illustrated visual prompts for concrete A1 vocabulary. Each prompt has alternative visual variants and descriptive alt text.",
   "prompts": [
     {
