@@ -1,11 +1,11 @@
-const CACHE_NAME='german-learning-shell-v0.14.0';
+const CACHE_NAME='german-learning-shell-v0.14.0-icon2';
 const APP_SHELL=[
   './',
   './index.html',
   './styles.css?v=0.14.0',
   './app.js?v=0.14.0',
   './manifest.webmanifest',
-  './icons/app-icon.svg',
+  './icons/app-icon.svg?v=2',
   './data/grammar.json?v=0.14.0',
   './data/vocabulary.json?v=0.14.0',
   './data/lessons.json?v=0.14.0',
