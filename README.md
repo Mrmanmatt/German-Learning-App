@@ -25,7 +25,8 @@ Build practical conversational German from beginner level towards **CEFR B1**, w
 
 | Feature | Status |
 |---|---|
-| Mobile-first app shell | Implemented |\n| Installable Progressive Web App with offline app shell and automatic update handling | Implemented (v0.14.0; requires first online load) |
+| Mobile-first app shell | Implemented |
+| Installable Progressive Web App with offline app shell and automatic update handling | Implemented (v0.14.0; requires first online load) |
 | A1 First Contact lesson | Implemented |
 | A1 About Me lesson | Implemented |
 | A1 Where I'm From lesson | Implemented |
@@ -64,6 +65,9 @@ The app is a static site with no build step. It can be installed from a supporte
 index.html
 styles.css
 app.js
+manifest.webmanifest
+sw.js
+icons/app-icon.svg
 data/
   vocabulary.json
   lessons.json
@@ -77,6 +81,7 @@ docs/
   GRAMMAR-PROGRESSION.md
   CONVERSATION-PRACTICE.md
   PICTURE-RECALL.md
+  PWA.md
   MISTAKE-REVIEW.md
   A1-CONTENT-AUDIT.md
   LEARNING-METHODOLOGY.md
@@ -86,6 +91,7 @@ docs/
   DEVELOPMENT-ROADMAP.md
 testing/
   README.md
+  v0.14.0.md
   v0.13.0.md
   v0.12.0.md
   v0.10.0.md
