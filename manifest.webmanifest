@@ -7,23 +7,10 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "display_override": [
-    "standalone",
-    "minimal-ui"
-  ],
+  "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
   "background_color": "#101b1a",
   "theme_color": "#172b28",
-  "categories": [
-    "education",
-    "learning"
-  ],
-  "icons": [
-    {
-      "src": "icons/app-icon.svg?v=2",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
+  "categories": ["education", "learning"],
+  "icons": [{"src":"icons/app-icon-flag.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
 }
